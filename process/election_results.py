@@ -2,6 +2,7 @@
 """Download and normalize Montana SOS election exports. Run from any directory."""
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from html import unescape
 from html.parser import HTMLParser
@@ -18,6 +19,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE_URL = "https://electionresults.mt.gov"
+ARCHIVE_IDS = {(2026, "primary"): "450002928"}
 COUNTY_NAMES = (
     "BEAVERHEAD", "BIG HORN", "BLAINE", "BROADWATER", "CARBON", "CARTER",
     "CASCADE", "CHOUTEAU", "CUSTER", "DANIELS", "DAWSON", "DEER LODGE",
@@ -131,6 +133,8 @@ def parse_workbook(path, year, election, county=None):
                 raise ValueError(f"{path.name}/{sheet_name}: missing {label} label")
             if labels[~total_mask].duplicated().any():
                 raise ValueError(f"{path.name}/{sheet_name}: duplicate {label} rows")
+            if total_mask.all():
+                raise ValueError(f"{sheet_name}: no {label} rows")
             for col in range(2, frame.shape[1]):
                 raw = frame.iloc[header, col]
                 if pd.isna(raw):
@@ -139,6 +143,9 @@ def parse_workbook(path, year, election, county=None):
                     continue
                 parts = str(raw).split("\n", 1)
                 candidate = parts[0].strip()
+                # Match the archived API nickname to the statewide workbook.
+                if (year, election, key, candidate) == (2026, "primary", "us-house-west", "AL 'DOC' OLSZEWSKI"):
+                    candidate = "AL DOC OLSZEWSKI"
                 party = parts[1].strip() if len(parts) == 2 else ""
                 votes = pd.to_numeric(data.iloc[:, col], errors="raise")
                 if votes.isna().any() or (votes < 0).any() or (votes % 1 != 0).any():
@@ -153,6 +160,8 @@ def parse_workbook(path, year, election, county=None):
                 totals.append({**base, "county": county, "votes": expected})
                 for idx in data.index[~total_mask]:
                     place = str(data.loc[idx].iloc[1]).strip()
+                    if county and (year, election) in ARCHIVE_IDS:
+                        place = place.upper()
                     county_name = county or place.upper().replace("&", "AND")
                     rows.append({**base, "county": county_name,
                                  "precinct": place if county else "",
@@ -308,23 +317,59 @@ def api_table(precincts, county_totals, race_id, number, year, election):
     return pd.DataFrame(rows)
 
 
+def archive_rows(records, number, category):
+    """Archive queries cover the whole race and can repeat historical precinct names."""
+    rows = [r for r in records if f"{int(r['CountyID']):02}" == number]
+    if category == "CTY":
+        return rows
+    # The archive declares coverage across the whole race. Its Supreme Court
+    # export lists 727 but supplies 728 IDs. Keep every ID and check the sums.
+    declared = {int(r["TotalPrecincts"]) for r in records if r.get("TotalPrecincts") is not None}
+    places = {(r["CountyID"], r["StatePrecinctID"]) for r in records}
+    if declared and len(places) < max(declared):
+        raise ValueError("Archived race is missing precincts")
+    unique = {}
+    for row in rows:
+        key = row["StatePrecinctID"], row["CandidateID"]
+        # TotalPrecincts is statewide on archive responses, even for one county.
+        # Aliases can also carry a different reporting flag (Missoula).
+        record = {**row, "TotalPrecincts": None, "PrecinctName": row["PrecinctName"].strip().upper()}
+        record.pop("IsReported", None)
+        if key in unique:
+            if {**record, "PrecinctName": unique[key]["PrecinctName"]} != unique[key]:
+                raise ValueError("Conflicting archived precinct results")
+        else:
+            unique[key] = record
+    return list(unique.values())
+
+
 def api_county_sheet(opener, html, form, control, cache, number, year, election):
     """Use the JSON service called by the site's BuildPrecincts.js as a fallback."""
     if (form.hidden.get("ctl00$hidElectionType", "").lower() != election
-            or not form.hidden.get("ctl00$hidElectionDate", "").endswith(f"/{year}")):
+            or not form.hidden.get("ctl00$hidElectionDate", "").partition(" ")[0].endswith(f"/{year}")):
         raise ValueError("SOS page election metadata does not match the requested election")
     race_id = control["raceid"]
-    query = re.search(rf"BuildPrecincts\('([^']+)',\s*'{race_id}',\s*'([^']+)',\s*'{number}',\s*'([^']*)'\)", html)
+    party_pattern = re.escape(control.get("party", "")) if election == "primary" else "[^']*"
+    query = re.search(rf"BuildPrecincts\('([^']+)',\s*'{race_id}',\s*'([^']+)',\s*'{number}',\s*'({party_pattern})'\)", html)
     service = re.search(r"var ServiceRoot\s*=\s*'(https://[^']+)'", html)
     if not query or not service:
         raise ValueError("Cannot discover the SOS precinct API request")
     party = query[3].strip() or "0"
-    cache_key = race_id + "-" + number + "-" + slug(party)
+    eid = ARCHIVE_IDS.get((year, election))
+    scope = "0" if eid and query[1] != "COUNTY" else number
+    cache_key = race_id + "-" + scope + "-" + slug(party)
     payloads, sources = [], []
+    method = "GetMapDataArchive" if eid else "GetMapData"
+    osn = query[2]
     for category in ["PREC", "CTY"]:
-        url = service[1].rstrip("/") + "/ResultsAjax.svc/GetMapData?" + urlencode({
+        # Local measures can have a longer office sequence in the results
+        # service than in the county page's BuildPrecincts call.
+        if eid and category == "CTY" and query[1] == "COUNTY" and payloads[0]:
+            osn = payloads[0][0]["OfficeSeqNo"]
+        url = service[1].rstrip("/") + f"/ResultsAjax.svc/{method}?" + urlencode({
             "type": query[1], "category": category, "raceID": race_id,
-            "osn": query[2], "county": number, "party": party})
+            "osn": osn, "county": scope, "party": party,
+            **({"electionID": eid} if eid else {})})
         path = cache / f"{cache_key}-{category.lower()}.json"
         meta_path = path.with_suffix(".source.json")
         if not path.exists():
@@ -335,7 +380,8 @@ def api_county_sheet(opener, html, form, control, cache, number, year, election)
                 raise ValueError("SOS API returned no results")
             path.write_bytes(raw)
             meta_path.write_text(json.dumps({"url": url, "downloaded_at": datetime.now(timezone.utc).isoformat()}, indent=2) + "\n")
-        payloads.append(json.loads(path.read_bytes())["d"])
+        records = json.loads(path.read_bytes())["d"]
+        payloads.append(archive_rows(records, number, category) if eid else records)
         sources.append({"path": str(path.relative_to(cache.parent)), **json.loads(meta_path.read_text())})
     frame = api_table(*payloads, race_id, number, year, election)
     title = str(frame.iloc[6, 0])
@@ -354,20 +400,32 @@ def assemble_county(url, destination, number, year, election):
     cache = destination.parent / "race-exports"
     cache.mkdir(exist_ok=True)
     sheets, sources = {}, []
-    for control in form.precinct_exports:
+
+    # Archived county spreadsheets contain only empty TOTALS. Use the archive
+    # service directly, sharing the race-wide responses across counties.
+    controls = form.precinct_exports
+    archived = (year, election) in ARCHIVE_IDS
+    if archived:
+        with ThreadPoolExecutor(max_workers=5) as pool:
+            futures = [pool.submit(api_county_sheet, build_opener(), html, form, control,
+                                   cache, number, year, election) for control in controls]
+
+    def live_sheet(control):
+        api_cache = cache / (control["raceid"] + "-" + number + "-"
+                             + slug(control.get("party", "").strip() or "0") + "-prec.json")
+        if api_cache.exists():
+            return api_county_sheet(opener, html, form, control, cache, number, year, election)
         try:
+            return race_county_sheet(opener, url, form, control, cache, number, year, election)
+        except Exception as export_error:
             try:
-                api_cache = cache / (control["raceid"] + "-" + number + "-"
-                                     + slug(control.get("party", "").strip() or "0") + "-prec.json")
-                if api_cache.exists():
-                    sheet_name, frame, source = api_county_sheet(opener, html, form, control, cache, number, year, election)
-                else:
-                    sheet_name, frame, source = race_county_sheet(opener, url, form, control, cache, number, year, election)
-            except Exception as export_error:
-                try:
-                    sheet_name, frame, source = api_county_sheet(opener, html, form, control, cache, number, year, election)
-                except Exception as api_error:
-                    raise ValueError(f"Excel export failed ({export_error}); API fallback failed ({api_error})") from api_error
+                return api_county_sheet(opener, html, form, control, cache, number, year, election)
+            except Exception as api_error:
+                raise ValueError(f"Excel export failed ({export_error}); API fallback failed ({api_error})") from api_error
+
+    for index, control in enumerate(controls):
+        try:
+            sheet_name, frame, source = futures[index].result() if archived else live_sheet(control)
             if sheet_name in sheets:
                 raise ValueError(f"Duplicate per-race export: {sheet_name}")
             sheets[sheet_name] = frame
@@ -422,12 +480,14 @@ def fetch(args):
         snapshot.mkdir(parents=True, exist_ok=False)
     completed = {(f["kind"], f.get("county_id")) for f in manifest["files"]
                  if not f.get("incomplete_races") and (snapshot / f["path"]).exists()}
+    eid = ARCHIVE_IDS.get((args.year, args.election))
+    exports = f"{BASE_URL}/ResultsExport.aspx" + (f"?eid={eid}" if eid else "")
     jobs = [
-        ("statewide", None, f"{BASE_URL}/ResultsExport.aspx", "ctl00$MainContent$Statewide"),
-        ("legislative", None, f"{BASE_URL}/ResultsExport.aspx", "ctl00$MainContent$Legislative"),
+        ("statewide", None, exports, "ctl00$MainContent$Statewide"),
+        ("legislative", None, exports, "ctl00$MainContent$Legislative"),
     ]
     jobs.extend(("county", number,
-                 f"{BASE_URL}/ResultsSW.aspx?type=CTYALL&cty={number}&map=CTY",
+                 f"{BASE_URL}/ResultsSW.aspx?type=CTYALL&cty={number}&map=CTY" + (f"&eid={eid}" if eid else ""),
                  "ctl00$NavLinks$lnkbtnSWExport") for number in args.counties)
     try:
         for kind, number, url, target in jobs:
@@ -437,14 +497,17 @@ def fetch(args):
             print(f"Downloading {filename}…", flush=True)
             try:
                 sources = []
-                try:
-                    download_export(url, target, snapshot / filename, args.year, args.election,
-                                    COUNTIES[number] if number else None)
-                except Exception as exc:
-                    if not number:
-                        raise
-                    print(f"  Bulk export failed ({exc}); trying per-race exports.", flush=True)
+                if number and eid:
                     sources = assemble_county(url, snapshot / filename, number, args.year, args.election)
+                else:
+                    try:
+                        download_export(url, target, snapshot / filename, args.year, args.election,
+                                        COUNTIES[number] if number else None)
+                    except Exception as exc:
+                        if not number:
+                            raise
+                        print(f"  Bulk export failed ({exc}); trying per-race exports.", flush=True)
+                        sources = assemble_county(url, snapshot / filename, number, args.year, args.election)
                 errors = [s for s in sources if "error" in s]
                 manifest["files"] = [f for f in manifest["files"] if (f["kind"], f.get("county_id")) != (kind, number)]
                 manifest["files"].append({"kind": kind, "county_id": number,
