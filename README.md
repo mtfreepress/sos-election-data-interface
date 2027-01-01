@@ -4,7 +4,7 @@ System for wrangling election data from the MT Secretary of State's office and e
 
 ### Current workflow (2026 onward)
 
-`process/election_results.py` downloads and parses the live [SOS exports](https://electionresults.mt.gov/ResultsExport.aspx). It reads full contest titles inside workbooks instead of hardcoding election-specific numeric IDs or truncated worksheet names. Historical scripts remain available below.
+`process/election_results.py` downloads and parses the live [SOS exports](https://electionresults.mt.gov/ResultsExport.aspx) and the [June 2, 2026 primary archive](https://electionresults.mt.gov/ResultsExport.aspx?eid=450002928). It reads full contest titles inside workbooks instead of hardcoding election-specific numeric IDs or truncated worksheet names. Historical scripts remain available below.
 
 The included November 20, 2026 capture is in `sos-data/2026/general/2026-11-20-live/`. Its generated CSVs are in `cleaned/2026/general/` and `outputs/2026/general/`; `cleaned/2026/general/validation.json` records coverage and reconciliation results.
 
@@ -14,6 +14,31 @@ Install dependencies into a virtual environment:
 python3 -m venv venv
 venv/bin/python -m pip install -r requirements.txt
 ```
+
+#### 2026 primary
+
+To regenerate the primary CSVs from the included snapshot, run:
+
+```sh
+venv/bin/python process/election_results.py parse \
+  --snapshot sos-data/2026/primary/2027-01-01-archive
+```
+
+To download a fresh snapshot and parse it, run:
+
+```sh
+venv/bin/python process/election_results.py fetch \
+  --year 2026 --election primary --counties all \
+  --destination sos-data/2026/primary/my-snapshot
+venv/bin/python process/election_results.py parse \
+  --snapshot sos-data/2026/primary/my-snapshot
+```
+
+For this primary, the downloader selects SOS election ID `450002928`. The statewide and legislative workbooks are marked **unofficial**. Archived county spreadsheets returned empty tables, so the downloader builds county workbooks from the SOS archive API. It requests each party separately and checks precinct sums against independent county totals. The original responses and URLs are in `race-exports/`.
+
+The archive sometimes gives multiple names to the same precinct ID. The importer keeps the first label in uppercase, counts each candidate once per county and precinct ID, and rejects conflicting votes. It uses the statewide workbook spelling `AL DOC OLSZEWSKI` for the API's `AL 'DOC' OLSZEWSKI`. For Supreme Court Justice #4, SOS lists 727 precincts but supplies 728 distinct county and precinct ID pairs. All supplied rows are retained.
+
+#### Live exports
 
 Download statewide and legislative exports, plus all 56 counties:
 
@@ -25,7 +50,7 @@ venv/bin/python process/election_results.py fetch \
 
 The destination must be new. Omitting it creates a UTC timestamped directory automatically. Use `--counties none` (the default) for statewide/legislative totals only, or `--counties 1,32,56` for selected counties. County IDs are SOS's alphabetical IDs, 1–56; they are not license-plate numbers.
 
-The downloader saves a `manifest.json` with source URLs, download times, requested counties, and failures. Every workbook must match the requested election and pass its own row-sum checks before it is accepted. The live URL serves the **current** election: changing `--year` cannot retrieve an archived election. In 2028, change the year and destination once the SOS site actually serves 2028 results. Primary elections use `--election primary`.
+The downloader saves a `manifest.json` with source URLs, download times, requested counties, and failures. Every workbook must match the requested election and pass its own row-sum checks before it is accepted. Except for elections listed in `ARCHIVE_IDS`, the live URL serves the **current** election. Changing `--year` alone cannot retrieve an archived election. In 2028, change the year and destination once the SOS site actually serves 2028 results. Primary elections use `--election primary`.
 
 If bulk county exports return SOS error pages, the downloader automatically tries the county page's individual race exports and assembles a county workbook. If a race's Excel export also fails, it tries the public JSON service used by the site's precinct-results display, validating precinct sums against a separate county-total request. The original per-race workbooks, JSON responses, and request metadata remain in `race-exports/`; workbooks are reused across counties. If all methods for an individual race fail, successful races are retained, the missing race is recorded, and the command exits with status 1. An assembled county workbook is derived data; its originals are listed under `assembled_from` in the manifest.
 

@@ -1,0 +1,1679 @@
+election,type,race,race_name,key,county,precinct,party,candidate,votes
+2026-primary,statewide,us-senate,U.S. Senate,BEAVERHEAD,BEAVERHEAD,,Republican,KURT ALME,1561
+2026-primary,statewide,us-senate,U.S. Senate,BIG HORN,BIG HORN,,Republican,KURT ALME,646
+2026-primary,statewide,us-senate,U.S. Senate,BLAINE,BLAINE,,Republican,KURT ALME,540
+2026-primary,statewide,us-senate,U.S. Senate,BROADWATER,BROADWATER,,Republican,KURT ALME,1245
+2026-primary,statewide,us-senate,U.S. Senate,CARBON,CARBON,,Republican,KURT ALME,1952
+2026-primary,statewide,us-senate,U.S. Senate,CARTER,CARTER,,Republican,KURT ALME,387
+2026-primary,statewide,us-senate,U.S. Senate,CASCADE,CASCADE,,Republican,KURT ALME,8325
+2026-primary,statewide,us-senate,U.S. Senate,CHOUTEAU,CHOUTEAU,,Republican,KURT ALME,831
+2026-primary,statewide,us-senate,U.S. Senate,CUSTER,CUSTER,,Republican,KURT ALME,1835
+2026-primary,statewide,us-senate,U.S. Senate,DANIELS,DANIELS,,Republican,KURT ALME,306
+2026-primary,statewide,us-senate,U.S. Senate,DAWSON,DAWSON,,Republican,KURT ALME,1519
+2026-primary,statewide,us-senate,U.S. Senate,DEER LODGE,DEER LODGE,,Republican,KURT ALME,776
+2026-primary,statewide,us-senate,U.S. Senate,FALLON,FALLON,,Republican,KURT ALME,630
+2026-primary,statewide,us-senate,U.S. Senate,FERGUS,FERGUS,,Republican,KURT ALME,2176
+2026-primary,statewide,us-senate,U.S. Senate,FLATHEAD,FLATHEAD,,Republican,KURT ALME,15315
+2026-primary,statewide,us-senate,U.S. Senate,GALLATIN,GALLATIN,,Republican,KURT ALME,9957
+2026-primary,statewide,us-senate,U.S. Senate,GARFIELD,GARFIELD,,Republican,KURT ALME,305
+2026-primary,statewide,us-senate,U.S. Senate,GLACIER,GLACIER,,Republican,KURT ALME,567
+2026-primary,statewide,us-senate,U.S. Senate,GOLDEN VALLEY,GOLDEN VALLEY,,Republican,KURT ALME,166
+2026-primary,statewide,us-senate,U.S. Senate,GRANITE,GRANITE,,Republican,KURT ALME,666
+2026-primary,statewide,us-senate,U.S. Senate,HILL,HILL,,Republican,KURT ALME,1177
+2026-primary,statewide,us-senate,U.S. Senate,JEFFERSON,JEFFERSON,,Republican,KURT ALME,1909
+2026-primary,statewide,us-senate,U.S. Senate,JUDITH BASIN,JUDITH BASIN,,Republican,KURT ALME,423
+2026-primary,statewide,us-senate,U.S. Senate,LAKE,LAKE,,Republican,KURT ALME,3875
+2026-primary,statewide,us-senate,U.S. Senate,LEWIS AND CLARK,LEWIS AND CLARK,,Republican,KURT ALME,7845
+2026-primary,statewide,us-senate,U.S. Senate,LIBERTY,LIBERTY,,Republican,KURT ALME,348
+2026-primary,statewide,us-senate,U.S. Senate,LINCOLN,LINCOLN,,Republican,KURT ALME,3341
+2026-primary,statewide,us-senate,U.S. Senate,MADISON,MADISON,,Republican,KURT ALME,1862
+2026-primary,statewide,us-senate,U.S. Senate,MCCONE,MCCONE,,Republican,KURT ALME,402
+2026-primary,statewide,us-senate,U.S. Senate,MEAGHER,MEAGHER,,Republican,KURT ALME,397
+2026-primary,statewide,us-senate,U.S. Senate,MINERAL,MINERAL,,Republican,KURT ALME,874
+2026-primary,statewide,us-senate,U.S. Senate,MISSOULA,MISSOULA,,Republican,KURT ALME,8503
+2026-primary,statewide,us-senate,U.S. Senate,MUSSELSHELL,MUSSELSHELL,,Republican,KURT ALME,1135
+2026-primary,statewide,us-senate,U.S. Senate,PARK,PARK,,Republican,KURT ALME,1892
+2026-primary,statewide,us-senate,U.S. Senate,PETROLEUM,PETROLEUM,,Republican,KURT ALME,116
+2026-primary,statewide,us-senate,U.S. Senate,PHILLIPS,PHILLIPS,,Republican,KURT ALME,1002
+2026-primary,statewide,us-senate,U.S. Senate,PONDERA,PONDERA,,Republican,KURT ALME,1158
+2026-primary,statewide,us-senate,U.S. Senate,POWDER RIVER,POWDER RIVER,,Republican,KURT ALME,418
+2026-primary,statewide,us-senate,U.S. Senate,POWELL,POWELL,,Republican,KURT ALME,1018
+2026-primary,statewide,us-senate,U.S. Senate,PRAIRIE,PRAIRIE,,Republican,KURT ALME,280
+2026-primary,statewide,us-senate,U.S. Senate,RAVALLI,RAVALLI,,Republican,KURT ALME,8134
+2026-primary,statewide,us-senate,U.S. Senate,RICHLAND,RICHLAND,,Republican,KURT ALME,1393
+2026-primary,statewide,us-senate,U.S. Senate,ROOSEVELT,ROOSEVELT,,Republican,KURT ALME,495
+2026-primary,statewide,us-senate,U.S. Senate,ROSEBUD,ROSEBUD,,Republican,KURT ALME,1002
+2026-primary,statewide,us-senate,U.S. Senate,SANDERS,SANDERS,,Republican,KURT ALME,2484
+2026-primary,statewide,us-senate,U.S. Senate,SHERIDAN,SHERIDAN,,Republican,KURT ALME,544
+2026-primary,statewide,us-senate,U.S. Senate,SILVER BOW,SILVER BOW,,Republican,KURT ALME,2245
+2026-primary,statewide,us-senate,U.S. Senate,STILLWATER,STILLWATER,,Republican,KURT ALME,1752
+2026-primary,statewide,us-senate,U.S. Senate,SWEET GRASS,SWEET GRASS,,Republican,KURT ALME,743
+2026-primary,statewide,us-senate,U.S. Senate,TETON,TETON,,Republican,KURT ALME,1191
+2026-primary,statewide,us-senate,U.S. Senate,TOOLE,TOOLE,,Republican,KURT ALME,862
+2026-primary,statewide,us-senate,U.S. Senate,TREASURE,TREASURE,,Republican,KURT ALME,199
+2026-primary,statewide,us-senate,U.S. Senate,VALLEY,VALLEY,,Republican,KURT ALME,1246
+2026-primary,statewide,us-senate,U.S. Senate,WHEATLAND,WHEATLAND,,Republican,KURT ALME,360
+2026-primary,statewide,us-senate,U.S. Senate,WIBAUX,WIBAUX,,Republican,KURT ALME,180
+2026-primary,statewide,us-senate,U.S. Senate,YELLOWSTONE,YELLOWSTONE,,Republican,KURT ALME,18206
+2026-primary,statewide,us-senate,U.S. Senate,BEAVERHEAD,BEAVERHEAD,,Republican,LEE CALHOUN,319
+2026-primary,statewide,us-senate,U.S. Senate,BIG HORN,BIG HORN,,Republican,LEE CALHOUN,119
+2026-primary,statewide,us-senate,U.S. Senate,BLAINE,BLAINE,,Republican,LEE CALHOUN,135
+2026-primary,statewide,us-senate,U.S. Senate,BROADWATER,BROADWATER,,Republican,LEE CALHOUN,186
+2026-primary,statewide,us-senate,U.S. Senate,CARBON,CARBON,,Republican,LEE CALHOUN,485
+2026-primary,statewide,us-senate,U.S. Senate,CARTER,CARTER,,Republican,LEE CALHOUN,70
+2026-primary,statewide,us-senate,U.S. Senate,CASCADE,CASCADE,,Republican,LEE CALHOUN,1929
+2026-primary,statewide,us-senate,U.S. Senate,CHOUTEAU,CHOUTEAU,,Republican,LEE CALHOUN,236
+2026-primary,statewide,us-senate,U.S. Senate,CUSTER,CUSTER,,Republican,LEE CALHOUN,220
+2026-primary,statewide,us-senate,U.S. Senate,DANIELS,DANIELS,,Republican,LEE CALHOUN,65
+2026-primary,statewide,us-senate,U.S. Senate,DAWSON,DAWSON,,Republican,LEE CALHOUN,527
+2026-primary,statewide,us-senate,U.S. Senate,DEER LODGE,DEER LODGE,,Republican,LEE CALHOUN,122
+2026-primary,statewide,us-senate,U.S. Senate,FALLON,FALLON,,Republican,LEE CALHOUN,99
+2026-primary,statewide,us-senate,U.S. Senate,FERGUS,FERGUS,,Republican,LEE CALHOUN,480
+2026-primary,statewide,us-senate,U.S. Senate,FLATHEAD,FLATHEAD,,Republican,LEE CALHOUN,2516
+2026-primary,statewide,us-senate,U.S. Senate,GALLATIN,GALLATIN,,Republican,LEE CALHOUN,1601
+2026-primary,statewide,us-senate,U.S. Senate,GARFIELD,GARFIELD,,Republican,LEE CALHOUN,49
+2026-primary,statewide,us-senate,U.S. Senate,GLACIER,GLACIER,,Republican,LEE CALHOUN,81
+2026-primary,statewide,us-senate,U.S. Senate,GOLDEN VALLEY,GOLDEN VALLEY,,Republican,LEE CALHOUN,39
+2026-primary,statewide,us-senate,U.S. Senate,GRANITE,GRANITE,,Republican,LEE CALHOUN,141
+2026-primary,statewide,us-senate,U.S. Senate,HILL,HILL,,Republican,LEE CALHOUN,205
+2026-primary,statewide,us-senate,U.S. Senate,JEFFERSON,JEFFERSON,,Republican,LEE CALHOUN,263
+2026-primary,statewide,us-senate,U.S. Senate,JUDITH BASIN,JUDITH BASIN,,Republican,LEE CALHOUN,85
+2026-primary,statewide,us-senate,U.S. Senate,LAKE,LAKE,,Republican,LEE CALHOUN,700
+2026-primary,statewide,us-senate,U.S. Senate,LEWIS AND CLARK,LEWIS AND CLARK,,Republican,LEE CALHOUN,1318
+2026-primary,statewide,us-senate,U.S. Senate,LIBERTY,LIBERTY,,Republican,LEE CALHOUN,77
+2026-primary,statewide,us-senate,U.S. Senate,LINCOLN,LINCOLN,,Republican,LEE CALHOUN,746
+2026-primary,statewide,us-senate,U.S. Senate,MADISON,MADISON,,Republican,LEE CALHOUN,352
+2026-primary,statewide,us-senate,U.S. Senate,MCCONE,MCCONE,,Republican,LEE CALHOUN,102
+2026-primary,statewide,us-senate,U.S. Senate,MEAGHER,MEAGHER,,Republican,LEE CALHOUN,42
+2026-primary,statewide,us-senate,U.S. Senate,MINERAL,MINERAL,,Republican,LEE CALHOUN,274
+2026-primary,statewide,us-senate,U.S. Senate,MISSOULA,MISSOULA,,Republican,LEE CALHOUN,1381
+2026-primary,statewide,us-senate,U.S. Senate,MUSSELSHELL,MUSSELSHELL,,Republican,LEE CALHOUN,252
+2026-primary,statewide,us-senate,U.S. Senate,PARK,PARK,,Republican,LEE CALHOUN,256
+2026-primary,statewide,us-senate,U.S. Senate,PETROLEUM,PETROLEUM,,Republican,LEE CALHOUN,21
+2026-primary,statewide,us-senate,U.S. Senate,PHILLIPS,PHILLIPS,,Republican,LEE CALHOUN,200
+2026-primary,statewide,us-senate,U.S. Senate,PONDERA,PONDERA,,Republican,LEE CALHOUN,242
+2026-primary,statewide,us-senate,U.S. Senate,POWDER RIVER,POWDER RIVER,,Republican,LEE CALHOUN,123
+2026-primary,statewide,us-senate,U.S. Senate,POWELL,POWELL,,Republican,LEE CALHOUN,229
+2026-primary,statewide,us-senate,U.S. Senate,PRAIRIE,PRAIRIE,,Republican,LEE CALHOUN,63
+2026-primary,statewide,us-senate,U.S. Senate,RAVALLI,RAVALLI,,Republican,LEE CALHOUN,1409
+2026-primary,statewide,us-senate,U.S. Senate,RICHLAND,RICHLAND,,Republican,LEE CALHOUN,650
+2026-primary,statewide,us-senate,U.S. Senate,ROOSEVELT,ROOSEVELT,,Republican,LEE CALHOUN,108
+2026-primary,statewide,us-senate,U.S. Senate,ROSEBUD,ROSEBUD,,Republican,LEE CALHOUN,253
+2026-primary,statewide,us-senate,U.S. Senate,SANDERS,SANDERS,,Republican,LEE CALHOUN,341
+2026-primary,statewide,us-senate,U.S. Senate,SHERIDAN,SHERIDAN,,Republican,LEE CALHOUN,227
+2026-primary,statewide,us-senate,U.S. Senate,SILVER BOW,SILVER BOW,,Republican,LEE CALHOUN,373
+2026-primary,statewide,us-senate,U.S. Senate,STILLWATER,STILLWATER,,Republican,LEE CALHOUN,404
+2026-primary,statewide,us-senate,U.S. Senate,SWEET GRASS,SWEET GRASS,,Republican,LEE CALHOUN,121
+2026-primary,statewide,us-senate,U.S. Senate,TETON,TETON,,Republican,LEE CALHOUN,323
+2026-primary,statewide,us-senate,U.S. Senate,TOOLE,TOOLE,,Republican,LEE CALHOUN,95
+2026-primary,statewide,us-senate,U.S. Senate,TREASURE,TREASURE,,Republican,LEE CALHOUN,39
+2026-primary,statewide,us-senate,U.S. Senate,VALLEY,VALLEY,,Republican,LEE CALHOUN,294
+2026-primary,statewide,us-senate,U.S. Senate,WHEATLAND,WHEATLAND,,Republican,LEE CALHOUN,58
+2026-primary,statewide,us-senate,U.S. Senate,WIBAUX,WIBAUX,,Republican,LEE CALHOUN,64
+2026-primary,statewide,us-senate,U.S. Senate,YELLOWSTONE,YELLOWSTONE,,Republican,LEE CALHOUN,2763
+2026-primary,statewide,us-senate,U.S. Senate,BEAVERHEAD,BEAVERHEAD,,Republican,CHARLES WALKING CHILD,296
+2026-primary,statewide,us-senate,U.S. Senate,BIG HORN,BIG HORN,,Republican,CHARLES WALKING CHILD,121
+2026-primary,statewide,us-senate,U.S. Senate,BLAINE,BLAINE,,Republican,CHARLES WALKING CHILD,76
+2026-primary,statewide,us-senate,U.S. Senate,BROADWATER,BROADWATER,,Republican,CHARLES WALKING CHILD,150
+2026-primary,statewide,us-senate,U.S. Senate,CARBON,CARBON,,Republican,CHARLES WALKING CHILD,391
+2026-primary,statewide,us-senate,U.S. Senate,CARTER,CARTER,,Republican,CHARLES WALKING CHILD,46
+2026-primary,statewide,us-senate,U.S. Senate,CASCADE,CASCADE,,Republican,CHARLES WALKING CHILD,1643
+2026-primary,statewide,us-senate,U.S. Senate,CHOUTEAU,CHOUTEAU,,Republican,CHARLES WALKING CHILD,168
+2026-primary,statewide,us-senate,U.S. Senate,CUSTER,CUSTER,,Republican,CHARLES WALKING CHILD,157
+2026-primary,statewide,us-senate,U.S. Senate,DANIELS,DANIELS,,Republican,CHARLES WALKING CHILD,28
+2026-primary,statewide,us-senate,U.S. Senate,DAWSON,DAWSON,,Republican,CHARLES WALKING CHILD,292
+2026-primary,statewide,us-senate,U.S. Senate,DEER LODGE,DEER LODGE,,Republican,CHARLES WALKING CHILD,104
+2026-primary,statewide,us-senate,U.S. Senate,FALLON,FALLON,,Republican,CHARLES WALKING CHILD,44
+2026-primary,statewide,us-senate,U.S. Senate,FERGUS,FERGUS,,Republican,CHARLES WALKING CHILD,269
+2026-primary,statewide,us-senate,U.S. Senate,FLATHEAD,FLATHEAD,,Republican,CHARLES WALKING CHILD,1808
+2026-primary,statewide,us-senate,U.S. Senate,GALLATIN,GALLATIN,,Republican,CHARLES WALKING CHILD,1164
+2026-primary,statewide,us-senate,U.S. Senate,GARFIELD,GARFIELD,,Republican,CHARLES WALKING CHILD,15
+2026-primary,statewide,us-senate,U.S. Senate,GLACIER,GLACIER,,Republican,CHARLES WALKING CHILD,58
+2026-primary,statewide,us-senate,U.S. Senate,GOLDEN VALLEY,GOLDEN VALLEY,,Republican,CHARLES WALKING CHILD,14
+2026-primary,statewide,us-senate,U.S. Senate,GRANITE,GRANITE,,Republican,CHARLES WALKING CHILD,105
+2026-primary,statewide,us-senate,U.S. Senate,HILL,HILL,,Republican,CHARLES WALKING CHILD,88
+2026-primary,statewide,us-senate,U.S. Senate,JEFFERSON,JEFFERSON,,Republican,CHARLES WALKING CHILD,203
+2026-primary,statewide,us-senate,U.S. Senate,JUDITH BASIN,JUDITH BASIN,,Republican,CHARLES WALKING CHILD,38
+2026-primary,statewide,us-senate,U.S. Senate,LAKE,LAKE,,Republican,CHARLES WALKING CHILD,502
+2026-primary,statewide,us-senate,U.S. Senate,LEWIS AND CLARK,LEWIS AND CLARK,,Republican,CHARLES WALKING CHILD,894
+2026-primary,statewide,us-senate,U.S. Senate,LIBERTY,LIBERTY,,Republican,CHARLES WALKING CHILD,36
+2026-primary,statewide,us-senate,U.S. Senate,LINCOLN,LINCOLN,,Republican,CHARLES WALKING CHILD,658
+2026-primary,statewide,us-senate,U.S. Senate,MADISON,MADISON,,Republican,CHARLES WALKING CHILD,345
+2026-primary,statewide,us-senate,U.S. Senate,MCCONE,MCCONE,,Republican,CHARLES WALKING CHILD,40
+2026-primary,statewide,us-senate,U.S. Senate,MEAGHER,MEAGHER,,Republican,CHARLES WALKING CHILD,48
+2026-primary,statewide,us-senate,U.S. Senate,MINERAL,MINERAL,,Republican,CHARLES WALKING CHILD,256
+2026-primary,statewide,us-senate,U.S. Senate,MISSOULA,MISSOULA,,Republican,CHARLES WALKING CHILD,1063
+2026-primary,statewide,us-senate,U.S. Senate,MUSSELSHELL,MUSSELSHELL,,Republican,CHARLES WALKING CHILD,165
+2026-primary,statewide,us-senate,U.S. Senate,PARK,PARK,,Republican,CHARLES WALKING CHILD,178
+2026-primary,statewide,us-senate,U.S. Senate,PETROLEUM,PETROLEUM,,Republican,CHARLES WALKING CHILD,5
+2026-primary,statewide,us-senate,U.S. Senate,PHILLIPS,PHILLIPS,,Republican,CHARLES WALKING CHILD,91
+2026-primary,statewide,us-senate,U.S. Senate,PONDERA,PONDERA,,Republican,CHARLES WALKING CHILD,174
+2026-primary,statewide,us-senate,U.S. Senate,POWDER RIVER,POWDER RIVER,,Republican,CHARLES WALKING CHILD,53
+2026-primary,statewide,us-senate,U.S. Senate,POWELL,POWELL,,Republican,CHARLES WALKING CHILD,222
+2026-primary,statewide,us-senate,U.S. Senate,PRAIRIE,PRAIRIE,,Republican,CHARLES WALKING CHILD,47
+2026-primary,statewide,us-senate,U.S. Senate,RAVALLI,RAVALLI,,Republican,CHARLES WALKING CHILD,1216
+2026-primary,statewide,us-senate,U.S. Senate,RICHLAND,RICHLAND,,Republican,CHARLES WALKING CHILD,251
+2026-primary,statewide,us-senate,U.S. Senate,ROOSEVELT,ROOSEVELT,,Republican,CHARLES WALKING CHILD,40
+2026-primary,statewide,us-senate,U.S. Senate,ROSEBUD,ROSEBUD,,Republican,CHARLES WALKING CHILD,111
+2026-primary,statewide,us-senate,U.S. Senate,SANDERS,SANDERS,,Republican,CHARLES WALKING CHILD,248
+2026-primary,statewide,us-senate,U.S. Senate,SHERIDAN,SHERIDAN,,Republican,CHARLES WALKING CHILD,166
+2026-primary,statewide,us-senate,U.S. Senate,SILVER BOW,SILVER BOW,,Republican,CHARLES WALKING CHILD,269
+2026-primary,statewide,us-senate,U.S. Senate,STILLWATER,STILLWATER,,Republican,CHARLES WALKING CHILD,221
+2026-primary,statewide,us-senate,U.S. Senate,SWEET GRASS,SWEET GRASS,,Republican,CHARLES WALKING CHILD,65
+2026-primary,statewide,us-senate,U.S. Senate,TETON,TETON,,Republican,CHARLES WALKING CHILD,227
+2026-primary,statewide,us-senate,U.S. Senate,TOOLE,TOOLE,,Republican,CHARLES WALKING CHILD,83
+2026-primary,statewide,us-senate,U.S. Senate,TREASURE,TREASURE,,Republican,CHARLES WALKING CHILD,24
+2026-primary,statewide,us-senate,U.S. Senate,VALLEY,VALLEY,,Republican,CHARLES WALKING CHILD,126
+2026-primary,statewide,us-senate,U.S. Senate,WHEATLAND,WHEATLAND,,Republican,CHARLES WALKING CHILD,32
+2026-primary,statewide,us-senate,U.S. Senate,WIBAUX,WIBAUX,,Republican,CHARLES WALKING CHILD,34
+2026-primary,statewide,us-senate,U.S. Senate,YELLOWSTONE,YELLOWSTONE,,Republican,CHARLES WALKING CHILD,1306
+2026-primary,statewide,us-senate,U.S. Senate,BEAVERHEAD,BEAVERHEAD,,Democrat,ALANI BANKHEAD,206
+2026-primary,statewide,us-senate,U.S. Senate,BIG HORN,BIG HORN,,Democrat,ALANI BANKHEAD,331
+2026-primary,statewide,us-senate,U.S. Senate,BLAINE,BLAINE,,Democrat,ALANI BANKHEAD,116
+2026-primary,statewide,us-senate,U.S. Senate,BROADWATER,BROADWATER,,Democrat,ALANI BANKHEAD,182
+2026-primary,statewide,us-senate,U.S. Senate,CARBON,CARBON,,Democrat,ALANI BANKHEAD,374
+2026-primary,statewide,us-senate,U.S. Senate,CARTER,CARTER,,Democrat,ALANI BANKHEAD,1
+2026-primary,statewide,us-senate,U.S. Senate,CASCADE,CASCADE,,Democrat,ALANI BANKHEAD,2901
+2026-primary,statewide,us-senate,U.S. Senate,CHOUTEAU,CHOUTEAU,,Democrat,ALANI BANKHEAD,117
+2026-primary,statewide,us-senate,U.S. Senate,CUSTER,CUSTER,,Democrat,ALANI BANKHEAD,232
+2026-primary,statewide,us-senate,U.S. Senate,DANIELS,DANIELS,,Democrat,ALANI BANKHEAD,12
+2026-primary,statewide,us-senate,U.S. Senate,DAWSON,DAWSON,,Democrat,ALANI BANKHEAD,90
+2026-primary,statewide,us-senate,U.S. Senate,DEER LODGE,DEER LODGE,,Democrat,ALANI BANKHEAD,848
+2026-primary,statewide,us-senate,U.S. Senate,FALLON,FALLON,,Democrat,ALANI BANKHEAD,16
+2026-primary,statewide,us-senate,U.S. Senate,FERGUS,FERGUS,,Democrat,ALANI BANKHEAD,286
+2026-primary,statewide,us-senate,U.S. Senate,FLATHEAD,FLATHEAD,,Democrat,ALANI BANKHEAD,3891
+2026-primary,statewide,us-senate,U.S. Senate,GALLATIN,GALLATIN,,Democrat,ALANI BANKHEAD,6676
+2026-primary,statewide,us-senate,U.S. Senate,GARFIELD,GARFIELD,,Democrat,ALANI BANKHEAD,10
+2026-primary,statewide,us-senate,U.S. Senate,GLACIER,GLACIER,,Democrat,ALANI BANKHEAD,512
+2026-primary,statewide,us-senate,U.S. Senate,GOLDEN VALLEY,GOLDEN VALLEY,,Democrat,ALANI BANKHEAD,12
+2026-primary,statewide,us-senate,U.S. Senate,GRANITE,GRANITE,,Democrat,ALANI BANKHEAD,108
+2026-primary,statewide,us-senate,U.S. Senate,HILL,HILL,,Democrat,ALANI BANKHEAD,495
+2026-primary,statewide,us-senate,U.S. Senate,JEFFERSON,JEFFERSON,,Democrat,ALANI BANKHEAD,578
+2026-primary,statewide,us-senate,U.S. Senate,JUDITH BASIN,JUDITH BASIN,,Democrat,ALANI BANKHEAD,53
+2026-primary,statewide,us-senate,U.S. Senate,LAKE,LAKE,,Democrat,ALANI BANKHEAD,1203
+2026-primary,statewide,us-senate,U.S. Senate,LEWIS AND CLARK,LEWIS AND CLARK,,Democrat,ALANI BANKHEAD,5229
+2026-primary,statewide,us-senate,U.S. Senate,LIBERTY,LIBERTY,,Democrat,ALANI BANKHEAD,32
+2026-primary,statewide,us-senate,U.S. Senate,LINCOLN,LINCOLN,,Democrat,ALANI BANKHEAD,590
+2026-primary,statewide,us-senate,U.S. Senate,MADISON,MADISON,,Democrat,ALANI BANKHEAD,210
+2026-primary,statewide,us-senate,U.S. Senate,MCCONE,MCCONE,,Democrat,ALANI BANKHEAD,8
+2026-primary,statewide,us-senate,U.S. Senate,MEAGHER,MEAGHER,,Democrat,ALANI BANKHEAD,53
+2026-primary,statewide,us-senate,U.S. Senate,MINERAL,MINERAL,,Democrat,ALANI BANKHEAD,95
+2026-primary,statewide,us-senate,U.S. Senate,MISSOULA,MISSOULA,,Democrat,ALANI BANKHEAD,9869
+2026-primary,statewide,us-senate,U.S. Senate,MUSSELSHELL,MUSSELSHELL,,Democrat,ALANI BANKHEAD,71
+2026-primary,statewide,us-senate,U.S. Senate,PARK,PARK,,Democrat,ALANI BANKHEAD,1168
+2026-primary,statewide,us-senate,U.S. Senate,PETROLEUM,PETROLEUM,,Democrat,ALANI BANKHEAD,5
+2026-primary,statewide,us-senate,U.S. Senate,PHILLIPS,PHILLIPS,,Democrat,ALANI BANKHEAD,29
+2026-primary,statewide,us-senate,U.S. Senate,PONDERA,PONDERA,,Democrat,ALANI BANKHEAD,89
+2026-primary,statewide,us-senate,U.S. Senate,POWDER RIVER,POWDER RIVER,,Democrat,ALANI BANKHEAD,12
+2026-primary,statewide,us-senate,U.S. Senate,POWELL,POWELL,,Democrat,ALANI BANKHEAD,105
+2026-primary,statewide,us-senate,U.S. Senate,PRAIRIE,PRAIRIE,,Democrat,ALANI BANKHEAD,20
+2026-primary,statewide,us-senate,U.S. Senate,RAVALLI,RAVALLI,,Democrat,ALANI BANKHEAD,1534
+2026-primary,statewide,us-senate,U.S. Senate,RICHLAND,RICHLAND,,Democrat,ALANI BANKHEAD,58
+2026-primary,statewide,us-senate,U.S. Senate,ROOSEVELT,ROOSEVELT,,Democrat,ALANI BANKHEAD,158
+2026-primary,statewide,us-senate,U.S. Senate,ROSEBUD,ROSEBUD,,Democrat,ALANI BANKHEAD,122
+2026-primary,statewide,us-senate,U.S. Senate,SANDERS,SANDERS,,Democrat,ALANI BANKHEAD,379
+2026-primary,statewide,us-senate,U.S. Senate,SHERIDAN,SHERIDAN,,Democrat,ALANI BANKHEAD,25
+2026-primary,statewide,us-senate,U.S. Senate,SILVER BOW,SILVER BOW,,Democrat,ALANI BANKHEAD,2694
+2026-primary,statewide,us-senate,U.S. Senate,STILLWATER,STILLWATER,,Democrat,ALANI BANKHEAD,171
+2026-primary,statewide,us-senate,U.S. Senate,SWEET GRASS,SWEET GRASS,,Democrat,ALANI BANKHEAD,90
+2026-primary,statewide,us-senate,U.S. Senate,TETON,TETON,,Democrat,ALANI BANKHEAD,142
+2026-primary,statewide,us-senate,U.S. Senate,TOOLE,TOOLE,,Democrat,ALANI BANKHEAD,27
+2026-primary,statewide,us-senate,U.S. Senate,TREASURE,TREASURE,,Democrat,ALANI BANKHEAD,7
+2026-primary,statewide,us-senate,U.S. Senate,VALLEY,VALLEY,,Democrat,ALANI BANKHEAD,130
+2026-primary,statewide,us-senate,U.S. Senate,WHEATLAND,WHEATLAND,,Democrat,ALANI BANKHEAD,34
+2026-primary,statewide,us-senate,U.S. Senate,WIBAUX,WIBAUX,,Democrat,ALANI BANKHEAD,4
+2026-primary,statewide,us-senate,U.S. Senate,YELLOWSTONE,YELLOWSTONE,,Democrat,ALANI BANKHEAD,6362
+2026-primary,statewide,us-senate,U.S. Senate,BEAVERHEAD,BEAVERHEAD,,Democrat,MICHAEL BLACK WOLF,81
+2026-primary,statewide,us-senate,U.S. Senate,BIG HORN,BIG HORN,,Democrat,MICHAEL BLACK WOLF,501
+2026-primary,statewide,us-senate,U.S. Senate,BLAINE,BLAINE,,Democrat,MICHAEL BLACK WOLF,328
+2026-primary,statewide,us-senate,U.S. Senate,BROADWATER,BROADWATER,,Democrat,MICHAEL BLACK WOLF,50
+2026-primary,statewide,us-senate,U.S. Senate,CARBON,CARBON,,Democrat,MICHAEL BLACK WOLF,86
+2026-primary,statewide,us-senate,U.S. Senate,CARTER,CARTER,,Democrat,MICHAEL BLACK WOLF,2
+2026-primary,statewide,us-senate,U.S. Senate,CASCADE,CASCADE,,Democrat,MICHAEL BLACK WOLF,726
+2026-primary,statewide,us-senate,U.S. Senate,CHOUTEAU,CHOUTEAU,,Democrat,MICHAEL BLACK WOLF,55
+2026-primary,statewide,us-senate,U.S. Senate,CUSTER,CUSTER,,Democrat,MICHAEL BLACK WOLF,90
+2026-primary,statewide,us-senate,U.S. Senate,DANIELS,DANIELS,,Democrat,MICHAEL BLACK WOLF,3
+2026-primary,statewide,us-senate,U.S. Senate,DAWSON,DAWSON,,Democrat,MICHAEL BLACK WOLF,39
+2026-primary,statewide,us-senate,U.S. Senate,DEER LODGE,DEER LODGE,,Democrat,MICHAEL BLACK WOLF,170
+2026-primary,statewide,us-senate,U.S. Senate,FALLON,FALLON,,Democrat,MICHAEL BLACK WOLF,10
+2026-primary,statewide,us-senate,U.S. Senate,FERGUS,FERGUS,,Democrat,MICHAEL BLACK WOLF,80
+2026-primary,statewide,us-senate,U.S. Senate,FLATHEAD,FLATHEAD,,Democrat,MICHAEL BLACK WOLF,1138
+2026-primary,statewide,us-senate,U.S. Senate,GALLATIN,GALLATIN,,Democrat,MICHAEL BLACK WOLF,1798
+2026-primary,statewide,us-senate,U.S. Senate,GARFIELD,GARFIELD,,Democrat,MICHAEL BLACK WOLF,3
+2026-primary,statewide,us-senate,U.S. Senate,GLACIER,GLACIER,,Democrat,MICHAEL BLACK WOLF,685
+2026-primary,statewide,us-senate,U.S. Senate,GOLDEN VALLEY,GOLDEN VALLEY,,Democrat,MICHAEL BLACK WOLF,3
+2026-primary,statewide,us-senate,U.S. Senate,GRANITE,GRANITE,,Democrat,MICHAEL BLACK WOLF,50
+2026-primary,statewide,us-senate,U.S. Senate,HILL,HILL,,Democrat,MICHAEL BLACK WOLF,218
+2026-primary,statewide,us-senate,U.S. Senate,JEFFERSON,JEFFERSON,,Democrat,MICHAEL BLACK WOLF,129
+2026-primary,statewide,us-senate,U.S. Senate,JUDITH BASIN,JUDITH BASIN,,Democrat,MICHAEL BLACK WOLF,13
+2026-primary,statewide,us-senate,U.S. Senate,LAKE,LAKE,,Democrat,MICHAEL BLACK WOLF,574
+2026-primary,statewide,us-senate,U.S. Senate,LEWIS AND CLARK,LEWIS AND CLARK,,Democrat,MICHAEL BLACK WOLF,907
+2026-primary,statewide,us-senate,U.S. Senate,LIBERTY,LIBERTY,,Democrat,MICHAEL BLACK WOLF,5
+2026-primary,statewide,us-senate,U.S. Senate,LINCOLN,LINCOLN,,Democrat,MICHAEL BLACK WOLF,239
+2026-primary,statewide,us-senate,U.S. Senate,MADISON,MADISON,,Democrat,MICHAEL BLACK WOLF,92
+2026-primary,statewide,us-senate,U.S. Senate,MCCONE,MCCONE,,Democrat,MICHAEL BLACK WOLF,0
+2026-primary,statewide,us-senate,U.S. Senate,MEAGHER,MEAGHER,,Democrat,MICHAEL BLACK WOLF,15
+2026-primary,statewide,us-senate,U.S. Senate,MINERAL,MINERAL,,Democrat,MICHAEL BLACK WOLF,44
+2026-primary,statewide,us-senate,U.S. Senate,MISSOULA,MISSOULA,,Democrat,MICHAEL BLACK WOLF,3180
+2026-primary,statewide,us-senate,U.S. Senate,MUSSELSHELL,MUSSELSHELL,,Democrat,MICHAEL BLACK WOLF,16
+2026-primary,statewide,us-senate,U.S. Senate,PARK,PARK,,Democrat,MICHAEL BLACK WOLF,247
+2026-primary,statewide,us-senate,U.S. Senate,PETROLEUM,PETROLEUM,,Democrat,MICHAEL BLACK WOLF,1
+2026-primary,statewide,us-senate,U.S. Senate,PHILLIPS,PHILLIPS,,Democrat,MICHAEL BLACK WOLF,36
+2026-primary,statewide,us-senate,U.S. Senate,PONDERA,PONDERA,,Democrat,MICHAEL BLACK WOLF,61
+2026-primary,statewide,us-senate,U.S. Senate,POWDER RIVER,POWDER RIVER,,Democrat,MICHAEL BLACK WOLF,2
+2026-primary,statewide,us-senate,U.S. Senate,POWELL,POWELL,,Democrat,MICHAEL BLACK WOLF,55
+2026-primary,statewide,us-senate,U.S. Senate,PRAIRIE,PRAIRIE,,Democrat,MICHAEL BLACK WOLF,3
+2026-primary,statewide,us-senate,U.S. Senate,RAVALLI,RAVALLI,,Democrat,MICHAEL BLACK WOLF,504
+2026-primary,statewide,us-senate,U.S. Senate,RICHLAND,RICHLAND,,Democrat,MICHAEL BLACK WOLF,44
+2026-primary,statewide,us-senate,U.S. Senate,ROOSEVELT,ROOSEVELT,,Democrat,MICHAEL BLACK WOLF,263
+2026-primary,statewide,us-senate,U.S. Senate,ROSEBUD,ROSEBUD,,Democrat,MICHAEL BLACK WOLF,144
+2026-primary,statewide,us-senate,U.S. Senate,SANDERS,SANDERS,,Democrat,MICHAEL BLACK WOLF,185
+2026-primary,statewide,us-senate,U.S. Senate,SHERIDAN,SHERIDAN,,Democrat,MICHAEL BLACK WOLF,13
+2026-primary,statewide,us-senate,U.S. Senate,SILVER BOW,SILVER BOW,,Democrat,MICHAEL BLACK WOLF,547
+2026-primary,statewide,us-senate,U.S. Senate,STILLWATER,STILLWATER,,Democrat,MICHAEL BLACK WOLF,53
+2026-primary,statewide,us-senate,U.S. Senate,SWEET GRASS,SWEET GRASS,,Democrat,MICHAEL BLACK WOLF,23
+2026-primary,statewide,us-senate,U.S. Senate,TETON,TETON,,Democrat,MICHAEL BLACK WOLF,39
+2026-primary,statewide,us-senate,U.S. Senate,TOOLE,TOOLE,,Democrat,MICHAEL BLACK WOLF,21
+2026-primary,statewide,us-senate,U.S. Senate,TREASURE,TREASURE,,Democrat,MICHAEL BLACK WOLF,1
+2026-primary,statewide,us-senate,U.S. Senate,VALLEY,VALLEY,,Democrat,MICHAEL BLACK WOLF,38
+2026-primary,statewide,us-senate,U.S. Senate,WHEATLAND,WHEATLAND,,Democrat,MICHAEL BLACK WOLF,12
+2026-primary,statewide,us-senate,U.S. Senate,WIBAUX,WIBAUX,,Democrat,MICHAEL BLACK WOLF,4
+2026-primary,statewide,us-senate,U.S. Senate,YELLOWSTONE,YELLOWSTONE,,Democrat,MICHAEL BLACK WOLF,1052
+2026-primary,statewide,us-senate,U.S. Senate,BEAVERHEAD,BEAVERHEAD,,Democrat,MICHAEL HUMMERT,24
+2026-primary,statewide,us-senate,U.S. Senate,BIG HORN,BIG HORN,,Democrat,MICHAEL HUMMERT,23
+2026-primary,statewide,us-senate,U.S. Senate,BLAINE,BLAINE,,Democrat,MICHAEL HUMMERT,21
+2026-primary,statewide,us-senate,U.S. Senate,BROADWATER,BROADWATER,,Democrat,MICHAEL HUMMERT,26
+2026-primary,statewide,us-senate,U.S. Senate,CARBON,CARBON,,Democrat,MICHAEL HUMMERT,40
+2026-primary,statewide,us-senate,U.S. Senate,CARTER,CARTER,,Democrat,MICHAEL HUMMERT,5
+2026-primary,statewide,us-senate,U.S. Senate,CASCADE,CASCADE,,Democrat,MICHAEL HUMMERT,308
+2026-primary,statewide,us-senate,U.S. Senate,CHOUTEAU,CHOUTEAU,,Democrat,MICHAEL HUMMERT,13
+2026-primary,statewide,us-senate,U.S. Senate,CUSTER,CUSTER,,Democrat,MICHAEL HUMMERT,30
+2026-primary,statewide,us-senate,U.S. Senate,DANIELS,DANIELS,,Democrat,MICHAEL HUMMERT,1
+2026-primary,statewide,us-senate,U.S. Senate,DAWSON,DAWSON,,Democrat,MICHAEL HUMMERT,19
+2026-primary,statewide,us-senate,U.S. Senate,DEER LODGE,DEER LODGE,,Democrat,MICHAEL HUMMERT,63
+2026-primary,statewide,us-senate,U.S. Senate,FALLON,FALLON,,Democrat,MICHAEL HUMMERT,2
+2026-primary,statewide,us-senate,U.S. Senate,FERGUS,FERGUS,,Democrat,MICHAEL HUMMERT,20
+2026-primary,statewide,us-senate,U.S. Senate,FLATHEAD,FLATHEAD,,Democrat,MICHAEL HUMMERT,380
+2026-primary,statewide,us-senate,U.S. Senate,GALLATIN,GALLATIN,,Democrat,MICHAEL HUMMERT,541
+2026-primary,statewide,us-senate,U.S. Senate,GARFIELD,GARFIELD,,Democrat,MICHAEL HUMMERT,1
+2026-primary,statewide,us-senate,U.S. Senate,GLACIER,GLACIER,,Democrat,MICHAEL HUMMERT,35
+2026-primary,statewide,us-senate,U.S. Senate,GOLDEN VALLEY,GOLDEN VALLEY,,Democrat,MICHAEL HUMMERT,1
+2026-primary,statewide,us-senate,U.S. Senate,GRANITE,GRANITE,,Democrat,MICHAEL HUMMERT,8
+2026-primary,statewide,us-senate,U.S. Senate,HILL,HILL,,Democrat,MICHAEL HUMMERT,84
+2026-primary,statewide,us-senate,U.S. Senate,JEFFERSON,JEFFERSON,,Democrat,MICHAEL HUMMERT,71
+2026-primary,statewide,us-senate,U.S. Senate,JUDITH BASIN,JUDITH BASIN,,Democrat,MICHAEL HUMMERT,13
+2026-primary,statewide,us-senate,U.S. Senate,LAKE,LAKE,,Democrat,MICHAEL HUMMERT,96
+2026-primary,statewide,us-senate,U.S. Senate,LEWIS AND CLARK,LEWIS AND CLARK,,Democrat,MICHAEL HUMMERT,379
+2026-primary,statewide,us-senate,U.S. Senate,LIBERTY,LIBERTY,,Democrat,MICHAEL HUMMERT,6
+2026-primary,statewide,us-senate,U.S. Senate,LINCOLN,LINCOLN,,Democrat,MICHAEL HUMMERT,55
+2026-primary,statewide,us-senate,U.S. Senate,MADISON,MADISON,,Democrat,MICHAEL HUMMERT,23
+2026-primary,statewide,us-senate,U.S. Senate,MCCONE,MCCONE,,Democrat,MICHAEL HUMMERT,9
+2026-primary,statewide,us-senate,U.S. Senate,MEAGHER,MEAGHER,,Democrat,MICHAEL HUMMERT,5
+2026-primary,statewide,us-senate,U.S. Senate,MINERAL,MINERAL,,Democrat,MICHAEL HUMMERT,11
+2026-primary,statewide,us-senate,U.S. Senate,MISSOULA,MISSOULA,,Democrat,MICHAEL HUMMERT,686
+2026-primary,statewide,us-senate,U.S. Senate,MUSSELSHELL,MUSSELSHELL,,Democrat,MICHAEL HUMMERT,10
+2026-primary,statewide,us-senate,U.S. Senate,PARK,PARK,,Democrat,MICHAEL HUMMERT,59
+2026-primary,statewide,us-senate,U.S. Senate,PETROLEUM,PETROLEUM,,Democrat,MICHAEL HUMMERT,0
+2026-primary,statewide,us-senate,U.S. Senate,PHILLIPS,PHILLIPS,,Democrat,MICHAEL HUMMERT,6
+2026-primary,statewide,us-senate,U.S. Senate,PONDERA,PONDERA,,Democrat,MICHAEL HUMMERT,9
+2026-primary,statewide,us-senate,U.S. Senate,POWDER RIVER,POWDER RIVER,,Democrat,MICHAEL HUMMERT,2
+2026-primary,statewide,us-senate,U.S. Senate,POWELL,POWELL,,Democrat,MICHAEL HUMMERT,18
+2026-primary,statewide,us-senate,U.S. Senate,PRAIRIE,PRAIRIE,,Democrat,MICHAEL HUMMERT,0
+2026-primary,statewide,us-senate,U.S. Senate,RAVALLI,RAVALLI,,Democrat,MICHAEL HUMMERT,152
+2026-primary,statewide,us-senate,U.S. Senate,RICHLAND,RICHLAND,,Democrat,MICHAEL HUMMERT,16
+2026-primary,statewide,us-senate,U.S. Senate,ROOSEVELT,ROOSEVELT,,Democrat,MICHAEL HUMMERT,8
+2026-primary,statewide,us-senate,U.S. Senate,ROSEBUD,ROSEBUD,,Democrat,MICHAEL HUMMERT,20
+2026-primary,statewide,us-senate,U.S. Senate,SANDERS,SANDERS,,Democrat,MICHAEL HUMMERT,36
+2026-primary,statewide,us-senate,U.S. Senate,SHERIDAN,SHERIDAN,,Democrat,MICHAEL HUMMERT,5
+2026-primary,statewide,us-senate,U.S. Senate,SILVER BOW,SILVER BOW,,Democrat,MICHAEL HUMMERT,248
+2026-primary,statewide,us-senate,U.S. Senate,STILLWATER,STILLWATER,,Democrat,MICHAEL HUMMERT,17
+2026-primary,statewide,us-senate,U.S. Senate,SWEET GRASS,SWEET GRASS,,Democrat,MICHAEL HUMMERT,7
+2026-primary,statewide,us-senate,U.S. Senate,TETON,TETON,,Democrat,MICHAEL HUMMERT,14
+2026-primary,statewide,us-senate,U.S. Senate,TOOLE,TOOLE,,Democrat,MICHAEL HUMMERT,11
+2026-primary,statewide,us-senate,U.S. Senate,TREASURE,TREASURE,,Democrat,MICHAEL HUMMERT,3
+2026-primary,statewide,us-senate,U.S. Senate,VALLEY,VALLEY,,Democrat,MICHAEL HUMMERT,24
+2026-primary,statewide,us-senate,U.S. Senate,WHEATLAND,WHEATLAND,,Democrat,MICHAEL HUMMERT,6
+2026-primary,statewide,us-senate,U.S. Senate,WIBAUX,WIBAUX,,Democrat,MICHAEL HUMMERT,2
+2026-primary,statewide,us-senate,U.S. Senate,YELLOWSTONE,YELLOWSTONE,,Democrat,MICHAEL HUMMERT,633
+2026-primary,statewide,us-senate,U.S. Senate,BEAVERHEAD,BEAVERHEAD,,Democrat,CHRISTOPHER KEHOE,31
+2026-primary,statewide,us-senate,U.S. Senate,BIG HORN,BIG HORN,,Democrat,CHRISTOPHER KEHOE,33
+2026-primary,statewide,us-senate,U.S. Senate,BLAINE,BLAINE,,Democrat,CHRISTOPHER KEHOE,14
+2026-primary,statewide,us-senate,U.S. Senate,BROADWATER,BROADWATER,,Democrat,CHRISTOPHER KEHOE,27
+2026-primary,statewide,us-senate,U.S. Senate,CARBON,CARBON,,Democrat,CHRISTOPHER KEHOE,46
+2026-primary,statewide,us-senate,U.S. Senate,CARTER,CARTER,,Democrat,CHRISTOPHER KEHOE,0
+2026-primary,statewide,us-senate,U.S. Senate,CASCADE,CASCADE,,Democrat,CHRISTOPHER KEHOE,437
+2026-primary,statewide,us-senate,U.S. Senate,CHOUTEAU,CHOUTEAU,,Democrat,CHRISTOPHER KEHOE,20
+2026-primary,statewide,us-senate,U.S. Senate,CUSTER,CUSTER,,Democrat,CHRISTOPHER KEHOE,40
+2026-primary,statewide,us-senate,U.S. Senate,DANIELS,DANIELS,,Democrat,CHRISTOPHER KEHOE,1
+2026-primary,statewide,us-senate,U.S. Senate,DAWSON,DAWSON,,Democrat,CHRISTOPHER KEHOE,18
+2026-primary,statewide,us-senate,U.S. Senate,DEER LODGE,DEER LODGE,,Democrat,CHRISTOPHER KEHOE,99
+2026-primary,statewide,us-senate,U.S. Senate,FALLON,FALLON,,Democrat,CHRISTOPHER KEHOE,4
+2026-primary,statewide,us-senate,U.S. Senate,FERGUS,FERGUS,,Democrat,CHRISTOPHER KEHOE,43
+2026-primary,statewide,us-senate,U.S. Senate,FLATHEAD,FLATHEAD,,Democrat,CHRISTOPHER KEHOE,716
+2026-primary,statewide,us-senate,U.S. Senate,GALLATIN,GALLATIN,,Democrat,CHRISTOPHER KEHOE,898
+2026-primary,statewide,us-senate,U.S. Senate,GARFIELD,GARFIELD,,Democrat,CHRISTOPHER KEHOE,0
+2026-primary,statewide,us-senate,U.S. Senate,GLACIER,GLACIER,,Democrat,CHRISTOPHER KEHOE,63
+2026-primary,statewide,us-senate,U.S. Senate,GOLDEN VALLEY,GOLDEN VALLEY,,Democrat,CHRISTOPHER KEHOE,3
+2026-primary,statewide,us-senate,U.S. Senate,GRANITE,GRANITE,,Democrat,CHRISTOPHER KEHOE,28
+2026-primary,statewide,us-senate,U.S. Senate,HILL,HILL,,Democrat,CHRISTOPHER KEHOE,139
+2026-primary,statewide,us-senate,U.S. Senate,JEFFERSON,JEFFERSON,,Democrat,CHRISTOPHER KEHOE,87
+2026-primary,statewide,us-senate,U.S. Senate,JUDITH BASIN,JUDITH BASIN,,Democrat,CHRISTOPHER KEHOE,8
+2026-primary,statewide,us-senate,U.S. Senate,LAKE,LAKE,,Democrat,CHRISTOPHER KEHOE,219
+2026-primary,statewide,us-senate,U.S. Senate,LEWIS AND CLARK,LEWIS AND CLARK,,Democrat,CHRISTOPHER KEHOE,520
+2026-primary,statewide,us-senate,U.S. Senate,LIBERTY,LIBERTY,,Democrat,CHRISTOPHER KEHOE,6
+2026-primary,statewide,us-senate,U.S. Senate,LINCOLN,LINCOLN,,Democrat,CHRISTOPHER KEHOE,111
+2026-primary,statewide,us-senate,U.S. Senate,MADISON,MADISON,,Democrat,CHRISTOPHER KEHOE,48
+2026-primary,statewide,us-senate,U.S. Senate,MCCONE,MCCONE,,Democrat,CHRISTOPHER KEHOE,3
+2026-primary,statewide,us-senate,U.S. Senate,MEAGHER,MEAGHER,,Democrat,CHRISTOPHER KEHOE,8
+2026-primary,statewide,us-senate,U.S. Senate,MINERAL,MINERAL,,Democrat,CHRISTOPHER KEHOE,20
+2026-primary,statewide,us-senate,U.S. Senate,MISSOULA,MISSOULA,,Democrat,CHRISTOPHER KEHOE,1469
+2026-primary,statewide,us-senate,U.S. Senate,MUSSELSHELL,MUSSELSHELL,,Democrat,CHRISTOPHER KEHOE,8
+2026-primary,statewide,us-senate,U.S. Senate,PARK,PARK,,Democrat,CHRISTOPHER KEHOE,103
+2026-primary,statewide,us-senate,U.S. Senate,PETROLEUM,PETROLEUM,,Democrat,CHRISTOPHER KEHOE,1
+2026-primary,statewide,us-senate,U.S. Senate,PHILLIPS,PHILLIPS,,Democrat,CHRISTOPHER KEHOE,7
+2026-primary,statewide,us-senate,U.S. Senate,PONDERA,PONDERA,,Democrat,CHRISTOPHER KEHOE,11
+2026-primary,statewide,us-senate,U.S. Senate,POWDER RIVER,POWDER RIVER,,Democrat,CHRISTOPHER KEHOE,1
+2026-primary,statewide,us-senate,U.S. Senate,POWELL,POWELL,,Democrat,CHRISTOPHER KEHOE,25
+2026-primary,statewide,us-senate,U.S. Senate,PRAIRIE,PRAIRIE,,Democrat,CHRISTOPHER KEHOE,4
+2026-primary,statewide,us-senate,U.S. Senate,RAVALLI,RAVALLI,,Democrat,CHRISTOPHER KEHOE,346
+2026-primary,statewide,us-senate,U.S. Senate,RICHLAND,RICHLAND,,Democrat,CHRISTOPHER KEHOE,19
+2026-primary,statewide,us-senate,U.S. Senate,ROOSEVELT,ROOSEVELT,,Democrat,CHRISTOPHER KEHOE,37
+2026-primary,statewide,us-senate,U.S. Senate,ROSEBUD,ROSEBUD,,Democrat,CHRISTOPHER KEHOE,18
+2026-primary,statewide,us-senate,U.S. Senate,SANDERS,SANDERS,,Democrat,CHRISTOPHER KEHOE,89
+2026-primary,statewide,us-senate,U.S. Senate,SHERIDAN,SHERIDAN,,Democrat,CHRISTOPHER KEHOE,5
+2026-primary,statewide,us-senate,U.S. Senate,SILVER BOW,SILVER BOW,,Democrat,CHRISTOPHER KEHOE,324
+2026-primary,statewide,us-senate,U.S. Senate,STILLWATER,STILLWATER,,Democrat,CHRISTOPHER KEHOE,19
+2026-primary,statewide,us-senate,U.S. Senate,SWEET GRASS,SWEET GRASS,,Democrat,CHRISTOPHER KEHOE,22
+2026-primary,statewide,us-senate,U.S. Senate,TETON,TETON,,Democrat,CHRISTOPHER KEHOE,21
+2026-primary,statewide,us-senate,U.S. Senate,TOOLE,TOOLE,,Democrat,CHRISTOPHER KEHOE,14
+2026-primary,statewide,us-senate,U.S. Senate,TREASURE,TREASURE,,Democrat,CHRISTOPHER KEHOE,2
+2026-primary,statewide,us-senate,U.S. Senate,VALLEY,VALLEY,,Democrat,CHRISTOPHER KEHOE,36
+2026-primary,statewide,us-senate,U.S. Senate,WHEATLAND,WHEATLAND,,Democrat,CHRISTOPHER KEHOE,7
+2026-primary,statewide,us-senate,U.S. Senate,WIBAUX,WIBAUX,,Democrat,CHRISTOPHER KEHOE,2
+2026-primary,statewide,us-senate,U.S. Senate,YELLOWSTONE,YELLOWSTONE,,Democrat,CHRISTOPHER KEHOE,828
+2026-primary,statewide,us-senate,U.S. Senate,BEAVERHEAD,BEAVERHEAD,,Democrat,REILLY NEILL,223
+2026-primary,statewide,us-senate,U.S. Senate,BIG HORN,BIG HORN,,Democrat,REILLY NEILL,147
+2026-primary,statewide,us-senate,U.S. Senate,BLAINE,BLAINE,,Democrat,REILLY NEILL,91
+2026-primary,statewide,us-senate,U.S. Senate,BROADWATER,BROADWATER,,Democrat,REILLY NEILL,147
+2026-primary,statewide,us-senate,U.S. Senate,CARBON,CARBON,,Democrat,REILLY NEILL,354
+2026-primary,statewide,us-senate,U.S. Senate,CARTER,CARTER,,Democrat,REILLY NEILL,5
+2026-primary,statewide,us-senate,U.S. Senate,CASCADE,CASCADE,,Democrat,REILLY NEILL,2450
+2026-primary,statewide,us-senate,U.S. Senate,CHOUTEAU,CHOUTEAU,,Democrat,REILLY NEILL,127
+2026-primary,statewide,us-senate,U.S. Senate,CUSTER,CUSTER,,Democrat,REILLY NEILL,219
+2026-primary,statewide,us-senate,U.S. Senate,DANIELS,DANIELS,,Democrat,REILLY NEILL,15
+2026-primary,statewide,us-senate,U.S. Senate,DAWSON,DAWSON,,Democrat,REILLY NEILL,153
+2026-primary,statewide,us-senate,U.S. Senate,DEER LODGE,DEER LODGE,,Democrat,REILLY NEILL,412
+2026-primary,statewide,us-senate,U.S. Senate,FALLON,FALLON,,Democrat,REILLY NEILL,19
+2026-primary,statewide,us-senate,U.S. Senate,FERGUS,FERGUS,,Democrat,REILLY NEILL,265
+2026-primary,statewide,us-senate,U.S. Senate,FLATHEAD,FLATHEAD,,Democrat,REILLY NEILL,2869
+2026-primary,statewide,us-senate,U.S. Senate,GALLATIN,GALLATIN,,Democrat,REILLY NEILL,5187
+2026-primary,statewide,us-senate,U.S. Senate,GARFIELD,GARFIELD,,Democrat,REILLY NEILL,9
+2026-primary,statewide,us-senate,U.S. Senate,GLACIER,GLACIER,,Democrat,REILLY NEILL,256
+2026-primary,statewide,us-senate,U.S. Senate,GOLDEN VALLEY,GOLDEN VALLEY,,Democrat,REILLY NEILL,10
+2026-primary,statewide,us-senate,U.S. Senate,GRANITE,GRANITE,,Democrat,REILLY NEILL,81
+2026-primary,statewide,us-senate,U.S. Senate,HILL,HILL,,Democrat,REILLY NEILL,508
+2026-primary,statewide,us-senate,U.S. Senate,JEFFERSON,JEFFERSON,,Democrat,REILLY NEILL,507
+2026-primary,statewide,us-senate,U.S. Senate,JUDITH BASIN,JUDITH BASIN,,Democrat,REILLY NEILL,52
+2026-primary,statewide,us-senate,U.S. Senate,LAKE,LAKE,,Democrat,REILLY NEILL,882
+2026-primary,statewide,us-senate,U.S. Senate,LEWIS AND CLARK,LEWIS AND CLARK,,Democrat,REILLY NEILL,3582
+2026-primary,statewide,us-senate,U.S. Senate,LIBERTY,LIBERTY,,Democrat,REILLY NEILL,25
+2026-primary,statewide,us-senate,U.S. Senate,LINCOLN,LINCOLN,,Democrat,REILLY NEILL,336
+2026-primary,statewide,us-senate,U.S. Senate,MADISON,MADISON,,Democrat,REILLY NEILL,237
+2026-primary,statewide,us-senate,U.S. Senate,MCCONE,MCCONE,,Democrat,REILLY NEILL,16
+2026-primary,statewide,us-senate,U.S. Senate,MEAGHER,MEAGHER,,Democrat,REILLY NEILL,50
+2026-primary,statewide,us-senate,U.S. Senate,MINERAL,MINERAL,,Democrat,REILLY NEILL,103
+2026-primary,statewide,us-senate,U.S. Senate,MISSOULA,MISSOULA,,Democrat,REILLY NEILL,7865
+2026-primary,statewide,us-senate,U.S. Senate,MUSSELSHELL,MUSSELSHELL,,Democrat,REILLY NEILL,32
+2026-primary,statewide,us-senate,U.S. Senate,PARK,PARK,,Democrat,REILLY NEILL,855
+2026-primary,statewide,us-senate,U.S. Senate,PETROLEUM,PETROLEUM,,Democrat,REILLY NEILL,4
+2026-primary,statewide,us-senate,U.S. Senate,PHILLIPS,PHILLIPS,,Democrat,REILLY NEILL,33
+2026-primary,statewide,us-senate,U.S. Senate,PONDERA,PONDERA,,Democrat,REILLY NEILL,72
+2026-primary,statewide,us-senate,U.S. Senate,POWDER RIVER,POWDER RIVER,,Democrat,REILLY NEILL,13
+2026-primary,statewide,us-senate,U.S. Senate,POWELL,POWELL,,Democrat,REILLY NEILL,97
+2026-primary,statewide,us-senate,U.S. Senate,PRAIRIE,PRAIRIE,,Democrat,REILLY NEILL,12
+2026-primary,statewide,us-senate,U.S. Senate,RAVALLI,RAVALLI,,Democrat,REILLY NEILL,1348
+2026-primary,statewide,us-senate,U.S. Senate,RICHLAND,RICHLAND,,Democrat,REILLY NEILL,87
+2026-primary,statewide,us-senate,U.S. Senate,ROOSEVELT,ROOSEVELT,,Democrat,REILLY NEILL,126
+2026-primary,statewide,us-senate,U.S. Senate,ROSEBUD,ROSEBUD,,Democrat,REILLY NEILL,93
+2026-primary,statewide,us-senate,U.S. Senate,SANDERS,SANDERS,,Democrat,REILLY NEILL,304
+2026-primary,statewide,us-senate,U.S. Senate,SHERIDAN,SHERIDAN,,Democrat,REILLY NEILL,39
+2026-primary,statewide,us-senate,U.S. Senate,SILVER BOW,SILVER BOW,,Democrat,REILLY NEILL,1846
+2026-primary,statewide,us-senate,U.S. Senate,STILLWATER,STILLWATER,,Democrat,REILLY NEILL,144
+2026-primary,statewide,us-senate,U.S. Senate,SWEET GRASS,SWEET GRASS,,Democrat,REILLY NEILL,72
+2026-primary,statewide,us-senate,U.S. Senate,TETON,TETON,,Democrat,REILLY NEILL,111
+2026-primary,statewide,us-senate,U.S. Senate,TOOLE,TOOLE,,Democrat,REILLY NEILL,50
+2026-primary,statewide,us-senate,U.S. Senate,TREASURE,TREASURE,,Democrat,REILLY NEILL,3
+2026-primary,statewide,us-senate,U.S. Senate,VALLEY,VALLEY,,Democrat,REILLY NEILL,124
+2026-primary,statewide,us-senate,U.S. Senate,WHEATLAND,WHEATLAND,,Democrat,REILLY NEILL,36
+2026-primary,statewide,us-senate,U.S. Senate,WIBAUX,WIBAUX,,Democrat,REILLY NEILL,5
+2026-primary,statewide,us-senate,U.S. Senate,YELLOWSTONE,YELLOWSTONE,,Democrat,REILLY NEILL,4172
+2026-primary,statewide,us-senate,U.S. Senate,BEAVERHEAD,BEAVERHEAD,,Libertarian,KYLE AUSTIN,7
+2026-primary,statewide,us-senate,U.S. Senate,BIG HORN,BIG HORN,,Libertarian,KYLE AUSTIN,59
+2026-primary,statewide,us-senate,U.S. Senate,BLAINE,BLAINE,,Libertarian,KYLE AUSTIN,16
+2026-primary,statewide,us-senate,U.S. Senate,BROADWATER,BROADWATER,,Libertarian,KYLE AUSTIN,25
+2026-primary,statewide,us-senate,U.S. Senate,CARBON,CARBON,,Libertarian,KYLE AUSTIN,29
+2026-primary,statewide,us-senate,U.S. Senate,CARTER,CARTER,,Libertarian,KYLE AUSTIN,2
+2026-primary,statewide,us-senate,U.S. Senate,CASCADE,CASCADE,,Libertarian,KYLE AUSTIN,93
+2026-primary,statewide,us-senate,U.S. Senate,CHOUTEAU,CHOUTEAU,,Libertarian,KYLE AUSTIN,11
+2026-primary,statewide,us-senate,U.S. Senate,CUSTER,CUSTER,,Libertarian,KYLE AUSTIN,33
+2026-primary,statewide,us-senate,U.S. Senate,DANIELS,DANIELS,,Libertarian,KYLE AUSTIN,2
+2026-primary,statewide,us-senate,U.S. Senate,DAWSON,DAWSON,,Libertarian,KYLE AUSTIN,15
+2026-primary,statewide,us-senate,U.S. Senate,DEER LODGE,DEER LODGE,,Libertarian,KYLE AUSTIN,22
+2026-primary,statewide,us-senate,U.S. Senate,FALLON,FALLON,,Libertarian,KYLE AUSTIN,3
+2026-primary,statewide,us-senate,U.S. Senate,FERGUS,FERGUS,,Libertarian,KYLE AUSTIN,15
+2026-primary,statewide,us-senate,U.S. Senate,FLATHEAD,FLATHEAD,,Libertarian,KYLE AUSTIN,114
+2026-primary,statewide,us-senate,U.S. Senate,GALLATIN,GALLATIN,,Libertarian,KYLE AUSTIN,110
+2026-primary,statewide,us-senate,U.S. Senate,GARFIELD,GARFIELD,,Libertarian,KYLE AUSTIN,1
+2026-primary,statewide,us-senate,U.S. Senate,GLACIER,GLACIER,,Libertarian,KYLE AUSTIN,10
+2026-primary,statewide,us-senate,U.S. Senate,GOLDEN VALLEY,GOLDEN VALLEY,,Libertarian,KYLE AUSTIN,3
+2026-primary,statewide,us-senate,U.S. Senate,GRANITE,GRANITE,,Libertarian,KYLE AUSTIN,1
+2026-primary,statewide,us-senate,U.S. Senate,HILL,HILL,,Libertarian,KYLE AUSTIN,16
+2026-primary,statewide,us-senate,U.S. Senate,JEFFERSON,JEFFERSON,,Libertarian,KYLE AUSTIN,44
+2026-primary,statewide,us-senate,U.S. Senate,JUDITH BASIN,JUDITH BASIN,,Libertarian,KYLE AUSTIN,17
+2026-primary,statewide,us-senate,U.S. Senate,LAKE,LAKE,,Libertarian,KYLE AUSTIN,29
+2026-primary,statewide,us-senate,U.S. Senate,LEWIS AND CLARK,LEWIS AND CLARK,,Libertarian,KYLE AUSTIN,135
+2026-primary,statewide,us-senate,U.S. Senate,LIBERTY,LIBERTY,,Libertarian,KYLE AUSTIN,1
+2026-primary,statewide,us-senate,U.S. Senate,LINCOLN,LINCOLN,,Libertarian,KYLE AUSTIN,20
+2026-primary,statewide,us-senate,U.S. Senate,MADISON,MADISON,,Libertarian,KYLE AUSTIN,11
+2026-primary,statewide,us-senate,U.S. Senate,MCCONE,MCCONE,,Libertarian,KYLE AUSTIN,3
+2026-primary,statewide,us-senate,U.S. Senate,MEAGHER,MEAGHER,,Libertarian,KYLE AUSTIN,8
+2026-primary,statewide,us-senate,U.S. Senate,MINERAL,MINERAL,,Libertarian,KYLE AUSTIN,7
+2026-primary,statewide,us-senate,U.S. Senate,MISSOULA,MISSOULA,,Libertarian,KYLE AUSTIN,135
+2026-primary,statewide,us-senate,U.S. Senate,MUSSELSHELL,MUSSELSHELL,,Libertarian,KYLE AUSTIN,9
+2026-primary,statewide,us-senate,U.S. Senate,PARK,PARK,,Libertarian,KYLE AUSTIN,36
+2026-primary,statewide,us-senate,U.S. Senate,PETROLEUM,PETROLEUM,,Libertarian,KYLE AUSTIN,3
+2026-primary,statewide,us-senate,U.S. Senate,PHILLIPS,PHILLIPS,,Libertarian,KYLE AUSTIN,4
+2026-primary,statewide,us-senate,U.S. Senate,PONDERA,PONDERA,,Libertarian,KYLE AUSTIN,5
+2026-primary,statewide,us-senate,U.S. Senate,POWDER RIVER,POWDER RIVER,,Libertarian,KYLE AUSTIN,1
+2026-primary,statewide,us-senate,U.S. Senate,POWELL,POWELL,,Libertarian,KYLE AUSTIN,7
+2026-primary,statewide,us-senate,U.S. Senate,PRAIRIE,PRAIRIE,,Libertarian,KYLE AUSTIN,2
+2026-primary,statewide,us-senate,U.S. Senate,RAVALLI,RAVALLI,,Libertarian,KYLE AUSTIN,66
+2026-primary,statewide,us-senate,U.S. Senate,RICHLAND,RICHLAND,,Libertarian,KYLE AUSTIN,13
+2026-primary,statewide,us-senate,U.S. Senate,ROOSEVELT,ROOSEVELT,,Libertarian,KYLE AUSTIN,11
+2026-primary,statewide,us-senate,U.S. Senate,ROSEBUD,ROSEBUD,,Libertarian,KYLE AUSTIN,7
+2026-primary,statewide,us-senate,U.S. Senate,SANDERS,SANDERS,,Libertarian,KYLE AUSTIN,38
+2026-primary,statewide,us-senate,U.S. Senate,SHERIDAN,SHERIDAN,,Libertarian,KYLE AUSTIN,3
+2026-primary,statewide,us-senate,U.S. Senate,SILVER BOW,SILVER BOW,,Libertarian,KYLE AUSTIN,77
+2026-primary,statewide,us-senate,U.S. Senate,STILLWATER,STILLWATER,,Libertarian,KYLE AUSTIN,15
+2026-primary,statewide,us-senate,U.S. Senate,SWEET GRASS,SWEET GRASS,,Libertarian,KYLE AUSTIN,12
+2026-primary,statewide,us-senate,U.S. Senate,TETON,TETON,,Libertarian,KYLE AUSTIN,8
+2026-primary,statewide,us-senate,U.S. Senate,TOOLE,TOOLE,,Libertarian,KYLE AUSTIN,3
+2026-primary,statewide,us-senate,U.S. Senate,TREASURE,TREASURE,,Libertarian,KYLE AUSTIN,0
+2026-primary,statewide,us-senate,U.S. Senate,VALLEY,VALLEY,,Libertarian,KYLE AUSTIN,17
+2026-primary,statewide,us-senate,U.S. Senate,WHEATLAND,WHEATLAND,,Libertarian,KYLE AUSTIN,10
+2026-primary,statewide,us-senate,U.S. Senate,WIBAUX,WIBAUX,,Libertarian,KYLE AUSTIN,2
+2026-primary,statewide,us-senate,U.S. Senate,YELLOWSTONE,YELLOWSTONE,,Libertarian,KYLE AUSTIN,473
+2026-primary,statewide,us-senate,U.S. Senate,BEAVERHEAD,BEAVERHEAD,,Libertarian,TOM JANDRON,4
+2026-primary,statewide,us-senate,U.S. Senate,BIG HORN,BIG HORN,,Libertarian,TOM JANDRON,34
+2026-primary,statewide,us-senate,U.S. Senate,BLAINE,BLAINE,,Libertarian,TOM JANDRON,9
+2026-primary,statewide,us-senate,U.S. Senate,BROADWATER,BROADWATER,,Libertarian,TOM JANDRON,19
+2026-primary,statewide,us-senate,U.S. Senate,CARBON,CARBON,,Libertarian,TOM JANDRON,15
+2026-primary,statewide,us-senate,U.S. Senate,CARTER,CARTER,,Libertarian,TOM JANDRON,2
+2026-primary,statewide,us-senate,U.S. Senate,CASCADE,CASCADE,,Libertarian,TOM JANDRON,77
+2026-primary,statewide,us-senate,U.S. Senate,CHOUTEAU,CHOUTEAU,,Libertarian,TOM JANDRON,8
+2026-primary,statewide,us-senate,U.S. Senate,CUSTER,CUSTER,,Libertarian,TOM JANDRON,17
+2026-primary,statewide,us-senate,U.S. Senate,DANIELS,DANIELS,,Libertarian,TOM JANDRON,1
+2026-primary,statewide,us-senate,U.S. Senate,DAWSON,DAWSON,,Libertarian,TOM JANDRON,5
+2026-primary,statewide,us-senate,U.S. Senate,DEER LODGE,DEER LODGE,,Libertarian,TOM JANDRON,17
+2026-primary,statewide,us-senate,U.S. Senate,FALLON,FALLON,,Libertarian,TOM JANDRON,4
+2026-primary,statewide,us-senate,U.S. Senate,FERGUS,FERGUS,,Libertarian,TOM JANDRON,20
+2026-primary,statewide,us-senate,U.S. Senate,FLATHEAD,FLATHEAD,,Libertarian,TOM JANDRON,99
+2026-primary,statewide,us-senate,U.S. Senate,GALLATIN,GALLATIN,,Libertarian,TOM JANDRON,153
+2026-primary,statewide,us-senate,U.S. Senate,GARFIELD,GARFIELD,,Libertarian,TOM JANDRON,1
+2026-primary,statewide,us-senate,U.S. Senate,GLACIER,GLACIER,,Libertarian,TOM JANDRON,5
+2026-primary,statewide,us-senate,U.S. Senate,GOLDEN VALLEY,GOLDEN VALLEY,,Libertarian,TOM JANDRON,1
+2026-primary,statewide,us-senate,U.S. Senate,GRANITE,GRANITE,,Libertarian,TOM JANDRON,3
+2026-primary,statewide,us-senate,U.S. Senate,HILL,HILL,,Libertarian,TOM JANDRON,16
+2026-primary,statewide,us-senate,U.S. Senate,JEFFERSON,JEFFERSON,,Libertarian,TOM JANDRON,90
+2026-primary,statewide,us-senate,U.S. Senate,JUDITH BASIN,JUDITH BASIN,,Libertarian,TOM JANDRON,10
+2026-primary,statewide,us-senate,U.S. Senate,LAKE,LAKE,,Libertarian,TOM JANDRON,27
+2026-primary,statewide,us-senate,U.S. Senate,LEWIS AND CLARK,LEWIS AND CLARK,,Libertarian,TOM JANDRON,164
+2026-primary,statewide,us-senate,U.S. Senate,LIBERTY,LIBERTY,,Libertarian,TOM JANDRON,4
+2026-primary,statewide,us-senate,U.S. Senate,LINCOLN,LINCOLN,,Libertarian,TOM JANDRON,14
+2026-primary,statewide,us-senate,U.S. Senate,MADISON,MADISON,,Libertarian,TOM JANDRON,11
+2026-primary,statewide,us-senate,U.S. Senate,MCCONE,MCCONE,,Libertarian,TOM JANDRON,1
+2026-primary,statewide,us-senate,U.S. Senate,MEAGHER,MEAGHER,,Libertarian,TOM JANDRON,3
+2026-primary,statewide,us-senate,U.S. Senate,MINERAL,MINERAL,,Libertarian,TOM JANDRON,5
+2026-primary,statewide,us-senate,U.S. Senate,MISSOULA,MISSOULA,,Libertarian,TOM JANDRON,169
+2026-primary,statewide,us-senate,U.S. Senate,MUSSELSHELL,MUSSELSHELL,,Libertarian,TOM JANDRON,3
+2026-primary,statewide,us-senate,U.S. Senate,PARK,PARK,,Libertarian,TOM JANDRON,37
+2026-primary,statewide,us-senate,U.S. Senate,PETROLEUM,PETROLEUM,,Libertarian,TOM JANDRON,0
+2026-primary,statewide,us-senate,U.S. Senate,PHILLIPS,PHILLIPS,,Libertarian,TOM JANDRON,0
+2026-primary,statewide,us-senate,U.S. Senate,PONDERA,PONDERA,,Libertarian,TOM JANDRON,2
+2026-primary,statewide,us-senate,U.S. Senate,POWDER RIVER,POWDER RIVER,,Libertarian,TOM JANDRON,1
+2026-primary,statewide,us-senate,U.S. Senate,POWELL,POWELL,,Libertarian,TOM JANDRON,5
+2026-primary,statewide,us-senate,U.S. Senate,PRAIRIE,PRAIRIE,,Libertarian,TOM JANDRON,0
+2026-primary,statewide,us-senate,U.S. Senate,RAVALLI,RAVALLI,,Libertarian,TOM JANDRON,52
+2026-primary,statewide,us-senate,U.S. Senate,RICHLAND,RICHLAND,,Libertarian,TOM JANDRON,10
+2026-primary,statewide,us-senate,U.S. Senate,ROOSEVELT,ROOSEVELT,,Libertarian,TOM JANDRON,5
+2026-primary,statewide,us-senate,U.S. Senate,ROSEBUD,ROSEBUD,,Libertarian,TOM JANDRON,5
+2026-primary,statewide,us-senate,U.S. Senate,SANDERS,SANDERS,,Libertarian,TOM JANDRON,36
+2026-primary,statewide,us-senate,U.S. Senate,SHERIDAN,SHERIDAN,,Libertarian,TOM JANDRON,4
+2026-primary,statewide,us-senate,U.S. Senate,SILVER BOW,SILVER BOW,,Libertarian,TOM JANDRON,53
+2026-primary,statewide,us-senate,U.S. Senate,STILLWATER,STILLWATER,,Libertarian,TOM JANDRON,11
+2026-primary,statewide,us-senate,U.S. Senate,SWEET GRASS,SWEET GRASS,,Libertarian,TOM JANDRON,9
+2026-primary,statewide,us-senate,U.S. Senate,TETON,TETON,,Libertarian,TOM JANDRON,4
+2026-primary,statewide,us-senate,U.S. Senate,TOOLE,TOOLE,,Libertarian,TOM JANDRON,7
+2026-primary,statewide,us-senate,U.S. Senate,TREASURE,TREASURE,,Libertarian,TOM JANDRON,1
+2026-primary,statewide,us-senate,U.S. Senate,VALLEY,VALLEY,,Libertarian,TOM JANDRON,17
+2026-primary,statewide,us-senate,U.S. Senate,WHEATLAND,WHEATLAND,,Libertarian,TOM JANDRON,4
+2026-primary,statewide,us-senate,U.S. Senate,WIBAUX,WIBAUX,,Libertarian,TOM JANDRON,2
+2026-primary,statewide,us-senate,U.S. Senate,YELLOWSTONE,YELLOWSTONE,,Libertarian,TOM JANDRON,316
+2026-primary,statewide,us-house-west,U.S. House 1,BEAVERHEAD,BEAVERHEAD,,Republican,RAY CURTIS,141
+2026-primary,statewide,us-house-west,U.S. House 1,DEER LODGE,DEER LODGE,,Republican,RAY CURTIS,48
+2026-primary,statewide,us-house-west,U.S. House 1,FLATHEAD,FLATHEAD,,Republican,RAY CURTIS,1102
+2026-primary,statewide,us-house-west,U.S. House 1,GALLATIN,GALLATIN,,Republican,RAY CURTIS,875
+2026-primary,statewide,us-house-west,U.S. House 1,GLACIER,GLACIER,,Republican,RAY CURTIS,54
+2026-primary,statewide,us-house-west,U.S. House 1,GRANITE,GRANITE,,Republican,RAY CURTIS,52
+2026-primary,statewide,us-house-west,U.S. House 1,LAKE,LAKE,,Republican,RAY CURTIS,322
+2026-primary,statewide,us-house-west,U.S. House 1,LINCOLN,LINCOLN,,Republican,RAY CURTIS,341
+2026-primary,statewide,us-house-west,U.S. House 1,MADISON,MADISON,,Republican,RAY CURTIS,193
+2026-primary,statewide,us-house-west,U.S. House 1,MINERAL,MINERAL,,Republican,RAY CURTIS,145
+2026-primary,statewide,us-house-west,U.S. House 1,MISSOULA,MISSOULA,,Republican,RAY CURTIS,945
+2026-primary,statewide,us-house-west,U.S. House 1,PONDERA,PONDERA,,Republican,RAY CURTIS,21
+2026-primary,statewide,us-house-west,U.S. House 1,POWELL,POWELL,,Republican,RAY CURTIS,119
+2026-primary,statewide,us-house-west,U.S. House 1,RAVALLI,RAVALLI,,Republican,RAY CURTIS,865
+2026-primary,statewide,us-house-west,U.S. House 1,SANDERS,SANDERS,,Republican,RAY CURTIS,108
+2026-primary,statewide,us-house-west,U.S. House 1,SILVER BOW,SILVER BOW,,Republican,RAY CURTIS,148
+2026-primary,statewide,us-house-west,U.S. House 1,BEAVERHEAD,BEAVERHEAD,,Republican,AARON FLINT,973
+2026-primary,statewide,us-house-west,U.S. House 1,DEER LODGE,DEER LODGE,,Republican,AARON FLINT,502
+2026-primary,statewide,us-house-west,U.S. House 1,FLATHEAD,FLATHEAD,,Republican,AARON FLINT,10481
+2026-primary,statewide,us-house-west,U.S. House 1,GALLATIN,GALLATIN,,Republican,AARON FLINT,7491
+2026-primary,statewide,us-house-west,U.S. House 1,GLACIER,GLACIER,,Republican,AARON FLINT,324
+2026-primary,statewide,us-house-west,U.S. House 1,GRANITE,GRANITE,,Republican,AARON FLINT,481
+2026-primary,statewide,us-house-west,U.S. House 1,LAKE,LAKE,,Republican,AARON FLINT,2306
+2026-primary,statewide,us-house-west,U.S. House 1,LINCOLN,LINCOLN,,Republican,AARON FLINT,2235
+2026-primary,statewide,us-house-west,U.S. House 1,MADISON,MADISON,,Republican,AARON FLINT,1174
+2026-primary,statewide,us-house-west,U.S. House 1,MINERAL,MINERAL,,Republican,AARON FLINT,638
+2026-primary,statewide,us-house-west,U.S. House 1,MISSOULA,MISSOULA,,Republican,AARON FLINT,5774
+2026-primary,statewide,us-house-west,U.S. House 1,PONDERA,PONDERA,,Republican,AARON FLINT,178
+2026-primary,statewide,us-house-west,U.S. House 1,POWELL,POWELL,,Republican,AARON FLINT,619
+2026-primary,statewide,us-house-west,U.S. House 1,RAVALLI,RAVALLI,,Republican,AARON FLINT,4825
+2026-primary,statewide,us-house-west,U.S. House 1,SANDERS,SANDERS,,Republican,AARON FLINT,1561
+2026-primary,statewide,us-house-west,U.S. House 1,SILVER BOW,SILVER BOW,,Republican,AARON FLINT,1608
+2026-primary,statewide,us-house-west,U.S. House 1,BEAVERHEAD,BEAVERHEAD,,Republican,CHRISTI JACOBSEN,710
+2026-primary,statewide,us-house-west,U.S. House 1,DEER LODGE,DEER LODGE,,Republican,CHRISTI JACOBSEN,361
+2026-primary,statewide,us-house-west,U.S. House 1,FLATHEAD,FLATHEAD,,Republican,CHRISTI JACOBSEN,3151
+2026-primary,statewide,us-house-west,U.S. House 1,GALLATIN,GALLATIN,,Republican,CHRISTI JACOBSEN,2886
+2026-primary,statewide,us-house-west,U.S. House 1,GLACIER,GLACIER,,Republican,CHRISTI JACOBSEN,233
+2026-primary,statewide,us-house-west,U.S. House 1,GRANITE,GRANITE,,Republican,CHRISTI JACOBSEN,295
+2026-primary,statewide,us-house-west,U.S. House 1,LAKE,LAKE,,Republican,CHRISTI JACOBSEN,1054
+2026-primary,statewide,us-house-west,U.S. House 1,LINCOLN,LINCOLN,,Republican,CHRISTI JACOBSEN,1299
+2026-primary,statewide,us-house-west,U.S. House 1,MADISON,MADISON,,Republican,CHRISTI JACOBSEN,792
+2026-primary,statewide,us-house-west,U.S. House 1,MINERAL,MINERAL,,Republican,CHRISTI JACOBSEN,375
+2026-primary,statewide,us-house-west,U.S. House 1,MISSOULA,MISSOULA,,Republican,CHRISTI JACOBSEN,2532
+2026-primary,statewide,us-house-west,U.S. House 1,PONDERA,PONDERA,,Republican,CHRISTI JACOBSEN,183
+2026-primary,statewide,us-house-west,U.S. House 1,POWELL,POWELL,,Republican,CHRISTI JACOBSEN,585
+2026-primary,statewide,us-house-west,U.S. House 1,RAVALLI,RAVALLI,,Republican,CHRISTI JACOBSEN,2915
+2026-primary,statewide,us-house-west,U.S. House 1,SANDERS,SANDERS,,Republican,CHRISTI JACOBSEN,668
+2026-primary,statewide,us-house-west,U.S. House 1,SILVER BOW,SILVER BOW,,Republican,CHRISTI JACOBSEN,838
+2026-primary,statewide,us-house-west,U.S. House 1,BEAVERHEAD,BEAVERHEAD,,Republican,AL DOC OLSZEWSKI,417
+2026-primary,statewide,us-house-west,U.S. House 1,DEER LODGE,DEER LODGE,,Republican,AL DOC OLSZEWSKI,109
+2026-primary,statewide,us-house-west,U.S. House 1,FLATHEAD,FLATHEAD,,Republican,AL DOC OLSZEWSKI,5491
+2026-primary,statewide,us-house-west,U.S. House 1,GALLATIN,GALLATIN,,Republican,AL DOC OLSZEWSKI,1615
+2026-primary,statewide,us-house-west,U.S. House 1,GLACIER,GLACIER,,Republican,AL DOC OLSZEWSKI,92
+2026-primary,statewide,us-house-west,U.S. House 1,GRANITE,GRANITE,,Republican,AL DOC OLSZEWSKI,117
+2026-primary,statewide,us-house-west,U.S. House 1,LAKE,LAKE,,Republican,AL DOC OLSZEWSKI,1533
+2026-primary,statewide,us-house-west,U.S. House 1,LINCOLN,LINCOLN,,Republican,AL DOC OLSZEWSKI,1027
+2026-primary,statewide,us-house-west,U.S. House 1,MADISON,MADISON,,Republican,AL DOC OLSZEWSKI,444
+2026-primary,statewide,us-house-west,U.S. House 1,MINERAL,MINERAL,,Republican,AL DOC OLSZEWSKI,317
+2026-primary,statewide,us-house-west,U.S. House 1,MISSOULA,MISSOULA,,Republican,AL DOC OLSZEWSKI,1812
+2026-primary,statewide,us-house-west,U.S. House 1,PONDERA,PONDERA,,Republican,AL DOC OLSZEWSKI,45
+2026-primary,statewide,us-house-west,U.S. House 1,POWELL,POWELL,,Republican,AL DOC OLSZEWSKI,201
+2026-primary,statewide,us-house-west,U.S. House 1,RAVALLI,RAVALLI,,Republican,AL DOC OLSZEWSKI,2346
+2026-primary,statewide,us-house-west,U.S. House 1,SANDERS,SANDERS,,Republican,AL DOC OLSZEWSKI,809
+2026-primary,statewide,us-house-west,U.S. House 1,SILVER BOW,SILVER BOW,,Republican,AL DOC OLSZEWSKI,311
+2026-primary,statewide,us-house-west,U.S. House 1,BEAVERHEAD,BEAVERHEAD,,Democrat,RYAN BUSSE,199
+2026-primary,statewide,us-house-west,U.S. House 1,DEER LODGE,DEER LODGE,,Democrat,RYAN BUSSE,662
+2026-primary,statewide,us-house-west,U.S. House 1,FLATHEAD,FLATHEAD,,Democrat,RYAN BUSSE,3803
+2026-primary,statewide,us-house-west,U.S. House 1,GALLATIN,GALLATIN,,Democrat,RYAN BUSSE,6068
+2026-primary,statewide,us-house-west,U.S. House 1,GLACIER,GLACIER,,Democrat,RYAN BUSSE,520
+2026-primary,statewide,us-house-west,U.S. House 1,GRANITE,GRANITE,,Democrat,RYAN BUSSE,109
+2026-primary,statewide,us-house-west,U.S. House 1,LAKE,LAKE,,Democrat,RYAN BUSSE,1120
+2026-primary,statewide,us-house-west,U.S. House 1,LINCOLN,LINCOLN,,Democrat,RYAN BUSSE,342
+2026-primary,statewide,us-house-west,U.S. House 1,MADISON,MADISON,,Democrat,RYAN BUSSE,208
+2026-primary,statewide,us-house-west,U.S. House 1,MINERAL,MINERAL,,Democrat,RYAN BUSSE,55
+2026-primary,statewide,us-house-west,U.S. House 1,MISSOULA,MISSOULA,,Democrat,RYAN BUSSE,6558
+2026-primary,statewide,us-house-west,U.S. House 1,PONDERA,PONDERA,,Democrat,RYAN BUSSE,36
+2026-primary,statewide,us-house-west,U.S. House 1,POWELL,POWELL,,Democrat,RYAN BUSSE,109
+2026-primary,statewide,us-house-west,U.S. House 1,RAVALLI,RAVALLI,,Democrat,RYAN BUSSE,1085
+2026-primary,statewide,us-house-west,U.S. House 1,SANDERS,SANDERS,,Democrat,RYAN BUSSE,329
+2026-primary,statewide,us-house-west,U.S. House 1,SILVER BOW,SILVER BOW,,Democrat,RYAN BUSSE,1993
+2026-primary,statewide,us-house-west,U.S. House 1,BEAVERHEAD,BEAVERHEAD,,Democrat,RUSSELL CLEVELAND,134
+2026-primary,statewide,us-house-west,U.S. House 1,DEER LODGE,DEER LODGE,,Democrat,RUSSELL CLEVELAND,233
+2026-primary,statewide,us-house-west,U.S. House 1,FLATHEAD,FLATHEAD,,Democrat,RUSSELL CLEVELAND,1794
+2026-primary,statewide,us-house-west,U.S. House 1,GALLATIN,GALLATIN,,Democrat,RUSSELL CLEVELAND,3486
+2026-primary,statewide,us-house-west,U.S. House 1,GLACIER,GLACIER,,Democrat,RUSSELL CLEVELAND,276
+2026-primary,statewide,us-house-west,U.S. House 1,GRANITE,GRANITE,,Democrat,RUSSELL CLEVELAND,44
+2026-primary,statewide,us-house-west,U.S. House 1,LAKE,LAKE,,Democrat,RUSSELL CLEVELAND,631
+2026-primary,statewide,us-house-west,U.S. House 1,LINCOLN,LINCOLN,,Democrat,RUSSELL CLEVELAND,532
+2026-primary,statewide,us-house-west,U.S. House 1,MADISON,MADISON,,Democrat,RUSSELL CLEVELAND,110
+2026-primary,statewide,us-house-west,U.S. House 1,MINERAL,MINERAL,,Democrat,RUSSELL CLEVELAND,147
+2026-primary,statewide,us-house-west,U.S. House 1,MISSOULA,MISSOULA,,Democrat,RUSSELL CLEVELAND,4998
+2026-primary,statewide,us-house-west,U.S. House 1,PONDERA,PONDERA,,Democrat,RUSSELL CLEVELAND,19
+2026-primary,statewide,us-house-west,U.S. House 1,POWELL,POWELL,,Democrat,RUSSELL CLEVELAND,38
+2026-primary,statewide,us-house-west,U.S. House 1,RAVALLI,RAVALLI,,Democrat,RUSSELL CLEVELAND,1104
+2026-primary,statewide,us-house-west,U.S. House 1,SANDERS,SANDERS,,Democrat,RUSSELL CLEVELAND,233
+2026-primary,statewide,us-house-west,U.S. House 1,SILVER BOW,SILVER BOW,,Democrat,RUSSELL CLEVELAND,1459
+2026-primary,statewide,us-house-west,U.S. House 1,BEAVERHEAD,BEAVERHEAD,,Democrat,SAM FORSTAG,198
+2026-primary,statewide,us-house-west,U.S. House 1,DEER LODGE,DEER LODGE,,Democrat,SAM FORSTAG,574
+2026-primary,statewide,us-house-west,U.S. House 1,FLATHEAD,FLATHEAD,,Democrat,SAM FORSTAG,2938
+2026-primary,statewide,us-house-west,U.S. House 1,GALLATIN,GALLATIN,,Democrat,SAM FORSTAG,5224
+2026-primary,statewide,us-house-west,U.S. House 1,GLACIER,GLACIER,,Democrat,SAM FORSTAG,482
+2026-primary,statewide,us-house-west,U.S. House 1,GRANITE,GRANITE,,Democrat,SAM FORSTAG,96
+2026-primary,statewide,us-house-west,U.S. House 1,LAKE,LAKE,,Democrat,SAM FORSTAG,990
+2026-primary,statewide,us-house-west,U.S. House 1,LINCOLN,LINCOLN,,Democrat,SAM FORSTAG,338
+2026-primary,statewide,us-house-west,U.S. House 1,MADISON,MADISON,,Democrat,SAM FORSTAG,235
+2026-primary,statewide,us-house-west,U.S. House 1,MINERAL,MINERAL,,Democrat,SAM FORSTAG,63
+2026-primary,statewide,us-house-west,U.S. House 1,MISSOULA,MISSOULA,,Democrat,SAM FORSTAG,11345
+2026-primary,statewide,us-house-west,U.S. House 1,PONDERA,PONDERA,,Democrat,SAM FORSTAG,34
+2026-primary,statewide,us-house-west,U.S. House 1,POWELL,POWELL,,Democrat,SAM FORSTAG,111
+2026-primary,statewide,us-house-west,U.S. House 1,RAVALLI,RAVALLI,,Democrat,SAM FORSTAG,1439
+2026-primary,statewide,us-house-west,U.S. House 1,SANDERS,SANDERS,,Democrat,SAM FORSTAG,344
+2026-primary,statewide,us-house-west,U.S. House 1,SILVER BOW,SILVER BOW,,Democrat,SAM FORSTAG,1865
+2026-primary,statewide,us-house-west,U.S. House 1,BEAVERHEAD,BEAVERHEAD,,Democrat,MATT RAINS,60
+2026-primary,statewide,us-house-west,U.S. House 1,DEER LODGE,DEER LODGE,,Democrat,MATT RAINS,178
+2026-primary,statewide,us-house-west,U.S. House 1,FLATHEAD,FLATHEAD,,Democrat,MATT RAINS,810
+2026-primary,statewide,us-house-west,U.S. House 1,GALLATIN,GALLATIN,,Democrat,MATT RAINS,1076
+2026-primary,statewide,us-house-west,U.S. House 1,GLACIER,GLACIER,,Democrat,MATT RAINS,259
+2026-primary,statewide,us-house-west,U.S. House 1,GRANITE,GRANITE,,Democrat,MATT RAINS,29
+2026-primary,statewide,us-house-west,U.S. House 1,LAKE,LAKE,,Democrat,MATT RAINS,312
+2026-primary,statewide,us-house-west,U.S. House 1,LINCOLN,LINCOLN,,Democrat,MATT RAINS,134
+2026-primary,statewide,us-house-west,U.S. House 1,MADISON,MADISON,,Democrat,MATT RAINS,72
+2026-primary,statewide,us-house-west,U.S. House 1,MINERAL,MINERAL,,Democrat,MATT RAINS,18
+2026-primary,statewide,us-house-west,U.S. House 1,MISSOULA,MISSOULA,,Democrat,MATT RAINS,1392
+2026-primary,statewide,us-house-west,U.S. House 1,PONDERA,PONDERA,,Democrat,MATT RAINS,14
+2026-primary,statewide,us-house-west,U.S. House 1,POWELL,POWELL,,Democrat,MATT RAINS,45
+2026-primary,statewide,us-house-west,U.S. House 1,RAVALLI,RAVALLI,,Democrat,MATT RAINS,450
+2026-primary,statewide,us-house-west,U.S. House 1,SANDERS,SANDERS,,Democrat,MATT RAINS,121
+2026-primary,statewide,us-house-west,U.S. House 1,SILVER BOW,SILVER BOW,,Democrat,MATT RAINS,548
+2026-primary,statewide,us-house-west,U.S. House 1,BEAVERHEAD,BEAVERHEAD,,Libertarian,NICK SHEEDY,10
+2026-primary,statewide,us-house-west,U.S. House 1,DEER LODGE,DEER LODGE,,Libertarian,NICK SHEEDY,35
+2026-primary,statewide,us-house-west,U.S. House 1,FLATHEAD,FLATHEAD,,Libertarian,NICK SHEEDY,191
+2026-primary,statewide,us-house-west,U.S. House 1,GALLATIN,GALLATIN,,Libertarian,NICK SHEEDY,244
+2026-primary,statewide,us-house-west,U.S. House 1,GLACIER,GLACIER,,Libertarian,NICK SHEEDY,14
+2026-primary,statewide,us-house-west,U.S. House 1,GRANITE,GRANITE,,Libertarian,NICK SHEEDY,4
+2026-primary,statewide,us-house-west,U.S. House 1,LAKE,LAKE,,Libertarian,NICK SHEEDY,51
+2026-primary,statewide,us-house-west,U.S. House 1,LINCOLN,LINCOLN,,Libertarian,NICK SHEEDY,37
+2026-primary,statewide,us-house-west,U.S. House 1,MADISON,MADISON,,Libertarian,NICK SHEEDY,22
+2026-primary,statewide,us-house-west,U.S. House 1,MINERAL,MINERAL,,Libertarian,NICK SHEEDY,12
+2026-primary,statewide,us-house-west,U.S. House 1,MISSOULA,MISSOULA,,Libertarian,NICK SHEEDY,285
+2026-primary,statewide,us-house-west,U.S. House 1,PONDERA,PONDERA,,Libertarian,NICK SHEEDY,2
+2026-primary,statewide,us-house-west,U.S. House 1,POWELL,POWELL,,Libertarian,NICK SHEEDY,11
+2026-primary,statewide,us-house-west,U.S. House 1,RAVALLI,RAVALLI,,Libertarian,NICK SHEEDY,105
+2026-primary,statewide,us-house-west,U.S. House 1,SANDERS,SANDERS,,Libertarian,NICK SHEEDY,64
+2026-primary,statewide,us-house-west,U.S. House 1,SILVER BOW,SILVER BOW,,Libertarian,NICK SHEEDY,115
+2026-primary,statewide,us-house-east,U.S. House 2,BIG HORN,BIG HORN,,Republican,TROY DOWNING,840
+2026-primary,statewide,us-house-east,U.S. House 2,BLAINE,BLAINE,,Republican,TROY DOWNING,701
+2026-primary,statewide,us-house-east,U.S. House 2,BROADWATER,BROADWATER,,Republican,TROY DOWNING,1474
+2026-primary,statewide,us-house-east,U.S. House 2,CARBON,CARBON,,Republican,TROY DOWNING,2518
+2026-primary,statewide,us-house-east,U.S. House 2,CARTER,CARTER,,Republican,TROY DOWNING,479
+2026-primary,statewide,us-house-east,U.S. House 2,CASCADE,CASCADE,,Republican,TROY DOWNING,10898
+2026-primary,statewide,us-house-east,U.S. House 2,CHOUTEAU,CHOUTEAU,,Republican,TROY DOWNING,1136
+2026-primary,statewide,us-house-east,U.S. House 2,CUSTER,CUSTER,,Republican,TROY DOWNING,2020
+2026-primary,statewide,us-house-east,U.S. House 2,DANIELS,DANIELS,,Republican,TROY DOWNING,356
+2026-primary,statewide,us-house-east,U.S. House 2,DAWSON,DAWSON,,Republican,TROY DOWNING,2165
+2026-primary,statewide,us-house-east,U.S. House 2,FALLON,FALLON,,Republican,TROY DOWNING,756
+2026-primary,statewide,us-house-east,U.S. House 2,FERGUS,FERGUS,,Republican,TROY DOWNING,2745
+2026-primary,statewide,us-house-east,U.S. House 2,GARFIELD,GARFIELD,,Republican,TROY DOWNING,365
+2026-primary,statewide,us-house-east,U.S. House 2,GOLDEN VALLEY,GOLDEN VALLEY,,Republican,TROY DOWNING,208
+2026-primary,statewide,us-house-east,U.S. House 2,HILL,HILL,,Republican,TROY DOWNING,1460
+2026-primary,statewide,us-house-east,U.S. House 2,JEFFERSON,JEFFERSON,,Republican,TROY DOWNING,2200
+2026-primary,statewide,us-house-east,U.S. House 2,JUDITH BASIN,JUDITH BASIN,,Republican,TROY DOWNING,524
+2026-primary,statewide,us-house-east,U.S. House 2,LEWIS AND CLARK,LEWIS AND CLARK,,Republican,TROY DOWNING,9036
+2026-primary,statewide,us-house-east,U.S. House 2,LIBERTY,LIBERTY,,Republican,TROY DOWNING,420
+2026-primary,statewide,us-house-east,U.S. House 2,MCCONE,MCCONE,,Republican,TROY DOWNING,523
+2026-primary,statewide,us-house-east,U.S. House 2,MEAGHER,MEAGHER,,Republican,TROY DOWNING,460
+2026-primary,statewide,us-house-east,U.S. House 2,MUSSELSHELL,MUSSELSHELL,,Republican,TROY DOWNING,1506
+2026-primary,statewide,us-house-east,U.S. House 2,PARK,PARK,,Republican,TROY DOWNING,2139
+2026-primary,statewide,us-house-east,U.S. House 2,PETROLEUM,PETROLEUM,,Republican,TROY DOWNING,142
+2026-primary,statewide,us-house-east,U.S. House 2,PHILLIPS,PHILLIPS,,Republican,TROY DOWNING,1236
+2026-primary,statewide,us-house-east,U.S. House 2,PONDERA,PONDERA,,Republican,TROY DOWNING,1042
+2026-primary,statewide,us-house-east,U.S. House 2,POWDER RIVER,POWDER RIVER,,Republican,TROY DOWNING,546
+2026-primary,statewide,us-house-east,U.S. House 2,PRAIRIE,PRAIRIE,,Republican,TROY DOWNING,359
+2026-primary,statewide,us-house-east,U.S. House 2,RICHLAND,RICHLAND,,Republican,TROY DOWNING,2223
+2026-primary,statewide,us-house-east,U.S. House 2,ROOSEVELT,ROOSEVELT,,Republican,TROY DOWNING,615
+2026-primary,statewide,us-house-east,U.S. House 2,ROSEBUD,ROSEBUD,,Republican,TROY DOWNING,1305
+2026-primary,statewide,us-house-east,U.S. House 2,SHERIDAN,SHERIDAN,,Republican,TROY DOWNING,853
+2026-primary,statewide,us-house-east,U.S. House 2,STILLWATER,STILLWATER,,Republican,TROY DOWNING,2282
+2026-primary,statewide,us-house-east,U.S. House 2,SWEET GRASS,SWEET GRASS,,Republican,TROY DOWNING,878
+2026-primary,statewide,us-house-east,U.S. House 2,TETON,TETON,,Republican,TROY DOWNING,1551
+2026-primary,statewide,us-house-east,U.S. House 2,TOOLE,TOOLE,,Republican,TROY DOWNING,938
+2026-primary,statewide,us-house-east,U.S. House 2,TREASURE,TREASURE,,Republican,TROY DOWNING,253
+2026-primary,statewide,us-house-east,U.S. House 2,VALLEY,VALLEY,,Republican,TROY DOWNING,1548
+2026-primary,statewide,us-house-east,U.S. House 2,WHEATLAND,WHEATLAND,,Republican,TROY DOWNING,449
+2026-primary,statewide,us-house-east,U.S. House 2,WIBAUX,WIBAUX,,Republican,TROY DOWNING,260
+2026-primary,statewide,us-house-east,U.S. House 2,YELLOWSTONE,YELLOWSTONE,,Republican,TROY DOWNING,20679
+2026-primary,statewide,us-house-east,U.S. House 2,BIG HORN,BIG HORN,,Democrat,SAM LUX,143
+2026-primary,statewide,us-house-east,U.S. House 2,BLAINE,BLAINE,,Democrat,SAM LUX,90
+2026-primary,statewide,us-house-east,U.S. House 2,BROADWATER,BROADWATER,,Democrat,SAM LUX,119
+2026-primary,statewide,us-house-east,U.S. House 2,CARBON,CARBON,,Democrat,SAM LUX,248
+2026-primary,statewide,us-house-east,U.S. House 2,CARTER,CARTER,,Democrat,SAM LUX,3
+2026-primary,statewide,us-house-east,U.S. House 2,CASCADE,CASCADE,,Democrat,SAM LUX,1770
+2026-primary,statewide,us-house-east,U.S. House 2,CHOUTEAU,CHOUTEAU,,Democrat,SAM LUX,56
+2026-primary,statewide,us-house-east,U.S. House 2,CUSTER,CUSTER,,Democrat,SAM LUX,181
+2026-primary,statewide,us-house-east,U.S. House 2,DANIELS,DANIELS,,Democrat,SAM LUX,10
+2026-primary,statewide,us-house-east,U.S. House 2,DAWSON,DAWSON,,Democrat,SAM LUX,92
+2026-primary,statewide,us-house-east,U.S. House 2,FALLON,FALLON,,Democrat,SAM LUX,12
+2026-primary,statewide,us-house-east,U.S. House 2,FERGUS,FERGUS,,Democrat,SAM LUX,170
+2026-primary,statewide,us-house-east,U.S. House 2,GARFIELD,GARFIELD,,Democrat,SAM LUX,8
+2026-primary,statewide,us-house-east,U.S. House 2,GOLDEN VALLEY,GOLDEN VALLEY,,Democrat,SAM LUX,8
+2026-primary,statewide,us-house-east,U.S. House 2,HILL,HILL,,Democrat,SAM LUX,365
+2026-primary,statewide,us-house-east,U.S. House 2,JEFFERSON,JEFFERSON,,Democrat,SAM LUX,384
+2026-primary,statewide,us-house-east,U.S. House 2,JUDITH BASIN,JUDITH BASIN,,Democrat,SAM LUX,16
+2026-primary,statewide,us-house-east,U.S. House 2,LEWIS AND CLARK,LEWIS AND CLARK,,Democrat,SAM LUX,2838
+2026-primary,statewide,us-house-east,U.S. House 2,LIBERTY,LIBERTY,,Democrat,SAM LUX,18
+2026-primary,statewide,us-house-east,U.S. House 2,MCCONE,MCCONE,,Democrat,SAM LUX,10
+2026-primary,statewide,us-house-east,U.S. House 2,MEAGHER,MEAGHER,,Democrat,SAM LUX,43
+2026-primary,statewide,us-house-east,U.S. House 2,MUSSELSHELL,MUSSELSHELL,,Democrat,SAM LUX,40
+2026-primary,statewide,us-house-east,U.S. House 2,PARK,PARK,,Democrat,SAM LUX,708
+2026-primary,statewide,us-house-east,U.S. House 2,PETROLEUM,PETROLEUM,,Democrat,SAM LUX,1
+2026-primary,statewide,us-house-east,U.S. House 2,PHILLIPS,PHILLIPS,,Democrat,SAM LUX,23
+2026-primary,statewide,us-house-east,U.S. House 2,PONDERA,PONDERA,,Democrat,SAM LUX,31
+2026-primary,statewide,us-house-east,U.S. House 2,POWDER RIVER,POWDER RIVER,,Democrat,SAM LUX,9
+2026-primary,statewide,us-house-east,U.S. House 2,PRAIRIE,PRAIRIE,,Democrat,SAM LUX,14
+2026-primary,statewide,us-house-east,U.S. House 2,RICHLAND,RICHLAND,,Democrat,SAM LUX,47
+2026-primary,statewide,us-house-east,U.S. House 2,ROOSEVELT,ROOSEVELT,,Democrat,SAM LUX,118
+2026-primary,statewide,us-house-east,U.S. House 2,ROSEBUD,ROSEBUD,,Democrat,SAM LUX,79
+2026-primary,statewide,us-house-east,U.S. House 2,SHERIDAN,SHERIDAN,,Democrat,SAM LUX,21
+2026-primary,statewide,us-house-east,U.S. House 2,STILLWATER,STILLWATER,,Democrat,SAM LUX,111
+2026-primary,statewide,us-house-east,U.S. House 2,SWEET GRASS,SWEET GRASS,,Democrat,SAM LUX,50
+2026-primary,statewide,us-house-east,U.S. House 2,TETON,TETON,,Democrat,SAM LUX,84
+2026-primary,statewide,us-house-east,U.S. House 2,TOOLE,TOOLE,,Democrat,SAM LUX,30
+2026-primary,statewide,us-house-east,U.S. House 2,TREASURE,TREASURE,,Democrat,SAM LUX,1
+2026-primary,statewide,us-house-east,U.S. House 2,VALLEY,VALLEY,,Democrat,SAM LUX,99
+2026-primary,statewide,us-house-east,U.S. House 2,WHEATLAND,WHEATLAND,,Democrat,SAM LUX,17
+2026-primary,statewide,us-house-east,U.S. House 2,WIBAUX,WIBAUX,,Democrat,SAM LUX,4
+2026-primary,statewide,us-house-east,U.S. House 2,YELLOWSTONE,YELLOWSTONE,,Democrat,SAM LUX,3688
+2026-primary,statewide,us-house-east,U.S. House 2,BIG HORN,BIG HORN,,Democrat,BRIAN J MILLER,295
+2026-primary,statewide,us-house-east,U.S. House 2,BLAINE,BLAINE,,Democrat,BRIAN J MILLER,220
+2026-primary,statewide,us-house-east,U.S. House 2,BROADWATER,BROADWATER,,Democrat,BRIAN J MILLER,217
+2026-primary,statewide,us-house-east,U.S. House 2,CARBON,CARBON,,Democrat,BRIAN J MILLER,485
+2026-primary,statewide,us-house-east,U.S. House 2,CARTER,CARTER,,Democrat,BRIAN J MILLER,4
+2026-primary,statewide,us-house-east,U.S. House 2,CASCADE,CASCADE,,Democrat,BRIAN J MILLER,3589
+2026-primary,statewide,us-house-east,U.S. House 2,CHOUTEAU,CHOUTEAU,,Democrat,BRIAN J MILLER,194
+2026-primary,statewide,us-house-east,U.S. House 2,CUSTER,CUSTER,,Democrat,BRIAN J MILLER,314
+2026-primary,statewide,us-house-east,U.S. House 2,DANIELS,DANIELS,,Democrat,BRIAN J MILLER,15
+2026-primary,statewide,us-house-east,U.S. House 2,DAWSON,DAWSON,,Democrat,BRIAN J MILLER,155
+2026-primary,statewide,us-house-east,U.S. House 2,FALLON,FALLON,,Democrat,BRIAN J MILLER,22
+2026-primary,statewide,us-house-east,U.S. House 2,FERGUS,FERGUS,,Democrat,BRIAN J MILLER,364
+2026-primary,statewide,us-house-east,U.S. House 2,GARFIELD,GARFIELD,,Democrat,BRIAN J MILLER,9
+2026-primary,statewide,us-house-east,U.S. House 2,GOLDEN VALLEY,GOLDEN VALLEY,,Democrat,BRIAN J MILLER,14
+2026-primary,statewide,us-house-east,U.S. House 2,HILL,HILL,,Democrat,BRIAN J MILLER,790
+2026-primary,statewide,us-house-east,U.S. House 2,JEFFERSON,JEFFERSON,,Democrat,BRIAN J MILLER,782
+2026-primary,statewide,us-house-east,U.S. House 2,JUDITH BASIN,JUDITH BASIN,,Democrat,BRIAN J MILLER,103
+2026-primary,statewide,us-house-east,U.S. House 2,LEWIS AND CLARK,LEWIS AND CLARK,,Democrat,BRIAN J MILLER,6184
+2026-primary,statewide,us-house-east,U.S. House 2,LIBERTY,LIBERTY,,Democrat,BRIAN J MILLER,38
+2026-primary,statewide,us-house-east,U.S. House 2,MCCONE,MCCONE,,Democrat,BRIAN J MILLER,20
+2026-primary,statewide,us-house-east,U.S. House 2,MEAGHER,MEAGHER,,Democrat,BRIAN J MILLER,56
+2026-primary,statewide,us-house-east,U.S. House 2,MUSSELSHELL,MUSSELSHELL,,Democrat,BRIAN J MILLER,57
+2026-primary,statewide,us-house-east,U.S. House 2,PARK,PARK,,Democrat,BRIAN J MILLER,1243
+2026-primary,statewide,us-house-east,U.S. House 2,PETROLEUM,PETROLEUM,,Democrat,BRIAN J MILLER,9
+2026-primary,statewide,us-house-east,U.S. House 2,PHILLIPS,PHILLIPS,,Democrat,BRIAN J MILLER,48
+2026-primary,statewide,us-house-east,U.S. House 2,PONDERA,PONDERA,,Democrat,BRIAN J MILLER,72
+2026-primary,statewide,us-house-east,U.S. House 2,POWDER RIVER,POWDER RIVER,,Democrat,BRIAN J MILLER,12
+2026-primary,statewide,us-house-east,U.S. House 2,PRAIRIE,PRAIRIE,,Democrat,BRIAN J MILLER,19
+2026-primary,statewide,us-house-east,U.S. House 2,RICHLAND,RICHLAND,,Democrat,BRIAN J MILLER,118
+2026-primary,statewide,us-house-east,U.S. House 2,ROOSEVELT,ROOSEVELT,,Democrat,BRIAN J MILLER,230
+2026-primary,statewide,us-house-east,U.S. House 2,ROSEBUD,ROSEBUD,,Democrat,BRIAN J MILLER,179
+2026-primary,statewide,us-house-east,U.S. House 2,SHERIDAN,SHERIDAN,,Democrat,BRIAN J MILLER,45
+2026-primary,statewide,us-house-east,U.S. House 2,STILLWATER,STILLWATER,,Democrat,BRIAN J MILLER,196
+2026-primary,statewide,us-house-east,U.S. House 2,SWEET GRASS,SWEET GRASS,,Democrat,BRIAN J MILLER,115
+2026-primary,statewide,us-house-east,U.S. House 2,TETON,TETON,,Democrat,BRIAN J MILLER,170
+2026-primary,statewide,us-house-east,U.S. House 2,TOOLE,TOOLE,,Democrat,BRIAN J MILLER,60
+2026-primary,statewide,us-house-east,U.S. House 2,TREASURE,TREASURE,,Democrat,BRIAN J MILLER,15
+2026-primary,statewide,us-house-east,U.S. House 2,VALLEY,VALLEY,,Democrat,BRIAN J MILLER,173
+2026-primary,statewide,us-house-east,U.S. House 2,WHEATLAND,WHEATLAND,,Democrat,BRIAN J MILLER,51
+2026-primary,statewide,us-house-east,U.S. House 2,WIBAUX,WIBAUX,,Democrat,BRIAN J MILLER,12
+2026-primary,statewide,us-house-east,U.S. House 2,YELLOWSTONE,YELLOWSTONE,,Democrat,BRIAN J MILLER,7339
+2026-primary,statewide,us-house-east,U.S. House 2,BIG HORN,BIG HORN,,Democrat,JONATHAN WINDY BOY,584
+2026-primary,statewide,us-house-east,U.S. House 2,BLAINE,BLAINE,,Democrat,JONATHAN WINDY BOY,243
+2026-primary,statewide,us-house-east,U.S. House 2,BROADWATER,BROADWATER,,Democrat,JONATHAN WINDY BOY,90
+2026-primary,statewide,us-house-east,U.S. House 2,CARBON,CARBON,,Democrat,JONATHAN WINDY BOY,144
+2026-primary,statewide,us-house-east,U.S. House 2,CARTER,CARTER,,Democrat,JONATHAN WINDY BOY,4
+2026-primary,statewide,us-house-east,U.S. House 2,CASCADE,CASCADE,,Democrat,JONATHAN WINDY BOY,1280
+2026-primary,statewide,us-house-east,U.S. House 2,CHOUTEAU,CHOUTEAU,,Democrat,JONATHAN WINDY BOY,79
+2026-primary,statewide,us-house-east,U.S. House 2,CUSTER,CUSTER,,Democrat,JONATHAN WINDY BOY,103
+2026-primary,statewide,us-house-east,U.S. House 2,DANIELS,DANIELS,,Democrat,JONATHAN WINDY BOY,7
+2026-primary,statewide,us-house-east,U.S. House 2,DAWSON,DAWSON,,Democrat,JONATHAN WINDY BOY,62
+2026-primary,statewide,us-house-east,U.S. House 2,FALLON,FALLON,,Democrat,JONATHAN WINDY BOY,17
+2026-primary,statewide,us-house-east,U.S. House 2,FERGUS,FERGUS,,Democrat,JONATHAN WINDY BOY,138
+2026-primary,statewide,us-house-east,U.S. House 2,GARFIELD,GARFIELD,,Democrat,JONATHAN WINDY BOY,3
+2026-primary,statewide,us-house-east,U.S. House 2,GOLDEN VALLEY,GOLDEN VALLEY,,Democrat,JONATHAN WINDY BOY,4
+2026-primary,statewide,us-house-east,U.S. House 2,HILL,HILL,,Democrat,JONATHAN WINDY BOY,294
+2026-primary,statewide,us-house-east,U.S. House 2,JEFFERSON,JEFFERSON,,Democrat,JONATHAN WINDY BOY,181
+2026-primary,statewide,us-house-east,U.S. House 2,JUDITH BASIN,JUDITH BASIN,,Democrat,JONATHAN WINDY BOY,21
+2026-primary,statewide,us-house-east,U.S. House 2,LEWIS AND CLARK,LEWIS AND CLARK,,Democrat,JONATHAN WINDY BOY,1280
+2026-primary,statewide,us-house-east,U.S. House 2,LIBERTY,LIBERTY,,Democrat,JONATHAN WINDY BOY,16
+2026-primary,statewide,us-house-east,U.S. House 2,MCCONE,MCCONE,,Democrat,JONATHAN WINDY BOY,2
+2026-primary,statewide,us-house-east,U.S. House 2,MEAGHER,MEAGHER,,Democrat,JONATHAN WINDY BOY,27
+2026-primary,statewide,us-house-east,U.S. House 2,MUSSELSHELL,MUSSELSHELL,,Democrat,JONATHAN WINDY BOY,30
+2026-primary,statewide,us-house-east,U.S. House 2,PARK,PARK,,Democrat,JONATHAN WINDY BOY,401
+2026-primary,statewide,us-house-east,U.S. House 2,PETROLEUM,PETROLEUM,,Democrat,JONATHAN WINDY BOY,1
+2026-primary,statewide,us-house-east,U.S. House 2,PHILLIPS,PHILLIPS,,Democrat,JONATHAN WINDY BOY,37
+2026-primary,statewide,us-house-east,U.S. House 2,PONDERA,PONDERA,,Democrat,JONATHAN WINDY BOY,30
+2026-primary,statewide,us-house-east,U.S. House 2,POWDER RIVER,POWDER RIVER,,Democrat,JONATHAN WINDY BOY,7
+2026-primary,statewide,us-house-east,U.S. House 2,PRAIRIE,PRAIRIE,,Democrat,JONATHAN WINDY BOY,4
+2026-primary,statewide,us-house-east,U.S. House 2,RICHLAND,RICHLAND,,Democrat,JONATHAN WINDY BOY,51
+2026-primary,statewide,us-house-east,U.S. House 2,ROOSEVELT,ROOSEVELT,,Democrat,JONATHAN WINDY BOY,224
+2026-primary,statewide,us-house-east,U.S. House 2,ROSEBUD,ROSEBUD,,Democrat,JONATHAN WINDY BOY,132
+2026-primary,statewide,us-house-east,U.S. House 2,SHERIDAN,SHERIDAN,,Democrat,JONATHAN WINDY BOY,17
+2026-primary,statewide,us-house-east,U.S. House 2,STILLWATER,STILLWATER,,Democrat,JONATHAN WINDY BOY,78
+2026-primary,statewide,us-house-east,U.S. House 2,SWEET GRASS,SWEET GRASS,,Democrat,JONATHAN WINDY BOY,37
+2026-primary,statewide,us-house-east,U.S. House 2,TETON,TETON,,Democrat,JONATHAN WINDY BOY,62
+2026-primary,statewide,us-house-east,U.S. House 2,TOOLE,TOOLE,,Democrat,JONATHAN WINDY BOY,31
+2026-primary,statewide,us-house-east,U.S. House 2,TREASURE,TREASURE,,Democrat,JONATHAN WINDY BOY,0
+2026-primary,statewide,us-house-east,U.S. House 2,VALLEY,VALLEY,,Democrat,JONATHAN WINDY BOY,74
+2026-primary,statewide,us-house-east,U.S. House 2,WHEATLAND,WHEATLAND,,Democrat,JONATHAN WINDY BOY,25
+2026-primary,statewide,us-house-east,U.S. House 2,WIBAUX,WIBAUX,,Democrat,JONATHAN WINDY BOY,1
+2026-primary,statewide,us-house-east,U.S. House 2,YELLOWSTONE,YELLOWSTONE,,Democrat,JONATHAN WINDY BOY,1663
+2026-primary,statewide,us-house-east,U.S. House 2,BIG HORN,BIG HORN,,Libertarian,PATRICK MCCRACKEN,74
+2026-primary,statewide,us-house-east,U.S. House 2,BLAINE,BLAINE,,Libertarian,PATRICK MCCRACKEN,24
+2026-primary,statewide,us-house-east,U.S. House 2,BROADWATER,BROADWATER,,Libertarian,PATRICK MCCRACKEN,39
+2026-primary,statewide,us-house-east,U.S. House 2,CARBON,CARBON,,Libertarian,PATRICK MCCRACKEN,37
+2026-primary,statewide,us-house-east,U.S. House 2,CARTER,CARTER,,Libertarian,PATRICK MCCRACKEN,4
+2026-primary,statewide,us-house-east,U.S. House 2,CASCADE,CASCADE,,Libertarian,PATRICK MCCRACKEN,160
+2026-primary,statewide,us-house-east,U.S. House 2,CHOUTEAU,CHOUTEAU,,Libertarian,PATRICK MCCRACKEN,18
+2026-primary,statewide,us-house-east,U.S. House 2,CUSTER,CUSTER,,Libertarian,PATRICK MCCRACKEN,43
+2026-primary,statewide,us-house-east,U.S. House 2,DANIELS,DANIELS,,Libertarian,PATRICK MCCRACKEN,2
+2026-primary,statewide,us-house-east,U.S. House 2,DAWSON,DAWSON,,Libertarian,PATRICK MCCRACKEN,18
+2026-primary,statewide,us-house-east,U.S. House 2,FALLON,FALLON,,Libertarian,PATRICK MCCRACKEN,7
+2026-primary,statewide,us-house-east,U.S. House 2,FERGUS,FERGUS,,Libertarian,PATRICK MCCRACKEN,32
+2026-primary,statewide,us-house-east,U.S. House 2,GARFIELD,GARFIELD,,Libertarian,PATRICK MCCRACKEN,1
+2026-primary,statewide,us-house-east,U.S. House 2,GOLDEN VALLEY,GOLDEN VALLEY,,Libertarian,PATRICK MCCRACKEN,3
+2026-primary,statewide,us-house-east,U.S. House 2,HILL,HILL,,Libertarian,PATRICK MCCRACKEN,31
+2026-primary,statewide,us-house-east,U.S. House 2,JEFFERSON,JEFFERSON,,Libertarian,PATRICK MCCRACKEN,113
+2026-primary,statewide,us-house-east,U.S. House 2,JUDITH BASIN,JUDITH BASIN,,Libertarian,PATRICK MCCRACKEN,21
+2026-primary,statewide,us-house-east,U.S. House 2,LEWIS AND CLARK,LEWIS AND CLARK,,Libertarian,PATRICK MCCRACKEN,262
+2026-primary,statewide,us-house-east,U.S. House 2,LIBERTY,LIBERTY,,Libertarian,PATRICK MCCRACKEN,4
+2026-primary,statewide,us-house-east,U.S. House 2,MCCONE,MCCONE,,Libertarian,PATRICK MCCRACKEN,4
+2026-primary,statewide,us-house-east,U.S. House 2,MEAGHER,MEAGHER,,Libertarian,PATRICK MCCRACKEN,10
+2026-primary,statewide,us-house-east,U.S. House 2,MUSSELSHELL,MUSSELSHELL,,Libertarian,PATRICK MCCRACKEN,9
+2026-primary,statewide,us-house-east,U.S. House 2,PARK,PARK,,Libertarian,PATRICK MCCRACKEN,66
+2026-primary,statewide,us-house-east,U.S. House 2,PETROLEUM,PETROLEUM,,Libertarian,PATRICK MCCRACKEN,2
+2026-primary,statewide,us-house-east,U.S. House 2,PHILLIPS,PHILLIPS,,Libertarian,PATRICK MCCRACKEN,4
+2026-primary,statewide,us-house-east,U.S. House 2,PONDERA,PONDERA,,Libertarian,PATRICK MCCRACKEN,5
+2026-primary,statewide,us-house-east,U.S. House 2,POWDER RIVER,POWDER RIVER,,Libertarian,PATRICK MCCRACKEN,2
+2026-primary,statewide,us-house-east,U.S. House 2,PRAIRIE,PRAIRIE,,Libertarian,PATRICK MCCRACKEN,2
+2026-primary,statewide,us-house-east,U.S. House 2,RICHLAND,RICHLAND,,Libertarian,PATRICK MCCRACKEN,23
+2026-primary,statewide,us-house-east,U.S. House 2,ROOSEVELT,ROOSEVELT,,Libertarian,PATRICK MCCRACKEN,16
+2026-primary,statewide,us-house-east,U.S. House 2,ROSEBUD,ROSEBUD,,Libertarian,PATRICK MCCRACKEN,11
+2026-primary,statewide,us-house-east,U.S. House 2,SHERIDAN,SHERIDAN,,Libertarian,PATRICK MCCRACKEN,6
+2026-primary,statewide,us-house-east,U.S. House 2,STILLWATER,STILLWATER,,Libertarian,PATRICK MCCRACKEN,24
+2026-primary,statewide,us-house-east,U.S. House 2,SWEET GRASS,SWEET GRASS,,Libertarian,PATRICK MCCRACKEN,19
+2026-primary,statewide,us-house-east,U.S. House 2,TETON,TETON,,Libertarian,PATRICK MCCRACKEN,10
+2026-primary,statewide,us-house-east,U.S. House 2,TOOLE,TOOLE,,Libertarian,PATRICK MCCRACKEN,8
+2026-primary,statewide,us-house-east,U.S. House 2,TREASURE,TREASURE,,Libertarian,PATRICK MCCRACKEN,1
+2026-primary,statewide,us-house-east,U.S. House 2,VALLEY,VALLEY,,Libertarian,PATRICK MCCRACKEN,31
+2026-primary,statewide,us-house-east,U.S. House 2,WHEATLAND,WHEATLAND,,Libertarian,PATRICK MCCRACKEN,12
+2026-primary,statewide,us-house-east,U.S. House 2,WIBAUX,WIBAUX,,Libertarian,PATRICK MCCRACKEN,2
+2026-primary,statewide,us-house-east,U.S. House 2,YELLOWSTONE,YELLOWSTONE,,Libertarian,PATRICK MCCRACKEN,686
+2026-primary,statewide,psc-1,PSC 1,BIG HORN,BIG HORN,,Republican,JEFF PATTISON,82
+2026-primary,statewide,psc-1,PSC 1,BLAINE,BLAINE,,Republican,JEFF PATTISON,629
+2026-primary,statewide,psc-1,PSC 1,CARTER,CARTER,,Republican,JEFF PATTISON,220
+2026-primary,statewide,psc-1,PSC 1,CASCADE,CASCADE,,Republican,JEFF PATTISON,3222
+2026-primary,statewide,psc-1,PSC 1,CHOUTEAU,CHOUTEAU,,Republican,JEFF PATTISON,843
+2026-primary,statewide,psc-1,PSC 1,CUSTER,CUSTER,,Republican,JEFF PATTISON,1013
+2026-primary,statewide,psc-1,PSC 1,DANIELS,DANIELS,,Republican,JEFF PATTISON,312
+2026-primary,statewide,psc-1,PSC 1,DAWSON,DAWSON,,Republican,JEFF PATTISON,1421
+2026-primary,statewide,psc-1,PSC 1,FALLON,FALLON,,Republican,JEFF PATTISON,503
+2026-primary,statewide,psc-1,PSC 1,GARFIELD,GARFIELD,,Republican,JEFF PATTISON,243
+2026-primary,statewide,psc-1,PSC 1,GOLDEN VALLEY,GOLDEN VALLEY,,Republican,JEFF PATTISON,141
+2026-primary,statewide,psc-1,PSC 1,HILL,HILL,,Republican,JEFF PATTISON,1290
+2026-primary,statewide,psc-1,PSC 1,LIBERTY,LIBERTY,,Republican,JEFF PATTISON,273
+2026-primary,statewide,psc-1,PSC 1,MCCONE,MCCONE,,Republican,JEFF PATTISON,376
+2026-primary,statewide,psc-1,PSC 1,MUSSELSHELL,MUSSELSHELL,,Republican,JEFF PATTISON,1049
+2026-primary,statewide,psc-1,PSC 1,PHILLIPS,PHILLIPS,,Republican,JEFF PATTISON,1143
+2026-primary,statewide,psc-1,PSC 1,POWDER RIVER,POWDER RIVER,,Republican,JEFF PATTISON,370
+2026-primary,statewide,psc-1,PSC 1,PRAIRIE,PRAIRIE,,Republican,JEFF PATTISON,277
+2026-primary,statewide,psc-1,PSC 1,RICHLAND,RICHLAND,,Republican,JEFF PATTISON,1604
+2026-primary,statewide,psc-1,PSC 1,ROOSEVELT,ROOSEVELT,,Republican,JEFF PATTISON,455
+2026-primary,statewide,psc-1,PSC 1,ROSEBUD,ROSEBUD,,Republican,JEFF PATTISON,820
+2026-primary,statewide,psc-1,PSC 1,SHERIDAN,SHERIDAN,,Republican,JEFF PATTISON,574
+2026-primary,statewide,psc-1,PSC 1,TREASURE,TREASURE,,Republican,JEFF PATTISON,169
+2026-primary,statewide,psc-1,PSC 1,VALLEY,VALLEY,,Republican,JEFF PATTISON,1488
+2026-primary,statewide,psc-1,PSC 1,WIBAUX,WIBAUX,,Republican,JEFF PATTISON,197
+2026-primary,statewide,psc-1,PSC 1,YELLOWSTONE,YELLOWSTONE,,Republican,JEFF PATTISON,3363
+2026-primary,statewide,psc-1,PSC 1,BIG HORN,BIG HORN,,Republican,JEREMY TREBAS,22
+2026-primary,statewide,psc-1,PSC 1,BLAINE,BLAINE,,Republican,JEREMY TREBAS,124
+2026-primary,statewide,psc-1,PSC 1,CARTER,CARTER,,Republican,JEREMY TREBAS,141
+2026-primary,statewide,psc-1,PSC 1,CASCADE,CASCADE,,Republican,JEREMY TREBAS,4238
+2026-primary,statewide,psc-1,PSC 1,CHOUTEAU,CHOUTEAU,,Republican,JEREMY TREBAS,303
+2026-primary,statewide,psc-1,PSC 1,CUSTER,CUSTER,,Republican,JEREMY TREBAS,836
+2026-primary,statewide,psc-1,PSC 1,DANIELS,DANIELS,,Republican,JEREMY TREBAS,58
+2026-primary,statewide,psc-1,PSC 1,DAWSON,DAWSON,,Republican,JEREMY TREBAS,623
+2026-primary,statewide,psc-1,PSC 1,FALLON,FALLON,,Republican,JEREMY TREBAS,115
+2026-primary,statewide,psc-1,PSC 1,GARFIELD,GARFIELD,,Republican,JEREMY TREBAS,81
+2026-primary,statewide,psc-1,PSC 1,GOLDEN VALLEY,GOLDEN VALLEY,,Republican,JEREMY TREBAS,41
+2026-primary,statewide,psc-1,PSC 1,HILL,HILL,,Republican,JEREMY TREBAS,262
+2026-primary,statewide,psc-1,PSC 1,LIBERTY,LIBERTY,,Republican,JEREMY TREBAS,100
+2026-primary,statewide,psc-1,PSC 1,MCCONE,MCCONE,,Republican,JEREMY TREBAS,109
+2026-primary,statewide,psc-1,PSC 1,MUSSELSHELL,MUSSELSHELL,,Republican,JEREMY TREBAS,353
+2026-primary,statewide,psc-1,PSC 1,PHILLIPS,PHILLIPS,,Republican,JEREMY TREBAS,140
+2026-primary,statewide,psc-1,PSC 1,POWDER RIVER,POWDER RIVER,,Republican,JEREMY TREBAS,106
+2026-primary,statewide,psc-1,PSC 1,PRAIRIE,PRAIRIE,,Republican,JEREMY TREBAS,72
+2026-primary,statewide,psc-1,PSC 1,RICHLAND,RICHLAND,,Republican,JEREMY TREBAS,501
+2026-primary,statewide,psc-1,PSC 1,ROOSEVELT,ROOSEVELT,,Republican,JEREMY TREBAS,148
+2026-primary,statewide,psc-1,PSC 1,ROSEBUD,ROSEBUD,,Republican,JEREMY TREBAS,314
+2026-primary,statewide,psc-1,PSC 1,SHERIDAN,SHERIDAN,,Republican,JEREMY TREBAS,223
+2026-primary,statewide,psc-1,PSC 1,TREASURE,TREASURE,,Republican,JEREMY TREBAS,53
+2026-primary,statewide,psc-1,PSC 1,VALLEY,VALLEY,,Republican,JEREMY TREBAS,259
+2026-primary,statewide,psc-1,PSC 1,WIBAUX,WIBAUX,,Republican,JEREMY TREBAS,52
+2026-primary,statewide,psc-1,PSC 1,YELLOWSTONE,YELLOWSTONE,,Republican,JEREMY TREBAS,1802
+2026-primary,statewide,psc-1,PSC 1,BIG HORN,BIG HORN,,Democrat,ANGELINE CHEEK,21
+2026-primary,statewide,psc-1,PSC 1,BLAINE,BLAINE,,Democrat,ANGELINE CHEEK,477
+2026-primary,statewide,psc-1,PSC 1,CARTER,CARTER,,Democrat,ANGELINE CHEEK,11
+2026-primary,statewide,psc-1,PSC 1,CASCADE,CASCADE,,Democrat,ANGELINE CHEEK,4649
+2026-primary,statewide,psc-1,PSC 1,CHOUTEAU,CHOUTEAU,,Democrat,ANGELINE CHEEK,291
+2026-primary,statewide,psc-1,PSC 1,CUSTER,CUSTER,,Democrat,ANGELINE CHEEK,578
+2026-primary,statewide,psc-1,PSC 1,DANIELS,DANIELS,,Democrat,ANGELINE CHEEK,29
+2026-primary,statewide,psc-1,PSC 1,DAWSON,DAWSON,,Democrat,ANGELINE CHEEK,290
+2026-primary,statewide,psc-1,PSC 1,FALLON,FALLON,,Democrat,ANGELINE CHEEK,43
+2026-primary,statewide,psc-1,PSC 1,GARFIELD,GARFIELD,,Democrat,ANGELINE CHEEK,16
+2026-primary,statewide,psc-1,PSC 1,GOLDEN VALLEY,GOLDEN VALLEY,,Democrat,ANGELINE CHEEK,25
+2026-primary,statewide,psc-1,PSC 1,HILL,HILL,,Democrat,ANGELINE CHEEK,1284
+2026-primary,statewide,psc-1,PSC 1,LIBERTY,LIBERTY,,Democrat,ANGELINE CHEEK,70
+2026-primary,statewide,psc-1,PSC 1,MCCONE,MCCONE,,Democrat,ANGELINE CHEEK,29
+2026-primary,statewide,psc-1,PSC 1,MUSSELSHELL,MUSSELSHELL,,Democrat,ANGELINE CHEEK,123
+2026-primary,statewide,psc-1,PSC 1,PHILLIPS,PHILLIPS,,Democrat,ANGELINE CHEEK,96
+2026-primary,statewide,psc-1,PSC 1,POWDER RIVER,POWDER RIVER,,Democrat,ANGELINE CHEEK,23
+2026-primary,statewide,psc-1,PSC 1,PRAIRIE,PRAIRIE,,Democrat,ANGELINE CHEEK,38
+2026-primary,statewide,psc-1,PSC 1,RICHLAND,RICHLAND,,Democrat,ANGELINE CHEEK,212
+2026-primary,statewide,psc-1,PSC 1,ROOSEVELT,ROOSEVELT,,Democrat,ANGELINE CHEEK,531
+2026-primary,statewide,psc-1,PSC 1,ROSEBUD,ROSEBUD,,Democrat,ANGELINE CHEEK,215
+2026-primary,statewide,psc-1,PSC 1,SHERIDAN,SHERIDAN,,Democrat,ANGELINE CHEEK,80
+2026-primary,statewide,psc-1,PSC 1,TREASURE,TREASURE,,Democrat,ANGELINE CHEEK,14
+2026-primary,statewide,psc-1,PSC 1,VALLEY,VALLEY,,Democrat,ANGELINE CHEEK,304
+2026-primary,statewide,psc-1,PSC 1,WIBAUX,WIBAUX,,Democrat,ANGELINE CHEEK,16
+2026-primary,statewide,psc-1,PSC 1,YELLOWSTONE,YELLOWSTONE,,Democrat,ANGELINE CHEEK,2829
+2026-primary,statewide,psc-5,PSC 5,CASCADE,CASCADE,,Republican,ANNIE BUKACEK,899
+2026-primary,statewide,psc-5,PSC 5,DEER LODGE,DEER LODGE,,Republican,ANNIE BUKACEK,12
+2026-primary,statewide,psc-5,PSC 5,FLATHEAD,FLATHEAD,,Republican,ANNIE BUKACEK,4371
+2026-primary,statewide,psc-5,PSC 5,GLACIER,GLACIER,,Republican,ANNIE BUKACEK,188
+2026-primary,statewide,psc-5,PSC 5,GRANITE,GRANITE,,Republican,ANNIE BUKACEK,216
+2026-primary,statewide,psc-5,PSC 5,LAKE,LAKE,,Republican,ANNIE BUKACEK,591
+2026-primary,statewide,psc-5,PSC 5,LEWIS AND CLARK,LEWIS AND CLARK,,Republican,ANNIE BUKACEK,2182
+2026-primary,statewide,psc-5,PSC 5,MISSOULA,MISSOULA,,Republican,ANNIE BUKACEK,754
+2026-primary,statewide,psc-5,PSC 5,PONDERA,PONDERA,,Republican,ANNIE BUKACEK,463
+2026-primary,statewide,psc-5,PSC 5,POWELL,POWELL,,Republican,ANNIE BUKACEK,412
+2026-primary,statewide,psc-5,PSC 5,SANDERS,SANDERS,,Republican,ANNIE BUKACEK,34
+2026-primary,statewide,psc-5,PSC 5,TETON,TETON,,Republican,ANNIE BUKACEK,566
+2026-primary,statewide,psc-5,PSC 5,TOOLE,TOOLE,,Republican,ANNIE BUKACEK,237
+2026-primary,statewide,psc-5,PSC 5,CASCADE,CASCADE,,Republican,JOE DOOLING,965
+2026-primary,statewide,psc-5,PSC 5,DEER LODGE,DEER LODGE,,Republican,JOE DOOLING,13
+2026-primary,statewide,psc-5,PSC 5,FLATHEAD,FLATHEAD,,Republican,JOE DOOLING,1804
+2026-primary,statewide,psc-5,PSC 5,GLACIER,GLACIER,,Republican,JOE DOOLING,176
+2026-primary,statewide,psc-5,PSC 5,GRANITE,GRANITE,,Republican,JOE DOOLING,284
+2026-primary,statewide,psc-5,PSC 5,LAKE,LAKE,,Republican,JOE DOOLING,331
+2026-primary,statewide,psc-5,PSC 5,LEWIS AND CLARK,LEWIS AND CLARK,,Republican,JOE DOOLING,3947
+2026-primary,statewide,psc-5,PSC 5,MISSOULA,MISSOULA,,Republican,JOE DOOLING,770
+2026-primary,statewide,psc-5,PSC 5,PONDERA,PONDERA,,Republican,JOE DOOLING,480
+2026-primary,statewide,psc-5,PSC 5,POWELL,POWELL,,Republican,JOE DOOLING,418
+2026-primary,statewide,psc-5,PSC 5,SANDERS,SANDERS,,Republican,JOE DOOLING,27
+2026-primary,statewide,psc-5,PSC 5,TETON,TETON,,Republican,JOE DOOLING,593
+2026-primary,statewide,psc-5,PSC 5,TOOLE,TOOLE,,Republican,JOE DOOLING,341
+2026-primary,statewide,psc-5,PSC 5,CASCADE,CASCADE,,Republican,DAVID SANDERS,1293
+2026-primary,statewide,psc-5,PSC 5,DEER LODGE,DEER LODGE,,Republican,DAVID SANDERS,21
+2026-primary,statewide,psc-5,PSC 5,FLATHEAD,FLATHEAD,,Republican,DAVID SANDERS,2451
+2026-primary,statewide,psc-5,PSC 5,GLACIER,GLACIER,,Republican,DAVID SANDERS,247
+2026-primary,statewide,psc-5,PSC 5,GRANITE,GRANITE,,Republican,DAVID SANDERS,288
+2026-primary,statewide,psc-5,PSC 5,LAKE,LAKE,,Republican,DAVID SANDERS,473
+2026-primary,statewide,psc-5,PSC 5,LEWIS AND CLARK,LEWIS AND CLARK,,Republican,DAVID SANDERS,2265
+2026-primary,statewide,psc-5,PSC 5,MISSOULA,MISSOULA,,Republican,DAVID SANDERS,938
+2026-primary,statewide,psc-5,PSC 5,PONDERA,PONDERA,,Republican,DAVID SANDERS,431
+2026-primary,statewide,psc-5,PSC 5,POWELL,POWELL,,Republican,DAVID SANDERS,453
+2026-primary,statewide,psc-5,PSC 5,SANDERS,SANDERS,,Republican,DAVID SANDERS,35
+2026-primary,statewide,psc-5,PSC 5,TETON,TETON,,Republican,DAVID SANDERS,482
+2026-primary,statewide,psc-5,PSC 5,TOOLE,TOOLE,,Republican,DAVID SANDERS,300
+2026-primary,statewide,psc-5,PSC 5,CASCADE,CASCADE,,Democrat,KEVIN HAMM,1556
+2026-primary,statewide,psc-5,PSC 5,DEER LODGE,DEER LODGE,,Democrat,KEVIN HAMM,33
+2026-primary,statewide,psc-5,PSC 5,FLATHEAD,FLATHEAD,,Democrat,KEVIN HAMM,4576
+2026-primary,statewide,psc-5,PSC 5,GLACIER,GLACIER,,Democrat,KEVIN HAMM,1374
+2026-primary,statewide,psc-5,PSC 5,GRANITE,GRANITE,,Democrat,KEVIN HAMM,235
+2026-primary,statewide,psc-5,PSC 5,LAKE,LAKE,,Democrat,KEVIN HAMM,1075
+2026-primary,statewide,psc-5,PSC 5,LEWIS AND CLARK,LEWIS AND CLARK,,Democrat,KEVIN HAMM,7728
+2026-primary,statewide,psc-5,PSC 5,MISSOULA,MISSOULA,,Democrat,KEVIN HAMM,4490
+2026-primary,statewide,psc-5,PSC 5,PONDERA,PONDERA,,Democrat,KEVIN HAMM,224
+2026-primary,statewide,psc-5,PSC 5,POWELL,POWELL,,Democrat,KEVIN HAMM,250
+2026-primary,statewide,psc-5,PSC 5,SANDERS,SANDERS,,Democrat,KEVIN HAMM,62
+2026-primary,statewide,psc-5,PSC 5,TETON,TETON,,Democrat,KEVIN HAMM,299
+2026-primary,statewide,psc-5,PSC 5,TOOLE,TOOLE,,Democrat,KEVIN HAMM,112
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,BEAVERHEAD,BEAVERHEAD,,Non-Partisan,AMY EDDY,1087
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,BIG HORN,BIG HORN,,Non-Partisan,AMY EDDY,884
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,BLAINE,BLAINE,,Non-Partisan,AMY EDDY,577
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,BROADWATER,BROADWATER,,Non-Partisan,AMY EDDY,711
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,CARBON,CARBON,,Non-Partisan,AMY EDDY,1691
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,CARTER,CARTER,,Non-Partisan,AMY EDDY,119
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,CASCADE,CASCADE,,Non-Partisan,AMY EDDY,8678
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,CHOUTEAU,CHOUTEAU,,Non-Partisan,AMY EDDY,638
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,CUSTER,CUSTER,,Non-Partisan,AMY EDDY,1001
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,DANIELS,DANIELS,,Non-Partisan,AMY EDDY,88
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,DAWSON,DAWSON,,Non-Partisan,AMY EDDY,1049
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,DEER LODGE,DEER LODGE,,Non-Partisan,AMY EDDY,1550
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,FALLON,FALLON,,Non-Partisan,AMY EDDY,256
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,FERGUS,FERGUS,,Non-Partisan,AMY EDDY,1354
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,FLATHEAD,FLATHEAD,,Non-Partisan,AMY EDDY,12872
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,GALLATIN,GALLATIN,,Non-Partisan,AMY EDDY,16351
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,GARFIELD,GARFIELD,,Non-Partisan,AMY EDDY,88
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,GLACIER,GLACIER,,Non-Partisan,AMY EDDY,1099
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,GOLDEN VALLEY,GOLDEN VALLEY,,Non-Partisan,AMY EDDY,73
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,GRANITE,GRANITE,,Non-Partisan,AMY EDDY,495
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,HILL,HILL,,Non-Partisan,AMY EDDY,1455
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,JEFFERSON,JEFFERSON,,Non-Partisan,AMY EDDY,1844
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,JUDITH BASIN,JUDITH BASIN,,Non-Partisan,AMY EDDY,247
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,LAKE,LAKE,,Non-Partisan,AMY EDDY,3846
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,LEWIS AND CLARK,LEWIS AND CLARK,,Non-Partisan,AMY EDDY,12470
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,LIBERTY,LIBERTY,,Non-Partisan,AMY EDDY,162
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,LINCOLN,LINCOLN,,Non-Partisan,AMY EDDY,2392
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,MADISON,MADISON,,Non-Partisan,AMY EDDY,1442
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,MCCONE,MCCONE,,Non-Partisan,AMY EDDY,151
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,MEAGHER,MEAGHER,,Non-Partisan,AMY EDDY,244
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,MINERAL,MINERAL,,Non-Partisan,AMY EDDY,668
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,MISSOULA,MISSOULA,,Non-Partisan,AMY EDDY,23501
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,MUSSELSHELL,MUSSELSHELL,,Non-Partisan,AMY EDDY,469
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,PARK,PARK,,Non-Partisan,AMY EDDY,2579
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,PETROLEUM,PETROLEUM,,Non-Partisan,AMY EDDY,37
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,PHILLIPS,PHILLIPS,,Non-Partisan,AMY EDDY,431
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,PONDERA,PONDERA,,Non-Partisan,AMY EDDY,670
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,POWDER RIVER,POWDER RIVER,,Non-Partisan,AMY EDDY,152
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,POWELL,POWELL,,Non-Partisan,AMY EDDY,641
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,PRAIRIE,PRAIRIE,,Non-Partisan,AMY EDDY,137
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,RAVALLI,RAVALLI,,Non-Partisan,AMY EDDY,5974
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,RICHLAND,RICHLAND,,Non-Partisan,AMY EDDY,916
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,ROOSEVELT,ROOSEVELT,,Non-Partisan,AMY EDDY,590
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,ROSEBUD,ROSEBUD,,Non-Partisan,AMY EDDY,683
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,SANDERS,SANDERS,,Non-Partisan,AMY EDDY,1524
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,SHERIDAN,SHERIDAN,,Non-Partisan,AMY EDDY,411
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,SILVER BOW,SILVER BOW,,Non-Partisan,AMY EDDY,5322
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,STILLWATER,STILLWATER,,Non-Partisan,AMY EDDY,953
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,SWEET GRASS,SWEET GRASS,,Non-Partisan,AMY EDDY,407
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,TETON,TETON,,Non-Partisan,AMY EDDY,755
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,TOOLE,TOOLE,,Non-Partisan,AMY EDDY,350
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,TREASURE,TREASURE,,Non-Partisan,AMY EDDY,81
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,VALLEY,VALLEY,,Non-Partisan,AMY EDDY,755
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,WHEATLAND,WHEATLAND,,Non-Partisan,AMY EDDY,187
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,WIBAUX,WIBAUX,,Non-Partisan,AMY EDDY,89
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,YELLOWSTONE,YELLOWSTONE,,Non-Partisan,AMY EDDY,16935
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,BEAVERHEAD,BEAVERHEAD,,Non-Partisan,DAN WILSON,1471
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,BIG HORN,BIG HORN,,Non-Partisan,DAN WILSON,1017
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,BLAINE,BLAINE,,Non-Partisan,DAN WILSON,731
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,BROADWATER,BROADWATER,,Non-Partisan,DAN WILSON,1240
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,CARBON,CARBON,,Non-Partisan,DAN WILSON,1967
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,CARTER,CARTER,,Non-Partisan,DAN WILSON,342
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,CASCADE,CASCADE,,Non-Partisan,DAN WILSON,9213
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,CHOUTEAU,CHOUTEAU,,Non-Partisan,DAN WILSON,869
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,CUSTER,CUSTER,,Non-Partisan,DAN WILSON,1675
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,DANIELS,DANIELS,,Non-Partisan,DAN WILSON,323
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,DAWSON,DAWSON,,Non-Partisan,DAN WILSON,1480
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,DEER LODGE,DEER LODGE,,Non-Partisan,DAN WILSON,938
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,FALLON,FALLON,,Non-Partisan,DAN WILSON,482
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,FERGUS,FERGUS,,Non-Partisan,DAN WILSON,2159
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,FLATHEAD,FLATHEAD,,Non-Partisan,DAN WILSON,15901
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,GALLATIN,GALLATIN,,Non-Partisan,DAN WILSON,10288
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,GARFIELD,GARFIELD,,Non-Partisan,DAN WILSON,278
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,GLACIER,GLACIER,,Non-Partisan,DAN WILSON,1040
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,GOLDEN VALLEY,GOLDEN VALLEY,,Non-Partisan,DAN WILSON,163
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,GRANITE,GRANITE,,Non-Partisan,DAN WILSON,600
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,HILL,HILL,,Non-Partisan,DAN WILSON,1449
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,JEFFERSON,JEFFERSON,,Non-Partisan,DAN WILSON,1930
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,JUDITH BASIN,JUDITH BASIN,,Non-Partisan,DAN WILSON,437
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,LAKE,LAKE,,Non-Partisan,DAN WILSON,3892
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,LEWIS AND CLARK,LEWIS AND CLARK,,Non-Partisan,DAN WILSON,8034
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,LIBERTY,LIBERTY,,Non-Partisan,DAN WILSON,305
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,LINCOLN,LINCOLN,,Non-Partisan,DAN WILSON,3386
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,MADISON,MADISON,,Non-Partisan,DAN WILSON,1643
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,MCCONE,MCCONE,,Non-Partisan,DAN WILSON,390
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,MEAGHER,MEAGHER,,Non-Partisan,DAN WILSON,358
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,MINERAL,MINERAL,,Non-Partisan,DAN WILSON,941
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,MISSOULA,MISSOULA,,Non-Partisan,DAN WILSON,9473
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,MUSSELSHELL,MUSSELSHELL,,Non-Partisan,DAN WILSON,1152
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,PARK,PARK,,Non-Partisan,DAN WILSON,2110
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,PETROLEUM,PETROLEUM,,Non-Partisan,DAN WILSON,106
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,PHILLIPS,PHILLIPS,,Non-Partisan,DAN WILSON,919
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,PONDERA,PONDERA,,Non-Partisan,DAN WILSON,1032
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,POWDER RIVER,POWDER RIVER,,Non-Partisan,DAN WILSON,402
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,POWELL,POWELL,,Non-Partisan,DAN WILSON,1004
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,PRAIRIE,PRAIRIE,,Non-Partisan,DAN WILSON,261
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,RAVALLI,RAVALLI,,Non-Partisan,DAN WILSON,8044
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,RICHLAND,RICHLAND,,Non-Partisan,DAN WILSON,1543
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,ROOSEVELT,ROOSEVELT,,Non-Partisan,DAN WILSON,610
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,ROSEBUD,ROSEBUD,,Non-Partisan,DAN WILSON,1007
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,SANDERS,SANDERS,,Non-Partisan,DAN WILSON,2375
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,SHERIDAN,SHERIDAN,,Non-Partisan,DAN WILSON,561
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,SILVER BOW,SILVER BOW,,Non-Partisan,DAN WILSON,3028
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,STILLWATER,STILLWATER,,Non-Partisan,DAN WILSON,1764
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,SWEET GRASS,SWEET GRASS,,Non-Partisan,DAN WILSON,665
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,TETON,TETON,,Non-Partisan,DAN WILSON,1155
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,TOOLE,TOOLE,,Non-Partisan,DAN WILSON,705
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,TREASURE,TREASURE,,Non-Partisan,DAN WILSON,164
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,VALLEY,VALLEY,,Non-Partisan,DAN WILSON,1225
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,WHEATLAND,WHEATLAND,,Non-Partisan,DAN WILSON,345
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,WIBAUX,WIBAUX,,Non-Partisan,DAN WILSON,195
+2026-primary,judicial,supreme-court-4,Supreme Court Justice #4,YELLOWSTONE,YELLOWSTONE,,Non-Partisan,DAN WILSON,17715
+2026-primary,judicial,district-court-judge-district-1-dept-3,"DISTRICT COURT JUDGE DISTRICT 1, DEPT 3",BROADWATER,BROADWATER,,Non-Partisan,DANIEL GUZYNSKI,1678
+2026-primary,judicial,district-court-judge-district-1-dept-3,"DISTRICT COURT JUDGE DISTRICT 1, DEPT 3",LEWIS AND CLARK,LEWIS AND CLARK,,Non-Partisan,DANIEL GUZYNSKI,16717
+2026-primary,judicial,district-court-judge-district-4-dept-5,"DISTRICT COURT JUDGE DISTRICT 4, DEPT 5",MINERAL,MINERAL,,Non-Partisan,SHANE A VANNATTA,1390
+2026-primary,judicial,district-court-judge-district-4-dept-5,"DISTRICT COURT JUDGE DISTRICT 4, DEPT 5",MISSOULA,MISSOULA,,Non-Partisan,SHANE A VANNATTA,28642
+2026-primary,judicial,district-court-judge-district-7-dept-2,"DISTRICT COURT JUDGE DISTRICT 7, DEPT 2",DAWSON,DAWSON,,Non-Partisan,SCOTT W HERRING,1095
+2026-primary,judicial,district-court-judge-district-7-dept-2,"DISTRICT COURT JUDGE DISTRICT 7, DEPT 2",MCCONE,MCCONE,,Non-Partisan,SCOTT W HERRING,305
+2026-primary,judicial,district-court-judge-district-7-dept-2,"DISTRICT COURT JUDGE DISTRICT 7, DEPT 2",PRAIRIE,PRAIRIE,,Non-Partisan,SCOTT W HERRING,195
+2026-primary,judicial,district-court-judge-district-7-dept-2,"DISTRICT COURT JUDGE DISTRICT 7, DEPT 2",RICHLAND,RICHLAND,,Non-Partisan,SCOTT W HERRING,1385
+2026-primary,judicial,district-court-judge-district-7-dept-2,"DISTRICT COURT JUDGE DISTRICT 7, DEPT 2",WIBAUX,WIBAUX,,Non-Partisan,SCOTT W HERRING,140
+2026-primary,judicial,district-court-judge-district-7-dept-2,"DISTRICT COURT JUDGE DISTRICT 7, DEPT 2",DAWSON,DAWSON,,Non-Partisan,BRETT IRIGOIN,1762
+2026-primary,judicial,district-court-judge-district-7-dept-2,"DISTRICT COURT JUDGE DISTRICT 7, DEPT 2",MCCONE,MCCONE,,Non-Partisan,BRETT IRIGOIN,247
+2026-primary,judicial,district-court-judge-district-7-dept-2,"DISTRICT COURT JUDGE DISTRICT 7, DEPT 2",PRAIRIE,PRAIRIE,,Non-Partisan,BRETT IRIGOIN,188
+2026-primary,judicial,district-court-judge-district-7-dept-2,"DISTRICT COURT JUDGE DISTRICT 7, DEPT 2",RICHLAND,RICHLAND,,Non-Partisan,BRETT IRIGOIN,1298
+2026-primary,judicial,district-court-judge-district-7-dept-2,"DISTRICT COURT JUDGE DISTRICT 7, DEPT 2",WIBAUX,WIBAUX,,Non-Partisan,BRETT IRIGOIN,131
+2026-primary,judicial,district-court-judge-district-8-dept-4,"DISTRICT COURT JUDGE DISTRICT 8, DEPT 4",CASCADE,CASCADE,,Non-Partisan,JOHN W PARKER,16570
+2026-primary,judicial,district-court-judge-district-13-dept-4,"DISTRICT COURT JUDGE DISTRICT 13, DEPT 4",YELLOWSTONE,YELLOWSTONE,,Non-Partisan,BRETT LINNEWEBER,30940
+2026-primary,judicial,district-court-judge-district-13-dept-5,"DISTRICT COURT JUDGE DISTRICT 13, DEPT 5",YELLOWSTONE,YELLOWSTONE,,Non-Partisan,ROD SOUZA,31775
+2026-primary,judicial,district-court-judge-district-13-dept-9,"DISTRICT COURT JUDGE DISTRICT 13, DEPT 9",YELLOWSTONE,YELLOWSTONE,,Non-Partisan,SETH CUNNINGHAM,30883
+2026-primary,judicial,district-court-judge-district-13-dept-10,"DISTRICT COURT JUDGE DISTRICT 13, DEPT 10",YELLOWSTONE,YELLOWSTONE,,Non-Partisan,ED ZINK,31128
+2026-primary,judicial,district-court-judge-district-18-dept-2,"DISTRICT COURT JUDGE DISTRICT 18, DEPT 2",GALLATIN,GALLATIN,,Non-Partisan,RIENNE H MCELYEA,23206
+2026-primary,judicial,district-court-judge-district-20-dept-1,"DISTRICT COURT JUDGE DISTRICT 20, DEPT 1",LAKE,LAKE,,Non-Partisan,MOLLY OWEN,7093
+2026-primary,judicial,district-court-judge-district-20-dept-1,"DISTRICT COURT JUDGE DISTRICT 20, DEPT 1",SANDERS,SANDERS,,Non-Partisan,MOLLY OWEN,3537
+2026-primary,judicial,district-court-judge-district-20-dept-2-unexpired,"DISTRICT COURT JUDGE DISTRICT 20, DEPT 2 UNEXPIRED",LAKE,LAKE,,Non-Partisan,JOHN A MERCER,7223
+2026-primary,judicial,district-court-judge-district-20-dept-2-unexpired,"DISTRICT COURT JUDGE DISTRICT 20, DEPT 2 UNEXPIRED",SANDERS,SANDERS,,Non-Partisan,JOHN A MERCER,3557
+2026-primary,judicial,district-court-judge-district-21-dept-2,"DISTRICT COURT JUDGE DISTRICT 21, DEPT 2",RAVALLI,RAVALLI,,Non-Partisan,JENNIFER LINT,12434
+2026-primary,legislative,SD-1,SD-1,FLATHEAD,FLATHEAD,,Republican,VINCENT BACKEN,71
+2026-primary,legislative,SD-1,SD-1,LINCOLN,LINCOLN,,Republican,VINCENT BACKEN,678
+2026-primary,legislative,SD-1,SD-1,FLATHEAD,FLATHEAD,,Republican,NEIL DURAM,101
+2026-primary,legislative,SD-1,SD-1,LINCOLN,LINCOLN,,Republican,NEIL DURAM,1748
+2026-primary,legislative,SD-1,SD-1,FLATHEAD,FLATHEAD,,Republican,STEVE GUNDERSON,369
+2026-primary,legislative,SD-1,SD-1,LINCOLN,LINCOLN,,Republican,STEVE GUNDERSON,2602
+2026-primary,legislative,SD-1,SD-1,FLATHEAD,FLATHEAD,,Democrat,JONATHAN RUSSELL JAMESON,94
+2026-primary,legislative,SD-1,SD-1,LINCOLN,LINCOLN,,Democrat,JONATHAN RUSSELL JAMESON,1182
+2026-primary,legislative,SD-4,SD-4,FLATHEAD,FLATHEAD,,Republican,AMY REGIER,2902
+2026-primary,legislative,SD-4,SD-4,FLATHEAD,FLATHEAD,,Democrat,KYLE WATERMAN,1506
+2026-primary,legislative,SD-6,SD-6,FLATHEAD,FLATHEAD,,Republican,MARK NOLAND,3476
+2026-primary,legislative,SD-6,SD-6,LAKE,LAKE,,Republican,MARK NOLAND,1073
+2026-primary,legislative,SD-6,SD-6,FLATHEAD,FLATHEAD,,Democrat,PATRICK FITZPATRICK,1110
+2026-primary,legislative,SD-6,SD-6,LAKE,LAKE,,Democrat,PATRICK FITZPATRICK,643
+2026-primary,legislative,SD-8,SD-8,FLATHEAD,FLATHEAD,,Republican,CHRISTOPHER PAUL BUCKLES,0
+2026-primary,legislative,SD-8,SD-8,GLACIER,GLACIER,,Republican,CHRISTOPHER PAUL BUCKLES,522
+2026-primary,legislative,SD-8,SD-8,LAKE,LAKE,,Republican,CHRISTOPHER PAUL BUCKLES,555
+2026-primary,legislative,SD-8,SD-8,PONDERA,PONDERA,,Republican,CHRISTOPHER PAUL BUCKLES,12
+2026-primary,legislative,SD-8,SD-8,FLATHEAD,FLATHEAD,,Democrat,JADE-HEATHER M ACKERMAN,0
+2026-primary,legislative,SD-8,SD-8,GLACIER,GLACIER,,Democrat,JADE-HEATHER M ACKERMAN,363
+2026-primary,legislative,SD-8,SD-8,LAKE,LAKE,,Democrat,JADE-HEATHER M ACKERMAN,185
+2026-primary,legislative,SD-8,SD-8,PONDERA,PONDERA,,Democrat,JADE-HEATHER M ACKERMAN,19
+2026-primary,legislative,SD-8,SD-8,FLATHEAD,FLATHEAD,,Democrat,TYSON T RUNNING WOLF,0
+2026-primary,legislative,SD-8,SD-8,GLACIER,GLACIER,,Democrat,TYSON T RUNNING WOLF,1225
+2026-primary,legislative,SD-8,SD-8,LAKE,LAKE,,Democrat,TYSON T RUNNING WOLF,341
+2026-primary,legislative,SD-8,SD-8,PONDERA,PONDERA,,Democrat,TYSON T RUNNING WOLF,36
+2026-primary,legislative,SD-9,SD-9,LEWIS AND CLARK,LEWIS AND CLARK,,Republican,LLEW JONES,401
+2026-primary,legislative,SD-9,SD-9,PONDERA,PONDERA,,Republican,LLEW JONES,1253
+2026-primary,legislative,SD-9,SD-9,TETON,TETON,,Republican,LLEW JONES,955
+2026-primary,legislative,SD-9,SD-9,TOOLE,TOOLE,,Republican,LLEW JONES,677
+2026-primary,legislative,SD-9,SD-9,LEWIS AND CLARK,LEWIS AND CLARK,,Republican,ZACK WIRTH,1234
+2026-primary,legislative,SD-9,SD-9,PONDERA,PONDERA,,Republican,ZACK WIRTH,480
+2026-primary,legislative,SD-9,SD-9,TETON,TETON,,Republican,ZACK WIRTH,896
+2026-primary,legislative,SD-9,SD-9,TOOLE,TOOLE,,Republican,ZACK WIRTH,422
+2026-primary,legislative,SD-9,SD-9,LEWIS AND CLARK,LEWIS AND CLARK,,Democrat,NOY HOLLAND,394
+2026-primary,legislative,SD-9,SD-9,PONDERA,PONDERA,,Democrat,NOY HOLLAND,171
+2026-primary,legislative,SD-9,SD-9,TETON,TETON,,Democrat,NOY HOLLAND,299
+2026-primary,legislative,SD-9,SD-9,TOOLE,TOOLE,,Democrat,NOY HOLLAND,110
+2026-primary,legislative,SD-10,SD-10,CASCADE,CASCADE,,Republican,MAXIMUS DASCOULIAS,902
+2026-primary,legislative,SD-10,SD-10,CASCADE,CASCADE,,Republican,JESSICA DYRDAHL,1166
+2026-primary,legislative,SD-10,SD-10,CASCADE,CASCADE,,Democrat,MARGARET MITCHELL,1801
+2026-primary,legislative,SD-11,SD-11,CASCADE,CASCADE,,Republican,ED BUTTREY,997
+2026-primary,legislative,SD-11,SD-11,CASCADE,CASCADE,,Republican,STEVEN GALLOWAY,1988
+2026-primary,legislative,SD-11,SD-11,CASCADE,CASCADE,,Democrat,VALYNDA HOLLAND,941
+2026-primary,legislative,SD-11,SD-11,CASCADE,CASCADE,,Democrat,MARK WINTERS,630
+2026-primary,legislative,SD-12,SD-12,CASCADE,CASCADE,,Republican,GEORGE NIKOLAKAKOS,1992
+2026-primary,legislative,SD-12,SD-12,CASCADE,CASCADE,,Republican,RANDY PINOCCI,940
+2026-primary,legislative,SD-12,SD-12,CASCADE,CASCADE,,Democrat,MINDY LEACH,1674
+2026-primary,legislative,SD-12,SD-12,CASCADE,CASCADE,,Democrat,JAMES G  WHITAKER,298
+2026-primary,legislative,SD-14,SD-14,BLAINE,BLAINE,,Republican,ERIC ALBUS,269
+2026-primary,legislative,SD-14,SD-14,HILL,HILL,,Republican,ERIC ALBUS,865
+2026-primary,legislative,SD-14,SD-14,LIBERTY,LIBERTY,,Republican,ERIC ALBUS,305
+2026-primary,legislative,SD-14,SD-14,PHILLIPS,PHILLIPS,,Republican,ERIC ALBUS,714
+2026-primary,legislative,SD-14,SD-14,VALLEY,VALLEY,,Republican,ERIC ALBUS,342
+2026-primary,legislative,SD-14,SD-14,BLAINE,BLAINE,,Republican,MARK L WICKS,245
+2026-primary,legislative,SD-14,SD-14,HILL,HILL,,Republican,MARK L WICKS,648
+2026-primary,legislative,SD-14,SD-14,LIBERTY,LIBERTY,,Republican,MARK L WICKS,174
+2026-primary,legislative,SD-14,SD-14,PHILLIPS,PHILLIPS,,Republican,MARK L WICKS,266
+2026-primary,legislative,SD-14,SD-14,VALLEY,VALLEY,,Republican,MARK L WICKS,61
+2026-primary,legislative,SD-14,SD-14,BLAINE,BLAINE,,Democrat,BLAKE BORST,118
+2026-primary,legislative,SD-14,SD-14,HILL,HILL,,Democrat,BLAKE BORST,1161
+2026-primary,legislative,SD-14,SD-14,LIBERTY,LIBERTY,,Democrat,BLAKE BORST,72
+2026-primary,legislative,SD-14,SD-14,PHILLIPS,PHILLIPS,,Democrat,BLAKE BORST,68
+2026-primary,legislative,SD-14,SD-14,VALLEY,VALLEY,,Democrat,BLAKE BORST,23
+2026-primary,legislative,SD-18,SD-18,BIG HORN,BIG HORN,,Republican,GREG KMETZ,47
+2026-primary,legislative,SD-18,SD-18,CUSTER,CUSTER,,Republican,GREG KMETZ,1498
+2026-primary,legislative,SD-18,SD-18,GARFIELD,GARFIELD,,Republican,GREG KMETZ,274
+2026-primary,legislative,SD-18,SD-18,ROSEBUD,ROSEBUD,,Republican,GREG KMETZ,604
+2026-primary,legislative,SD-18,SD-18,TREASURE,TREASURE,,Republican,GREG KMETZ,128
+2026-primary,legislative,SD-18,SD-18,YELLOWSTONE,YELLOWSTONE,,Republican,GREG KMETZ,421
+2026-primary,legislative,SD-18,SD-18,BIG HORN,BIG HORN,,Republican,DOUG MARTENS,74
+2026-primary,legislative,SD-18,SD-18,CUSTER,CUSTER,,Republican,DOUG MARTENS,459
+2026-primary,legislative,SD-18,SD-18,GARFIELD,GARFIELD,,Republican,DOUG MARTENS,95
+2026-primary,legislative,SD-18,SD-18,ROSEBUD,ROSEBUD,,Republican,DOUG MARTENS,797
+2026-primary,legislative,SD-18,SD-18,TREASURE,TREASURE,,Republican,DOUG MARTENS,151
+2026-primary,legislative,SD-18,SD-18,YELLOWSTONE,YELLOWSTONE,,Republican,DOUG MARTENS,242
+2026-primary,legislative,SD-18,SD-18,BIG HORN,BIG HORN,,Democrat,STAN TAYLOR,21
+2026-primary,legislative,SD-18,SD-18,CUSTER,CUSTER,,Democrat,STAN TAYLOR,569
+2026-primary,legislative,SD-18,SD-18,GARFIELD,GARFIELD,,Democrat,STAN TAYLOR,18
+2026-primary,legislative,SD-18,SD-18,ROSEBUD,ROSEBUD,,Democrat,STAN TAYLOR,213
+2026-primary,legislative,SD-18,SD-18,TREASURE,TREASURE,,Democrat,STAN TAYLOR,14
+2026-primary,legislative,SD-18,SD-18,YELLOWSTONE,YELLOWSTONE,,Democrat,STAN TAYLOR,121
+2026-primary,legislative,SD-19,SD-19,FERGUS,FERGUS,,Republican,CHRIS RINDAL,1767
+2026-primary,legislative,SD-19,SD-19,GOLDEN VALLEY,GOLDEN VALLEY,,Republican,CHRIS RINDAL,176
+2026-primary,legislative,SD-19,SD-19,MUSSELSHELL,MUSSELSHELL,,Republican,CHRIS RINDAL,770
+2026-primary,legislative,SD-19,SD-19,PETROLEUM,PETROLEUM,,Republican,CHRIS RINDAL,69
+2026-primary,legislative,SD-19,SD-19,YELLOWSTONE,YELLOWSTONE,,Republican,CHRIS RINDAL,450
+2026-primary,legislative,SD-19,SD-19,FERGUS,FERGUS,,Republican,BARRY USHER,1087
+2026-primary,legislative,SD-19,SD-19,GOLDEN VALLEY,GOLDEN VALLEY,,Republican,BARRY USHER,76
+2026-primary,legislative,SD-19,SD-19,MUSSELSHELL,MUSSELSHELL,,Republican,BARRY USHER,880
+2026-primary,legislative,SD-19,SD-19,PETROLEUM,PETROLEUM,,Republican,BARRY USHER,75
+2026-primary,legislative,SD-19,SD-19,YELLOWSTONE,YELLOWSTONE,,Republican,BARRY USHER,642
+2026-primary,legislative,SD-19,SD-19,FERGUS,FERGUS,,Democrat,DEANNA J DAIGREPONT,575
+2026-primary,legislative,SD-19,SD-19,GOLDEN VALLEY,GOLDEN VALLEY,,Democrat,DEANNA J DAIGREPONT,25
+2026-primary,legislative,SD-19,SD-19,MUSSELSHELL,MUSSELSHELL,,Democrat,DEANNA J DAIGREPONT,126
+2026-primary,legislative,SD-19,SD-19,PETROLEUM,PETROLEUM,,Democrat,DEANNA J DAIGREPONT,11
+2026-primary,legislative,SD-19,SD-19,YELLOWSTONE,YELLOWSTONE,,Democrat,DEANNA J DAIGREPONT,237
+2026-primary,legislative,SD-22,SD-22,YELLOWSTONE,YELLOWSTONE,,Republican,DANIEL ZOLNIKOV,2587
+2026-primary,legislative,SD-23,SD-23,YELLOWSTONE,YELLOWSTONE,,Republican,JOANNA OBLANDER,1777
+2026-primary,legislative,SD-23,SD-23,YELLOWSTONE,YELLOWSTONE,,Democrat,EMMA KERR-CARPENTER,2117
+2026-primary,legislative,SD-25,SD-25,YELLOWSTONE,YELLOWSTONE,,Republican,TOM BICK,545
+2026-primary,legislative,SD-25,SD-25,YELLOWSTONE,YELLOWSTONE,,Republican,DENNIS LENZ,2576
+2026-primary,legislative,SD-25,SD-25,YELLOWSTONE,YELLOWSTONE,,Democrat,JULIE HIPPLER,1774
+2026-primary,legislative,SD-28,SD-28,CARBON,CARBON,,Republican,FORREST J MANDEVILLE,2389
+2026-primary,legislative,SD-28,SD-28,STILLWATER,STILLWATER,,Republican,FORREST J MANDEVILLE,2257
+2026-primary,legislative,SD-28,SD-28,SWEET GRASS,SWEET GRASS,,Republican,FORREST J MANDEVILLE,441
+2026-primary,legislative,SD-28,SD-28,CARBON,CARBON,,Democrat,KELLY HALE,840
+2026-primary,legislative,SD-28,SD-28,STILLWATER,STILLWATER,,Democrat,KELLY HALE,352
+2026-primary,legislative,SD-28,SD-28,SWEET GRASS,SWEET GRASS,,Democrat,KELLY HALE,77
+2026-primary,legislative,SD-29,SD-29,GALLATIN,GALLATIN,,Republican,JASON GUNDERSON,345
+2026-primary,legislative,SD-29,SD-29,PARK,PARK,,Republican,JASON GUNDERSON,2072
+2026-primary,legislative,SD-29,SD-29,GALLATIN,GALLATIN,,Democrat,SCOTT ROSENZWEIG,921
+2026-primary,legislative,SD-29,SD-29,PARK,PARK,,Democrat,SCOTT ROSENZWEIG,2282
+2026-primary,legislative,SD-31,SD-31,GALLATIN,GALLATIN,,Republican,RICHARD AUNGIER,898
+2026-primary,legislative,SD-31,SD-31,GALLATIN,GALLATIN,,Democrat,KATHLEEN WILLIAMS,1965
+2026-primary,legislative,SD-32,SD-32,GALLATIN,GALLATIN,,Republican,NEAL GANSER,1443
+2026-primary,legislative,SD-32,SD-32,GALLATIN,GALLATIN,,Democrat,BECKY EDWARDS,1366
+2026-primary,legislative,SD-32,SD-32,GALLATIN,GALLATIN,,Democrat,KELLY KORTUM,1445
+2026-primary,legislative,SD-34,SD-34,GALLATIN,GALLATIN,,Republican,CALEB HINKLE,2554
+2026-primary,legislative,SD-34,SD-34,GALLATIN,GALLATIN,,Republican,SHELLEY VANCE,905
+2026-primary,legislative,SD-34,SD-34,GALLATIN,GALLATIN,,Democrat,CARL ANDERSON,1332
+2026-primary,legislative,SD-41,SD-41,LEWIS AND CLARK,LEWIS AND CLARK,,Democrat,ERIN FARRIS-OLSEN,2597
+2026-primary,legislative,SD-41,SD-41,LEWIS AND CLARK,LEWIS AND CLARK,,Democrat,DANA TOOLE,1127
+2026-primary,legislative,SD-41,SD-41,LEWIS AND CLARK,LEWIS AND CLARK,,Libertarian,DRU KOESTER,87
+2026-primary,legislative,SD-42,SD-42,LEWIS AND CLARK,LEWIS AND CLARK,,Republican,NICHOLAS LANCETTE,897
+2026-primary,legislative,SD-42,SD-42,LEWIS AND CLARK,LEWIS AND CLARK,,Republican,STEPHEN LAPRAIM,1481
+2026-primary,legislative,SD-42,SD-42,LEWIS AND CLARK,LEWIS AND CLARK,,Republican,MIKE TALIA,1301
+2026-primary,legislative,SD-42,SD-42,LEWIS AND CLARK,LEWIS AND CLARK,,Democrat,MARY ANN DUNWELL,3032
+2026-primary,legislative,SD-43,SD-43,RAVALLI,RAVALLI,,Republican,DAVID BEDEY,3176
+2026-primary,legislative,SD-43,SD-43,RAVALLI,RAVALLI,,Republican,KATHY LOVE,3115
+2026-primary,legislative,SD-43,SD-43,RAVALLI,RAVALLI,,Democrat,STEPHEN LEUCHTMAN,1506
+2026-primary,legislative,SD-48,SD-48,MISSOULA,MISSOULA,,Democrat,ANDREA OLSEN,4393
+2026-primary,legislative,SD-49,SD-49,MISSOULA,MISSOULA,,Republican,BRAD TSCHIDA,1583
+2026-primary,legislative,SD-49,SD-49,MISSOULA,MISSOULA,,Democrat,WILLIS CURDY,3443
+2026-primary,legislative,SD-50,SD-50,MISSOULA,MISSOULA,,Democrat,SHANE A MORIGEAU,3814
+2026-primary,legislative,HD-1,HD-1,LINCOLN,LINCOLN,,Republican,MICHELLE BIANCO,2397
+2026-primary,legislative,HD-1,HD-1,LINCOLN,LINCOLN,,Democrat,DAKOTA V ADAMS,501
+2026-primary,legislative,HD-1,HD-1,LINCOLN,LINCOLN,,Democrat,ROBERTA MCCANSE,304
+2026-primary,legislative,HD-2,HD-2,FLATHEAD,FLATHEAD,,Republican,TOM MILLETT,510
+2026-primary,legislative,HD-2,HD-2,LINCOLN,LINCOLN,,Republican,TOM MILLETT,1712
+2026-primary,legislative,HD-2,HD-2,FLATHEAD,FLATHEAD,,Democrat,JANE MAAHS,94
+2026-primary,legislative,HD-2,HD-2,LINCOLN,LINCOLN,,Democrat,JANE MAAHS,483
+2026-primary,legislative,HD-3,HD-3,FLATHEAD,FLATHEAD,,Republican,CATHY MITCHELL,710
+2026-primary,legislative,HD-3,HD-3,FLATHEAD,FLATHEAD,,Republican,DEREK PEACHEY,836
+2026-primary,legislative,HD-3,HD-3,FLATHEAD,FLATHEAD,,Democrat,DEBO POWERS,1548
+2026-primary,legislative,HD-4,HD-4,FLATHEAD,FLATHEAD,,Republican,LYN BENNETT,309
+2026-primary,legislative,HD-4,HD-4,FLATHEAD,FLATHEAD,,Republican,SHAUN PANDINA,887
+2026-primary,legislative,HD-4,HD-4,FLATHEAD,FLATHEAD,,Republican,NATHAN PURDY,173
+2026-primary,legislative,HD-4,HD-4,FLATHEAD,FLATHEAD,,Democrat,PAULA KOCH,1097
+2026-primary,legislative,HD-5,HD-5,FLATHEAD,FLATHEAD,,Republican,BRAXTON MITCHELL,1952
+2026-primary,legislative,HD-5,HD-5,FLATHEAD,FLATHEAD,,Democrat,LUCA WELLE,654
+2026-primary,legislative,HD-6,HD-6,FLATHEAD,FLATHEAD,,Republican,ARTHUR DUNN,771
+2026-primary,legislative,HD-6,HD-6,FLATHEAD,FLATHEAD,,Republican,JIM RILEY,1576
+2026-primary,legislative,HD-6,HD-6,FLATHEAD,FLATHEAD,,Democrat,DARREN FIX,934
+2026-primary,legislative,HD-7,HD-7,FLATHEAD,FLATHEAD,,Republican,LUKE MAXWELL,464
+2026-primary,legislative,HD-7,HD-7,FLATHEAD,FLATHEAD,,Republican,COURTENAY SPRUNGER,826
+2026-primary,legislative,HD-7,HD-7,FLATHEAD,FLATHEAD,,Democrat,MADISON EVANS,795
+2026-primary,legislative,HD-8,HD-8,FLATHEAD,FLATHEAD,,Republican,LUKAS SCHUBERT,1879
+2026-primary,legislative,HD-8,HD-8,FLATHEAD,FLATHEAD,,Democrat,CALVIN LIME,664
+2026-primary,legislative,HD-9,HD-9,FLATHEAD,FLATHEAD,,Republican,STEVEN C KELLY,1938
+2026-primary,legislative,HD-9,HD-9,FLATHEAD,FLATHEAD,,Democrat,KATE MCLAUGHLIN,732
+2026-primary,legislative,HD-10,HD-10,FLATHEAD,FLATHEAD,,Republican,TERRY FALK,1734
+2026-primary,legislative,HD-10,HD-10,FLATHEAD,FLATHEAD,,Democrat,CATHERINE C ALLEN,552
+2026-primary,legislative,HD-11,HD-11,FLATHEAD,FLATHEAD,,Republican,ED BYRNE,2406
+2026-primary,legislative,HD-11,HD-11,FLATHEAD,FLATHEAD,,Democrat,MAEVE KINTZLER,680
+2026-primary,legislative,HD-12,HD-12,FLATHEAD,FLATHEAD,,Republican,TRACY A SHARP,1066
+2026-primary,legislative,HD-12,HD-12,LAKE,LAKE,,Republican,TRACY A SHARP,1064
+2026-primary,legislative,HD-12,HD-12,FLATHEAD,FLATHEAD,,Democrat,CINDY L BRUCKNER,427
+2026-primary,legislative,HD-12,HD-12,LAKE,LAKE,,Democrat,CINDY L BRUCKNER,639
+2026-primary,legislative,HD-13,HD-13,LAKE,LAKE,,Republican,LINDA REKSTEN,882
+2026-primary,legislative,HD-13,HD-13,LAKE,LAKE,,Republican,FINLEY WARDEN,1611
+2026-primary,legislative,HD-13,HD-13,LAKE,LAKE,,Democrat,DALTON BRADFORD,910
+2026-primary,legislative,HD-14,HD-14,SANDERS,SANDERS,,Republican,PAUL FIELDER,2407
+2026-primary,legislative,HD-14,HD-14,SANDERS,SANDERS,,Democrat,COLLEEN HINDS,809
+2026-primary,legislative,HD-15,HD-15,FLATHEAD,FLATHEAD,,Republican,RALPH FOSTER,0
+2026-primary,legislative,HD-15,HD-15,GLACIER,GLACIER,,Republican,RALPH FOSTER,13
+2026-primary,legislative,HD-15,HD-15,LAKE,LAKE,,Republican,RALPH FOSTER,579
+2026-primary,legislative,HD-15,HD-15,PONDERA,PONDERA,,Republican,RALPH FOSTER,12
+2026-primary,legislative,HD-15,HD-15,FLATHEAD,FLATHEAD,,Democrat,THEDIS B CROWE,0
+2026-primary,legislative,HD-15,HD-15,GLACIER,GLACIER,,Democrat,THEDIS B CROWE,209
+2026-primary,legislative,HD-15,HD-15,LAKE,LAKE,,Democrat,THEDIS B CROWE,324
+2026-primary,legislative,HD-15,HD-15,PONDERA,PONDERA,,Democrat,THEDIS B CROWE,35
+2026-primary,legislative,HD-15,HD-15,FLATHEAD,FLATHEAD,,Democrat,ADRIEN OWEN WAGNER,0
+2026-primary,legislative,HD-15,HD-15,GLACIER,GLACIER,,Democrat,ADRIEN OWEN WAGNER,135
+2026-primary,legislative,HD-15,HD-15,LAKE,LAKE,,Democrat,ADRIEN OWEN WAGNER,183
+2026-primary,legislative,HD-15,HD-15,PONDERA,PONDERA,,Democrat,ADRIEN OWEN WAGNER,21
+2026-primary,legislative,HD-16,HD-16,GLACIER,GLACIER,,Democrat,LONA R RUNNING WOLF,1112
+2026-primary,legislative,HD-17,HD-17,LEWIS AND CLARK,LEWIS AND CLARK,,Republican,JUSTIN W CLEVELAND,865
+2026-primary,legislative,HD-17,HD-17,TETON,TETON,,Republican,JUSTIN W CLEVELAND,922
+2026-primary,legislative,HD-17,HD-17,LEWIS AND CLARK,LEWIS AND CLARK,,Republican,MICHAEL J FASBENDER,396
+2026-primary,legislative,HD-17,HD-17,TETON,TETON,,Republican,MICHAEL J FASBENDER,186
+2026-primary,legislative,HD-17,HD-17,LEWIS AND CLARK,LEWIS AND CLARK,,Republican,SUSAN GEISE,362
+2026-primary,legislative,HD-17,HD-17,TETON,TETON,,Republican,SUSAN GEISE,373
+2026-primary,legislative,HD-17,HD-17,LEWIS AND CLARK,LEWIS AND CLARK,,Democrat,CHRIS BECHTOLD,398
+2026-primary,legislative,HD-17,HD-17,TETON,TETON,,Democrat,CHRIS BECHTOLD,233
+2026-primary,legislative,HD-18,HD-18,PONDERA,PONDERA,,Republican,"BRUCE ""BUTCH"" GILLESPIE",1472
+2026-primary,legislative,HD-18,HD-18,TETON,TETON,,Republican,"BRUCE ""BUTCH"" GILLESPIE",324
+2026-primary,legislative,HD-18,HD-18,TOOLE,TOOLE,,Republican,"BRUCE ""BUTCH"" GILLESPIE",973
+2026-primary,legislative,HD-19,HD-19,CASCADE,CASCADE,,Republican,DERREN AUGER,248
+2026-primary,legislative,HD-19,HD-19,CASCADE,CASCADE,,Republican,HANNAH TREBAS,455
+2026-primary,legislative,HD-19,HD-19,CASCADE,CASCADE,,Democrat,JANE WEBER,743
+2026-primary,legislative,HD-20,HD-20,CASCADE,CASCADE,,Republican,MELISSA NIKOLAKAKOS,842
+2026-primary,legislative,HD-20,HD-20,CASCADE,CASCADE,,Republican,TONY ROSALES,609
+2026-primary,legislative,HD-20,HD-20,CASCADE,CASCADE,,Democrat,STEVE KELLER,1071
+2026-primary,legislative,HD-21,HD-21,CASCADE,CASCADE,,Republican,TREVOR P FUNSETH,1155
+2026-primary,legislative,HD-21,HD-21,CASCADE,CASCADE,,Republican,ERIC PETERSON,780
+2026-primary,legislative,HD-21,HD-21,CASCADE,CASCADE,,Democrat,LELA GRAHAM,917
+2026-primary,legislative,HD-22,HD-22,CASCADE,CASCADE,,Republican,KEVIN LEATHERBARROW,297
+2026-primary,legislative,HD-22,HD-22,CASCADE,CASCADE,,Republican,JASON LORANG,640
+2026-primary,legislative,HD-22,HD-22,CASCADE,CASCADE,,Democrat,NEAL MILLER,587
+2026-primary,legislative,HD-22,HD-22,CASCADE,CASCADE,,Libertarian,DAVE VON ESCHEN,20
+2026-primary,legislative,HD-23,HD-23,CASCADE,CASCADE,,Republican,BRETT MILLS,465
+2026-primary,legislative,HD-23,HD-23,CASCADE,CASCADE,,Republican,ERIC TILLEMAN,841
+2026-primary,legislative,HD-23,HD-23,CASCADE,CASCADE,,Democrat,REBECCA BOGDEN-RICHARDS,932
+2026-primary,legislative,HD-24,HD-24,CASCADE,CASCADE,,Republican,STEVE FITZPATRICK,1443
+2026-primary,legislative,HD-24,HD-24,CASCADE,CASCADE,,Democrat,PAM CARROLL,919
+2026-primary,legislative,HD-25,HD-25,CASCADE,CASCADE,,Republican,STEVE GIST,1762
+2026-primary,legislative,HD-25,HD-25,CASCADE,CASCADE,,Democrat,JERRY FERDERER,649
+2026-primary,legislative,HD-26,HD-26,CASCADE,CASCADE,,Republican,RUSSEL MINER,1311
+2026-primary,legislative,HD-26,HD-26,CHOUTEAU,CHOUTEAU,,Republican,RUSSEL MINER,1112
+2026-primary,legislative,HD-26,HD-26,CASCADE,CASCADE,,Democrat,PAUL JEFFERSON,495
+2026-primary,legislative,HD-26,HD-26,CHOUTEAU,CHOUTEAU,,Democrat,PAUL JEFFERSON,259
+2026-primary,legislative,HD-27,HD-27,HILL,HILL,,Democrat,PAUL TUSS,1035
+2026-primary,legislative,HD-27,HD-27,HILL,HILL,,Libertarian,JORDAN OPHUS,24
+2026-primary,legislative,HD-28,HD-28,BLAINE,BLAINE,,Republican,CHISHOLM B CHRISTENSEN,324
+2026-primary,legislative,HD-28,HD-28,HILL,HILL,,Republican,CHISHOLM B CHRISTENSEN,287
+2026-primary,legislative,HD-28,HD-28,LIBERTY,LIBERTY,,Republican,CHISHOLM B CHRISTENSEN,298
+2026-primary,legislative,HD-28,HD-28,PHILLIPS,PHILLIPS,,Republican,CHISHOLM B CHRISTENSEN,805
+2026-primary,legislative,HD-28,HD-28,VALLEY,VALLEY,,Republican,CHISHOLM B CHRISTENSEN,315
+2026-primary,legislative,HD-28,HD-28,BLAINE,BLAINE,,Republican,JOHN SOUTH,188
+2026-primary,legislative,HD-28,HD-28,HILL,HILL,,Republican,JOHN SOUTH,219
+2026-primary,legislative,HD-28,HD-28,LIBERTY,LIBERTY,,Republican,JOHN SOUTH,128
+2026-primary,legislative,HD-28,HD-28,PHILLIPS,PHILLIPS,,Republican,JOHN SOUTH,159
+2026-primary,legislative,HD-28,HD-28,VALLEY,VALLEY,,Republican,JOHN SOUTH,84
+2026-primary,legislative,HD-29,HD-29,DANIELS,DANIELS,,Republican,LINDA HARMON,233
+2026-primary,legislative,HD-29,HD-29,ROOSEVELT,ROOSEVELT,,Republican,LINDA HARMON,116
+2026-primary,legislative,HD-29,HD-29,SHERIDAN,SHERIDAN,,Republican,LINDA HARMON,324
+2026-primary,legislative,HD-29,HD-29,VALLEY,VALLEY,,Republican,LINDA HARMON,408
+2026-primary,legislative,HD-29,HD-29,DANIELS,DANIELS,,Republican,VALERIE MOORE,207
+2026-primary,legislative,HD-29,HD-29,ROOSEVELT,ROOSEVELT,,Republican,VALERIE MOORE,75
+2026-primary,legislative,HD-29,HD-29,SHERIDAN,SHERIDAN,,Republican,VALERIE MOORE,841
+2026-primary,legislative,HD-29,HD-29,VALLEY,VALLEY,,Republican,VALERIE MOORE,622
+2026-primary,legislative,HD-29,HD-29,DANIELS,DANIELS,,Democrat,TESS FAHLGREN,15
+2026-primary,legislative,HD-29,HD-29,ROOSEVELT,ROOSEVELT,,Democrat,TESS FAHLGREN,12
+2026-primary,legislative,HD-29,HD-29,SHERIDAN,SHERIDAN,,Democrat,TESS FAHLGREN,23
+2026-primary,legislative,HD-29,HD-29,VALLEY,VALLEY,,Democrat,TESS FAHLGREN,147
+2026-primary,legislative,HD-29,HD-29,DANIELS,DANIELS,,Democrat,RACHEL SUNDHEIM,17
+2026-primary,legislative,HD-29,HD-29,ROOSEVELT,ROOSEVELT,,Democrat,RACHEL SUNDHEIM,47
+2026-primary,legislative,HD-29,HD-29,SHERIDAN,SHERIDAN,,Democrat,RACHEL SUNDHEIM,56
+2026-primary,legislative,HD-29,HD-29,VALLEY,VALLEY,,Democrat,RACHEL SUNDHEIM,54
+2026-primary,legislative,HD-30,HD-30,RICHLAND,RICHLAND,,Republican,MORGAN THIEL,1822
+2026-primary,legislative,HD-30,HD-30,ROOSEVELT,ROOSEVELT,,Republican,MORGAN THIEL,139
+2026-primary,legislative,HD-30,HD-30,RICHLAND,RICHLAND,,Democrat,JASON BOESHORE,175
+2026-primary,legislative,HD-30,HD-30,ROOSEVELT,ROOSEVELT,,Democrat,JASON BOESHORE,40
+2026-primary,legislative,HD-31,HD-31,BLAINE,BLAINE,,Democrat,LANCE ELLIOT FOURSTAR,29
+2026-primary,legislative,HD-31,HD-31,PHILLIPS,PHILLIPS,,Democrat,LANCE ELLIOT FOURSTAR,5
+2026-primary,legislative,HD-31,HD-31,ROOSEVELT,ROOSEVELT,,Democrat,LANCE ELLIOT FOURSTAR,202
+2026-primary,legislative,HD-31,HD-31,VALLEY,VALLEY,,Democrat,LANCE ELLIOT FOURSTAR,33
+2026-primary,legislative,HD-31,HD-31,BLAINE,BLAINE,,Democrat,NATALIE ONEAL,5
+2026-primary,legislative,HD-31,HD-31,PHILLIPS,PHILLIPS,,Democrat,NATALIE ONEAL,9
+2026-primary,legislative,HD-31,HD-31,ROOSEVELT,ROOSEVELT,,Democrat,NATALIE ONEAL,302
+2026-primary,legislative,HD-31,HD-31,VALLEY,VALLEY,,Democrat,NATALIE ONEAL,86
+2026-primary,legislative,HD-32,HD-32,BLAINE,BLAINE,,Democrat,MIKE FOX,378
+2026-primary,legislative,HD-32,HD-32,CHOUTEAU,CHOUTEAU,,Democrat,MIKE FOX,31
+2026-primary,legislative,HD-32,HD-32,HILL,HILL,,Democrat,MIKE FOX,165
+2026-primary,legislative,HD-32,HD-32,PHILLIPS,PHILLIPS,,Democrat,MIKE FOX,21
+2026-primary,legislative,HD-32,HD-32,VALLEY,VALLEY,,Democrat,MIKE FOX,13
+2026-primary,legislative,HD-33,HD-33,DAWSON,DAWSON,,Republican,RIC HOLDEN,1164
+2026-primary,legislative,HD-33,HD-33,RICHLAND,RICHLAND,,Republican,RIC HOLDEN,130
+2026-primary,legislative,HD-33,HD-33,DAWSON,DAWSON,,Republican,BRANDON LER,1342
+2026-primary,legislative,HD-33,HD-33,RICHLAND,RICHLAND,,Republican,BRANDON LER,336
+2026-primary,legislative,HD-33,HD-33,DAWSON,DAWSON,,Democrat,TRISTAN VEVERKA,290
+2026-primary,legislative,HD-33,HD-33,RICHLAND,RICHLAND,,Democrat,TRISTAN VEVERKA,40
+2026-primary,legislative,HD-34,HD-34,CARTER,CARTER,,Republican,JASON ELLSWORTH,59
+2026-primary,legislative,HD-34,HD-34,CUSTER,CUSTER,,Republican,JASON ELLSWORTH,53
+2026-primary,legislative,HD-34,HD-34,FALLON,FALLON,,Republican,JASON ELLSWORTH,95
+2026-primary,legislative,HD-34,HD-34,MCCONE,MCCONE,,Republican,JASON ELLSWORTH,68
+2026-primary,legislative,HD-34,HD-34,POWDER RIVER,POWDER RIVER,,Republican,JASON ELLSWORTH,109
+2026-primary,legislative,HD-34,HD-34,PRAIRIE,PRAIRIE,,Republican,JASON ELLSWORTH,50
+2026-primary,legislative,HD-34,HD-34,WIBAUX,WIBAUX,,Republican,JASON ELLSWORTH,55
+2026-primary,legislative,HD-34,HD-34,CARTER,CARTER,,Republican,JERRY SCHILLINGER,463
+2026-primary,legislative,HD-34,HD-34,CUSTER,CUSTER,,Republican,JERRY SCHILLINGER,233
+2026-primary,legislative,HD-34,HD-34,FALLON,FALLON,,Republican,JERRY SCHILLINGER,707
+2026-primary,legislative,HD-34,HD-34,MCCONE,MCCONE,,Republican,JERRY SCHILLINGER,520
+2026-primary,legislative,HD-34,HD-34,POWDER RIVER,POWDER RIVER,,Republican,JERRY SCHILLINGER,462
+2026-primary,legislative,HD-34,HD-34,PRAIRIE,PRAIRIE,,Republican,JERRY SCHILLINGER,350
+2026-primary,legislative,HD-34,HD-34,WIBAUX,WIBAUX,,Republican,JERRY SCHILLINGER,222
+2026-primary,legislative,HD-34,HD-34,CARTER,CARTER,,Democrat,JASMINE ERICKSON,13
+2026-primary,legislative,HD-34,HD-34,CUSTER,CUSTER,,Democrat,JASMINE ERICKSON,23
+2026-primary,legislative,HD-34,HD-34,FALLON,FALLON,,Democrat,JASMINE ERICKSON,44
+2026-primary,legislative,HD-34,HD-34,MCCONE,MCCONE,,Democrat,JASMINE ERICKSON,33
+2026-primary,legislative,HD-34,HD-34,POWDER RIVER,POWDER RIVER,,Democrat,JASMINE ERICKSON,24
+2026-primary,legislative,HD-34,HD-34,PRAIRIE,PRAIRIE,,Democrat,JASMINE ERICKSON,37
+2026-primary,legislative,HD-34,HD-34,WIBAUX,WIBAUX,,Democrat,JASMINE ERICKSON,17
+2026-primary,legislative,HD-35,HD-35,BIG HORN,BIG HORN,,Republican,GARY PARRY,105
+2026-primary,legislative,HD-35,HD-35,GARFIELD,GARFIELD,,Republican,GARY PARRY,300
+2026-primary,legislative,HD-35,HD-35,ROSEBUD,ROSEBUD,,Republican,GARY PARRY,1214
+2026-primary,legislative,HD-35,HD-35,TREASURE,TREASURE,,Republican,GARY PARRY,245
+2026-primary,legislative,HD-35,HD-35,YELLOWSTONE,YELLOWSTONE,,Republican,GARY PARRY,593
+2026-primary,legislative,HD-35,HD-35,BIG HORN,BIG HORN,,Democrat,NATALIE PARKER,21
+2026-primary,legislative,HD-35,HD-35,GARFIELD,GARFIELD,,Democrat,NATALIE PARKER,19
+2026-primary,legislative,HD-35,HD-35,ROSEBUD,ROSEBUD,,Democrat,NATALIE PARKER,216
+2026-primary,legislative,HD-35,HD-35,TREASURE,TREASURE,,Democrat,NATALIE PARKER,13
+2026-primary,legislative,HD-35,HD-35,YELLOWSTONE,YELLOWSTONE,,Democrat,NATALIE PARKER,122
+2026-primary,legislative,HD-36,HD-36,CUSTER,CUSTER,,Republican,LOREN HINEBAUCH,359
+2026-primary,legislative,HD-36,HD-36,CUSTER,CUSTER,,Republican,TY LINGER,1602
+2026-primary,legislative,HD-36,HD-36,CUSTER,CUSTER,,Democrat,BENJAMIN KEYES,542
+2026-primary,legislative,HD-37,HD-37,FERGUS,FERGUS,,Republican,SHANE KLAKKEN,2559
+2026-primary,legislative,HD-37,HD-37,PETROLEUM,PETROLEUM,,Republican,SHANE KLAKKEN,140
+2026-primary,legislative,HD-37,HD-37,FERGUS,FERGUS,,Democrat,TRACEY MILLER KARCHER,588
+2026-primary,legislative,HD-37,HD-37,PETROLEUM,PETROLEUM,,Democrat,TRACEY MILLER KARCHER,11
+2026-primary,legislative,HD-38,HD-38,GOLDEN VALLEY,GOLDEN VALLEY,,Republican,GREG OBLANDER,198
+2026-primary,legislative,HD-38,HD-38,MUSSELSHELL,MUSSELSHELL,,Republican,GREG OBLANDER,1461
+2026-primary,legislative,HD-38,HD-38,YELLOWSTONE,YELLOWSTONE,,Republican,GREG OBLANDER,1017
+2026-primary,legislative,HD-39,HD-39,YELLOWSTONE,YELLOWSTONE,,Republican,KERRI SEEKINS CROWE,1195
+2026-primary,legislative,HD-39,HD-39,YELLOWSTONE,YELLOWSTONE,,Democrat,MELISSA SMITH,674
+2026-primary,legislative,HD-40,HD-40,YELLOWSTONE,YELLOWSTONE,,Republican,GUNNER CESNIK,485
+2026-primary,legislative,HD-40,HD-40,YELLOWSTONE,YELLOWSTONE,,Republican,MIKE VINTON,1021
+2026-primary,legislative,HD-40,HD-40,YELLOWSTONE,YELLOWSTONE,,Democrat,GABRIEL  BRADSHAW,494
+2026-primary,legislative,HD-41,HD-41,BIG HORN,BIG HORN,,Democrat,JADE SOOKTIS,402
+2026-primary,legislative,HD-41,HD-41,ROSEBUD,ROSEBUD,,Democrat,JADE SOOKTIS,146
+2026-primary,legislative,HD-42,HD-42,BIG HORN,BIG HORN,,Republican,JEREMIAH JABS,227
+2026-primary,legislative,HD-42,HD-42,YELLOWSTONE,YELLOWSTONE,,Republican,JEREMIAH JABS,400
+2026-primary,legislative,HD-42,HD-42,BIG HORN,BIG HORN,,Democrat,SIDNEY CHIP FITZPATRICK,504
+2026-primary,legislative,HD-42,HD-42,YELLOWSTONE,YELLOWSTONE,,Democrat,SIDNEY CHIP FITZPATRICK,225
+2026-primary,legislative,HD-43,HD-43,YELLOWSTONE,YELLOWSTONE,,Republican,LARRY BREWSTER,1138
+2026-primary,legislative,HD-43,HD-43,YELLOWSTONE,YELLOWSTONE,,Democrat,RUDOLF HADEN,738
+2026-primary,legislative,HD-44,HD-44,YELLOWSTONE,YELLOWSTONE,,Republican,KATIE ZOLNIKOV,1434
+2026-primary,legislative,HD-44,HD-44,YELLOWSTONE,YELLOWSTONE,,Democrat,MIKE EATON,705
+2026-primary,legislative,HD-45,HD-45,YELLOWSTONE,YELLOWSTONE,,Republican,BRYCE WALSTON,947
+2026-primary,legislative,HD-45,HD-45,YELLOWSTONE,YELLOWSTONE,,Democrat,DENISE BAUM,1073
+2026-primary,legislative,HD-46,HD-46,YELLOWSTONE,YELLOWSTONE,,Republican,KIM WELZENBACH,819
+2026-primary,legislative,HD-46,HD-46,YELLOWSTONE,YELLOWSTONE,,Democrat,DENISE JOY,677
+2026-primary,legislative,HD-46,HD-46,YELLOWSTONE,YELLOWSTONE,,Democrat,ERIN R TATE,450
+2026-primary,legislative,HD-47,HD-47,YELLOWSTONE,YELLOWSTONE,,Republican,JOHN MAXWELL,284
+2026-primary,legislative,HD-47,HD-47,YELLOWSTONE,YELLOWSTONE,,Republican,RON J STEVENS,198
+2026-primary,legislative,HD-47,HD-47,YELLOWSTONE,YELLOWSTONE,,Democrat,JAMES REAVIS,617
+2026-primary,legislative,HD-48,HD-48,YELLOWSTONE,YELLOWSTONE,,Republican,CURTIS SCHOMER,801
+2026-primary,legislative,HD-48,HD-48,YELLOWSTONE,YELLOWSTONE,,Democrat,TUCKER COLVIN,795
+2026-primary,legislative,HD-49,HD-49,YELLOWSTONE,YELLOWSTONE,,Republican,OLE HEDSTROM,374
+2026-primary,legislative,HD-49,HD-49,YELLOWSTONE,YELLOWSTONE,,Republican,CHARLIE LOVERIDGE,951
+2026-primary,legislative,HD-49,HD-49,YELLOWSTONE,YELLOWSTONE,,Democrat,REBECCA NOELL,908
+2026-primary,legislative,HD-50,HD-50,YELLOWSTONE,YELLOWSTONE,,Republican,STEWART HARRIS,1661
+2026-primary,legislative,HD-50,HD-50,YELLOWSTONE,YELLOWSTONE,,Democrat,MARK PETERS,839
+2026-primary,legislative,HD-51,HD-51,YELLOWSTONE,YELLOWSTONE,,Republican,JODEE ETCHART,1146
+2026-primary,legislative,HD-51,HD-51,YELLOWSTONE,YELLOWSTONE,,Republican,LANA MARIE TIBBETTS,437
+2026-primary,legislative,HD-51,HD-51,YELLOWSTONE,YELLOWSTONE,,Democrat,PRECIOUS MCKENZIE,906
+2026-primary,legislative,HD-52,HD-52,YELLOWSTONE,YELLOWSTONE,,Republican,ED WALKER,949
+2026-primary,legislative,HD-52,HD-52,YELLOWSTONE,YELLOWSTONE,,Republican,STACY ZINN,1504
+2026-primary,legislative,HD-52,HD-52,YELLOWSTONE,YELLOWSTONE,,Democrat,ELIZABETH HEALD,1045
+2026-primary,legislative,HD-53,HD-53,YELLOWSTONE,YELLOWSTONE,,Republican,TROY CHARBONNEAU,1145
+2026-primary,legislative,HD-53,HD-53,YELLOWSTONE,YELLOWSTONE,,Republican,NELLY NICOL,876
+2026-primary,legislative,HD-53,HD-53,YELLOWSTONE,YELLOWSTONE,,Democrat,MATTHEW J HANKINS,621
+2026-primary,legislative,HD-54,HD-54,YELLOWSTONE,YELLOWSTONE,,Republican,LEE DEMING,1318
+2026-primary,legislative,HD-54,HD-54,YELLOWSTONE,YELLOWSTONE,,Democrat,JANINE COOLE,598
+2026-primary,legislative,HD-55,HD-55,CARBON,CARBON,,Republican,BRAD BARKER,1944
+2026-primary,legislative,HD-55,HD-55,CARBON,CARBON,,Republican,MARY HORMAN,1112
+2026-primary,legislative,HD-55,HD-55,CARBON,CARBON,,Democrat,RICHARD GESSLING,832
+2026-primary,legislative,HD-56,HD-56,STILLWATER,STILLWATER,,Republican,FIONA B NAVE,2136
+2026-primary,legislative,HD-56,HD-56,SWEET GRASS,SWEET GRASS,,Republican,FIONA B NAVE,417
+2026-primary,legislative,HD-57,HD-57,GALLATIN,GALLATIN,,Republican,BOB CRANK,346
+2026-primary,legislative,HD-57,HD-57,PARK,PARK,,Republican,BOB CRANK,1080
+2026-primary,legislative,HD-57,HD-57,GALLATIN,GALLATIN,,Democrat,JORDAN VIEGUT,886
+2026-primary,legislative,HD-57,HD-57,PARK,PARK,,Democrat,JORDAN VIEGUT,698
+2026-primary,legislative,HD-58,HD-58,PARK,PARK,,Republican,JOSHUA CONGLETON,967
+2026-primary,legislative,HD-58,HD-58,PARK,PARK,,Democrat,JAMIE L ISALY,1598
+2026-primary,legislative,HD-59,HD-59,GALLATIN,GALLATIN,,Republican,MARC GREENDORFER,1076
+2026-primary,legislative,HD-59,HD-59,GALLATIN,GALLATIN,,Democrat,KATIE FIRE THUNDER,2135
+2026-primary,legislative,HD-60,HD-60,GALLATIN,GALLATIN,,Republican,GREG LEMAN,1061
+2026-primary,legislative,HD-60,HD-60,MADISON,MADISON,,Republican,GREG LEMAN,26
+2026-primary,legislative,HD-60,HD-60,GALLATIN,GALLATIN,,Democrat,ALANAH GRIFFITH,1235
+2026-primary,legislative,HD-60,HD-60,MADISON,MADISON,,Democrat,ALANAH GRIFFITH,27
+2026-primary,legislative,HD-61,HD-61,GALLATIN,GALLATIN,,Republican,ERIC JACOBS,117
+2026-primary,legislative,HD-61,HD-61,GALLATIN,GALLATIN,,Democrat,CHRIS GRAY,330
+2026-primary,legislative,HD-61,HD-61,GALLATIN,GALLATIN,,Democrat,RIO ROLAND,551
+2026-primary,legislative,HD-62,HD-62,GALLATIN,GALLATIN,,Republican,ESTHER FISHBAUGH,798
+2026-primary,legislative,HD-62,HD-62,GALLATIN,GALLATIN,,Democrat,JOSHUA A SECKINGER,1099
+2026-primary,legislative,HD-63,HD-63,GALLATIN,GALLATIN,,Republican,LAWRENCE R MOORE,673
+2026-primary,legislative,HD-63,HD-63,GALLATIN,GALLATIN,,Democrat,PETER STRAND,1260
+2026-primary,legislative,HD-64,HD-64,GALLATIN,GALLATIN,,Republican,DANIEL RICARDO MARTINEZ,724
+2026-primary,legislative,HD-64,HD-64,GALLATIN,GALLATIN,,Democrat,BRADY BREMER,1226
+2026-primary,legislative,HD-65,HD-65,GALLATIN,GALLATIN,,Republican,JOE FLYNN,959
+2026-primary,legislative,HD-65,HD-65,GALLATIN,GALLATIN,,Democrat,BRIAN CLOSE,1435
+2026-primary,legislative,HD-66,HD-66,GALLATIN,GALLATIN,,Republican,OWEN LANG,1079
+2026-primary,legislative,HD-66,HD-66,GALLATIN,GALLATIN,,Democrat,ERIC MATTHEWS,1835
+2026-primary,legislative,HD-67,HD-67,GALLATIN,GALLATIN,,Republican,JEDEDIAH HINKLE,1089
+2026-primary,legislative,HD-67,HD-67,GALLATIN,GALLATIN,,Republican,RUSSELL C NELSON,449
+2026-primary,legislative,HD-67,HD-67,GALLATIN,GALLATIN,,Democrat,LOGAN HENKE,727
+2026-primary,legislative,HD-68,HD-68,GALLATIN,GALLATIN,,Republican,JENNIFER CARLSON,774
+2026-primary,legislative,HD-68,HD-68,GALLATIN,GALLATIN,,Republican,RANDY CHAMBERLIN,1119
+2026-primary,legislative,HD-68,HD-68,GALLATIN,GALLATIN,,Democrat,JOCELYN KENT,596
+2026-primary,legislative,HD-69,HD-69,GALLATIN,GALLATIN,,Republican,KEN WALSH,103
+2026-primary,legislative,HD-69,HD-69,JEFFERSON,JEFFERSON,,Republican,KEN WALSH,56
+2026-primary,legislative,HD-69,HD-69,MADISON,MADISON,,Republican,KEN WALSH,1305
+2026-primary,legislative,HD-69,HD-69,GALLATIN,GALLATIN,,Republican,TREVOR WALTER,182
+2026-primary,legislative,HD-69,HD-69,JEFFERSON,JEFFERSON,,Republican,TREVOR WALTER,89
+2026-primary,legislative,HD-69,HD-69,MADISON,MADISON,,Republican,TREVOR WALTER,1387
+2026-primary,legislative,HD-70,HD-70,BEAVERHEAD,BEAVERHEAD,,Republican,SHANNON MANESS,1913
+2026-primary,legislative,HD-70,HD-70,SILVER BOW,SILVER BOW,,Republican,SHANNON MANESS,231
+2026-primary,legislative,HD-70,HD-70,BEAVERHEAD,BEAVERHEAD,,Democrat,KOBI CRADDOCK,500
+2026-primary,legislative,HD-70,HD-70,SILVER BOW,SILVER BOW,,Democrat,KOBI CRADDOCK,165
+2026-primary,legislative,HD-71,HD-71,DEER LODGE,DEER LODGE,,Republican,SUZZANN NORDWICK,709
+2026-primary,legislative,HD-71,HD-71,SILVER BOW,SILVER BOW,,Republican,SUZZANN NORDWICK,142
+2026-primary,legislative,HD-71,HD-71,DEER LODGE,DEER LODGE,,Democrat,SCOTT DEMAROIS,1435
+2026-primary,legislative,HD-71,HD-71,SILVER BOW,SILVER BOW,,Democrat,SCOTT DEMAROIS,216
+2026-primary,legislative,HD-72,HD-72,SILVER BOW,SILVER BOW,,Republican,MICHAEL SAUL,583
+2026-primary,legislative,HD-72,HD-72,SILVER BOW,SILVER BOW,,Democrat,DONAVON HAWK,1587
+2026-primary,legislative,HD-73,HD-73,SILVER BOW,SILVER BOW,,Republican,GERRY KENNEDY,493
+2026-primary,legislative,HD-73,HD-73,SILVER BOW,SILVER BOW,,Democrat,JENNIFER LYNCH,1315
+2026-primary,legislative,HD-74,HD-74,SILVER BOW,SILVER BOW,,Republican,TRENIN BAYLESS,912
+2026-primary,legislative,HD-74,HD-74,SILVER BOW,SILVER BOW,,Democrat,MARC J LEE,1941
+2026-primary,legislative,HD-75,HD-75,JEFFERSON,JEFFERSON,,Republican,MARK REINSCHMIDT,1881
+2026-primary,legislative,HD-75,HD-75,JEFFERSON,JEFFERSON,,Democrat,PATRICK SULLIVAN,1080
+2026-primary,legislative,HD-75,HD-75,JEFFERSON,JEFFERSON,,Libertarian,GREG DEVRIES,103
+2026-primary,legislative,HD-76,HD-76,DEER LODGE,DEER LODGE,,Republican,JOHN FITZPATRICK,52
+2026-primary,legislative,HD-76,HD-76,GRANITE,GRANITE,,Republican,JOHN FITZPATRICK,336
+2026-primary,legislative,HD-76,HD-76,LEWIS AND CLARK,LEWIS AND CLARK,,Republican,JOHN FITZPATRICK,17
+2026-primary,legislative,HD-76,HD-76,MISSOULA,MISSOULA,,Republican,JOHN FITZPATRICK,145
+2026-primary,legislative,HD-76,HD-76,POWELL,POWELL,,Republican,JOHN FITZPATRICK,637
+2026-primary,legislative,HD-76,HD-76,DEER LODGE,DEER LODGE,,Republican,TRISH SCHREIBER,20
+2026-primary,legislative,HD-76,HD-76,GRANITE,GRANITE,,Republican,TRISH SCHREIBER,636
+2026-primary,legislative,HD-76,HD-76,LEWIS AND CLARK,LEWIS AND CLARK,,Republican,TRISH SCHREIBER,21
+2026-primary,legislative,HD-76,HD-76,MISSOULA,MISSOULA,,Republican,TRISH SCHREIBER,242
+2026-primary,legislative,HD-76,HD-76,POWELL,POWELL,,Republican,TRISH SCHREIBER,899
+2026-primary,legislative,HD-77,HD-77,BROADWATER,BROADWATER,,Republican,JANE GILLETTE,1448
+2026-primary,legislative,HD-77,HD-77,GALLATIN,GALLATIN,,Republican,JANE GILLETTE,599
+2026-primary,legislative,HD-77,HD-77,BROADWATER,BROADWATER,,Democrat,DEBORAH ANNE HANSEN,390
+2026-primary,legislative,HD-77,HD-77,GALLATIN,GALLATIN,,Democrat,DEBORAH ANNE HANSEN,232
+2026-primary,legislative,HD-78,HD-78,CASCADE,CASCADE,,Republican,RANDYN GREGG,383
+2026-primary,legislative,HD-78,HD-78,FERGUS,FERGUS,,Republican,RANDYN GREGG,218
+2026-primary,legislative,HD-78,HD-78,JUDITH BASIN,JUDITH BASIN,,Republican,RANDYN GREGG,495
+2026-primary,legislative,HD-78,HD-78,MEAGHER,MEAGHER,,Republican,RANDYN GREGG,443
+2026-primary,legislative,HD-78,HD-78,SWEET GRASS,SWEET GRASS,,Republican,RANDYN GREGG,377
+2026-primary,legislative,HD-78,HD-78,WHEATLAND,WHEATLAND,,Republican,RANDYN GREGG,436
+2026-primary,legislative,HD-78,HD-78,CASCADE,CASCADE,,Democrat,MARK WHITE,113
+2026-primary,legislative,HD-78,HD-78,FERGUS,FERGUS,,Democrat,MARK WHITE,48
+2026-primary,legislative,HD-78,HD-78,JUDITH BASIN,JUDITH BASIN,,Democrat,MARK WHITE,120
+2026-primary,legislative,HD-78,HD-78,MEAGHER,MEAGHER,,Democrat,MARK WHITE,114
+2026-primary,legislative,HD-78,HD-78,SWEET GRASS,SWEET GRASS,,Democrat,MARK WHITE,103
+2026-primary,legislative,HD-78,HD-78,WHEATLAND,WHEATLAND,,Democrat,MARK WHITE,83
+2026-primary,legislative,HD-79,HD-79,JEFFERSON,JEFFERSON,,Republican,CHIKO OLSON,100
+2026-primary,legislative,HD-79,HD-79,LEWIS AND CLARK,LEWIS AND CLARK,,Republican,CHIKO OLSON,1064
+2026-primary,legislative,HD-79,HD-79,JEFFERSON,JEFFERSON,,Democrat,LUKE MUSZKIEWICZ,96
+2026-primary,legislative,HD-79,HD-79,LEWIS AND CLARK,LEWIS AND CLARK,,Democrat,LUKE MUSZKIEWICZ,1876
+2026-primary,legislative,HD-80,HD-80,LEWIS AND CLARK,LEWIS AND CLARK,,Republican,KATIE FRUITS,970
+2026-primary,legislative,HD-80,HD-80,LEWIS AND CLARK,LEWIS AND CLARK,,Democrat,QASIM W ABDUL-BAKI,562
+2026-primary,legislative,HD-80,HD-80,LEWIS AND CLARK,LEWIS AND CLARK,,Democrat,MEGAN LANE,903
+2026-primary,legislative,HD-81,HD-81,LEWIS AND CLARK,LEWIS AND CLARK,,Republican,JOHN J LOONEY SR,1046
+2026-primary,legislative,HD-81,HD-81,LEWIS AND CLARK,LEWIS AND CLARK,,Democrat,JANET ELLIS,1250
+2026-primary,legislative,HD-81,HD-81,LEWIS AND CLARK,LEWIS AND CLARK,,Democrat,BENJAMIN KUIPER,717
+2026-primary,legislative,HD-82,HD-82,LEWIS AND CLARK,LEWIS AND CLARK,,Republican,CLINTON MCKAY,881
+2026-primary,legislative,HD-82,HD-82,LEWIS AND CLARK,LEWIS AND CLARK,,Democrat,PETE ELVERUM,1573
+2026-primary,legislative,HD-83,HD-83,LEWIS AND CLARK,LEWIS AND CLARK,,Republican,AARON J LEAS,1103
+2026-primary,legislative,HD-83,HD-83,LEWIS AND CLARK,LEWIS AND CLARK,,Democrat,JOE COHENOUR,1809
+2026-primary,legislative,HD-84,HD-84,LEWIS AND CLARK,LEWIS AND CLARK,,Republican,ROY CALDWELL,1385
+2026-primary,legislative,HD-84,HD-84,LEWIS AND CLARK,LEWIS AND CLARK,,Republican,JAMES MARSHAL,850
+2026-primary,legislative,HD-84,HD-84,LEWIS AND CLARK,LEWIS AND CLARK,,Democrat,TIA NELSON,598
+2026-primary,legislative,HD-84,HD-84,LEWIS AND CLARK,LEWIS AND CLARK,,Democrat,JAMIE VAN VALKENBURG,553
+2026-primary,legislative,HD-85,HD-85,RAVALLI,RAVALLI,,Republican,MICHELE BINKLEY,1428
+2026-primary,legislative,HD-85,HD-85,RAVALLI,RAVALLI,,Republican,KIM DAILEY,1892
+2026-primary,legislative,HD-85,HD-85,RAVALLI,RAVALLI,,Democrat,LAURA JACKSON,689
+2026-primary,legislative,HD-86,HD-86,RAVALLI,RAVALLI,,Republican,KENNETH E ALLEN,1044
+2026-primary,legislative,HD-86,HD-86,RAVALLI,RAVALLI,,Republican,WAYNE RUSK,1647
+2026-primary,legislative,HD-86,HD-86,RAVALLI,RAVALLI,,Democrat,ARCHIE THOMAS,881
+2026-primary,legislative,HD-87,HD-87,RAVALLI,RAVALLI,,Republican,TERRY NELSON,2136
+2026-primary,legislative,HD-87,HD-87,RAVALLI,RAVALLI,,Democrat,BILL JONES,805
+2026-primary,legislative,HD-88,HD-88,RAVALLI,RAVALLI,,Republican,GREG OVERSTREET,2057
+2026-primary,legislative,HD-88,HD-88,RAVALLI,RAVALLI,,Democrat,EVAN SCHROEDEL,1052
+2026-primary,legislative,HD-89,HD-89,MISSOULA,MISSOULA,,Republican,LYN HELLEGAARD,1040
+2026-primary,legislative,HD-89,HD-89,MISSOULA,MISSOULA,,Democrat,MARK A THANE,1691
+2026-primary,legislative,HD-90,HD-90,MINERAL,MINERAL,,Republican,CURTIS J COCHRAN,657
+2026-primary,legislative,HD-90,HD-90,MISSOULA,MISSOULA,,Republican,CURTIS J COCHRAN,316
+2026-primary,legislative,HD-90,HD-90,SANDERS,SANDERS,,Republican,CURTIS J COCHRAN,73
+2026-primary,legislative,HD-90,HD-90,MINERAL,MINERAL,,Republican,JEFF STANEK,899
+2026-primary,legislative,HD-90,HD-90,MISSOULA,MISSOULA,,Republican,JEFF STANEK,629
+2026-primary,legislative,HD-90,HD-90,SANDERS,SANDERS,,Republican,JEFF STANEK,176
+2026-primary,legislative,HD-91,HD-91,LAKE,LAKE,,Republican,CHARLES HEADLEY,700
+2026-primary,legislative,HD-91,HD-91,MISSOULA,MISSOULA,,Republican,CHARLES HEADLEY,196
+2026-primary,legislative,HD-91,HD-91,SANDERS,SANDERS,,Republican,CHARLES HEADLEY,89
+2026-primary,legislative,HD-91,HD-91,LAKE,LAKE,,Democrat,SHELLY FYANT,675
+2026-primary,legislative,HD-91,HD-91,MISSOULA,MISSOULA,,Democrat,SHELLY FYANT,758
+2026-primary,legislative,HD-91,HD-91,SANDERS,SANDERS,,Democrat,SHELLY FYANT,64
+2026-primary,legislative,HD-92,HD-92,MISSOULA,MISSOULA,,Democrat,REGGIE SPAULDING,941
+2026-primary,legislative,HD-92,HD-92,MISSOULA,MISSOULA,,Democrat,MONICA TRANEL,1461
+2026-primary,legislative,HD-93,HD-93,MISSOULA,MISSOULA,,Republican,ROY HANDLEY,873
+2026-primary,legislative,HD-93,HD-93,MISSOULA,MISSOULA,,Democrat,BEN DAVIS,1029
+2026-primary,legislative,HD-93,HD-93,MISSOULA,MISSOULA,,Democrat,NICK KUJAWA,845
+2026-primary,legislative,HD-93,HD-93,MISSOULA,MISSOULA,,Democrat,SAM KULLA,621
+2026-primary,legislative,HD-94,HD-94,MISSOULA,MISSOULA,,Republican,GREG WOODWARD,1037
+2026-primary,legislative,HD-94,HD-94,MISSOULA,MISSOULA,,Democrat,ROBIN KENDALL,1173
+2026-primary,legislative,HD-94,HD-94,MISSOULA,MISSOULA,,Democrat,LISA VERLANIC FOWLER,1151
+2026-primary,legislative,HD-95,HD-95,MISSOULA,MISSOULA,,Democrat,ZOOEY ZEPHYR,2665
+2026-primary,legislative,HD-96,HD-96,MISSOULA,MISSOULA,,Democrat,BOB CARTER,1804
+2026-primary,legislative,HD-97,HD-97,MISSOULA,MISSOULA,,Republican,MICHAEL P HAGESTAD,790
+2026-primary,legislative,HD-97,HD-97,MISSOULA,MISSOULA,,Democrat,MELODY J CUNNINGHAM,1800
+2026-primary,legislative,HD-98,HD-98,MISSOULA,MISSOULA,,Republican,BRYAN MUZZANA,713
+2026-primary,legislative,HD-98,HD-98,MISSOULA,MISSOULA,,Democrat,JONATHAN KARLEN,1623
+2026-primary,legislative,HD-99,HD-99,MISSOULA,MISSOULA,,Republican,RYAN DARLING,820
+2026-primary,legislative,HD-99,HD-99,MISSOULA,MISSOULA,,Democrat,TOM FRANCE,1737
+2026-primary,legislative,HD-100,HD-100,MISSOULA,MISSOULA,,Republican,MICHAEL DANIEL BOWLES,286
+2026-primary,legislative,HD-100,HD-100,MISSOULA,MISSOULA,,Democrat,SJ HOWELL,2070
+2026-primary,legislative,HD-100,HD-100,MISSOULA,MISSOULA,,Libertarian,JC WINDMUELLER,18

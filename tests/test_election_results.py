@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
-from unittest.mock import patch
+from unittest.mock import MagicMock, patch
 
 import pandas as pd
 
@@ -137,6 +137,57 @@ class ParsingTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Duplicate"):
             results.api_table([base, base], [base], "450000000005102", "01", 2026, "general")
 
+    def test_primary_archive_exports_and_live_general(self):
+        for election, suffix in [("primary", "?eid=450002928"), ("general", "")]:
+            destination = self.folder / election
+            with patch.object(results, "download_export") as download, \
+                    patch.object(results, "assemble_county", return_value=[]) as assemble:
+                self.assertEqual(results.main(["fetch", "--year", "2026", "--election", election,
+                                               "--counties", "1", "--destination", str(destination)]), 0)
+            manifest = json.loads((destination / "manifest.json").read_text())
+            urls = [item["url"] for item in manifest["files"]]
+            self.assertEqual(urls[:2], [results.BASE_URL + "/ResultsExport.aspx" + suffix] * 2)
+            self.assertEqual(urls[2], results.BASE_URL + "/ResultsSW.aspx?type=CTYALL&cty=01&map=CTY"
+                             + suffix.replace("?", "&"))
+            self.assertEqual(download.call_count, 2 if suffix else 3)
+            self.assertEqual(assemble.call_count, 1 if suffix else 0)
+
+    def test_reject_empty_county_archive(self):
+        frame = table(label="Precinct", total=0).drop(index=[7, 8])
+        with self.assertRaisesRegex(ValueError, "no Precinct rows"):
+            self.parse(frame, county="BEAVERHEAD")
+
+    def test_archive_precinct_aliases_and_conflicts(self):
+        row = {"CountyID": "01", "StatePrecinctID": 1, "CandidateID": "23", "PrecinctName": "PREC 01",
+               "calcCandidateVotes": 3, "TotalPrecincts": 2}
+        alias = {**row, "PrecinctName": "PRECINCT 01 - D-CITY"}
+        other = {**row, "CountyID": "02"}
+        rows = results.archive_rows([row, alias, other], "01", "PREC")
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["PrecinctName"], "PREC 01")
+        with self.assertRaisesRegex(ValueError, "Conflicting"):
+            results.archive_rows([row, {**alias, "calcCandidateVotes": 2}, other], "01", "PREC")
+        with self.assertRaisesRegex(ValueError, "missing precincts"):
+            results.archive_rows([row, alias], "01", "PREC")
+
+    def test_primary_api_matches_party_and_uses_archived_office_number(self):
+        form = results.ExportForm()
+        form.hidden = {"ctl00$hidElectionType": "Primary", "ctl00$hidElectionDate": "6/2/2026 11:59:00 PM"}
+        html = """var ServiceRoot = 'https://esersws.mt.gov/';
+                  BuildPrecincts('COUNTY', '123', '9600', '01', 'DEM');
+                  BuildPrecincts('COUNTY', '123', '9600', '01', 'REP');"""
+        control = {"raceid": "123", "party": "REP"}
+        row = {"RaceID": 123, "CountyID": "01", "CountyName": "Beaverhead", "OfficeSeqNo": "99600",
+               "RaceName": "LOCAL", "CandidateID": "23", "calcCandidate": "A", "PartyName": "Republican",
+               "StatePrecinctID": 1, "PrecinctName": "PREC 01", "calcCandidateVotes": 4}
+        opener = MagicMock()
+        opener.open.return_value.__enter__.return_value.read.return_value = json.dumps({"d": [row]}).encode()
+        _, frame, source = results.api_county_sheet(opener, html, form, control, self.folder, "01", 2026, "primary")
+        self.assertEqual(frame.iloc[-1, 2], 4)
+        for item, osn in zip(source["sources"], ["9600", "99600"]):
+            self.assertIn("GetMapDataArchive?", item["url"])
+            self.assertIn(f"osn={osn}&county=01&party=REP&electionID=450002928", item["url"])
+
     def snapshot(self, county_total=10):
         workbook(self.folder / "statewide.xlsx", {"04069UNITED STATES SENATOR": table()})
         workbook(self.folder / "legislative.xlsx", {"HD 001": table("STATE REPRESENTATIVE DISTRICT 1")})
@@ -192,6 +243,25 @@ class ParsingTests(unittest.TestCase):
 
 
 class HistoricalRegressionTests(unittest.TestCase):
+    def test_archived_primary_precincts_reconcile_by_county(self):
+        snapshot = results.ROOT / "sos-data/2026/primary/2027-01-01-archive"
+        with tempfile.TemporaryDirectory() as folder:
+            cleaned = Path(folder) / "cleaned"
+            args = argparse.Namespace(snapshot=snapshot, allow_partial=False, cleaned_dir=cleaned,
+                                      output_dir=Path(folder) / "outputs")
+            results.parse_snapshot(args)
+            report = json.loads((cleaned / "validation.json").read_text())
+            self.assertTrue(report["precinct_coverage_complete"])
+            self.assertEqual(report["candidate_totals_reconciled_across_counties"], 347)
+            precincts = pd.read_csv(cleaned / "precinct-results.csv", keep_default_na=False)
+            counties = pd.read_csv(cleaned / "county-results.csv", keep_default_na=False)
+            keys = ["county", "race", "party", "candidate"]
+            self.assertFalse(precincts.duplicated(keys + ["precinct"]).any())
+            self.assertEqual(precincts.key.nunique(), 728)
+            expected = counties.set_index(keys).votes
+            actual = precincts.groupby(keys).votes.sum()
+            pd.testing.assert_series_equal(actual.reindex(expected.index), expected)
+
     def test_2024_legislative_totals_match_existing_export(self):
         path = results.ROOT / "sos-data/2024/general/2024-12-11-legislative-results.xlsx"
         if not path.exists():
